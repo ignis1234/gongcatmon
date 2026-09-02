@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#080b14" />
+  <title>공캣몬</title>
+  <meta name="description" content="픽셀몬 포켓몬·포켓볼·아이템 이미지, 스폰 정보, 메가진화, 거다이맥스, 광질 팁 통합 검색 사이트" />
+  <link rel="preconnect" href="https://docs.google.com">
+  <link rel="preconnect" href="https://raw.githubusercontent.com">
+  <link rel="preconnect" href="https://play.pokemonshowdown.com">
+  <link rel="preconnect" href="https://pixelmonmod.com">
+  <link rel="icon" type="image/png" href="images/gongcatmon-mark.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-cloud cloud-1"></div>
+  <div class="bg-cloud cloud-2"></div>
+  <div class="bg-cloud cloud-3"></div>
+  <div class="bg-cloud cloud-4"></div>
+  <div class="bg-cloud cloud-5"></div>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#dex" aria-label="공캣몬 홈">
+      <img class="brand-logo" src="images/gongcatmon-mark.png" alt="" aria-hidden="true" />
+      <span>
+        <strong>공캣몬</strong>
+        <small>Pixelmon 9.4.0 · Minecraft 1.21.1</small>
+      </span>
+    </a>
+
+    <div class="global-search">
+      <span class="search-icon">⌕</span>
+      <input id="globalSearchInput" autocomplete="off" placeholder="포켓몬·포켓볼·아이템 전체 검색" />
+      <kbd>Ctrl K</kbd>
+      <div id="globalSearchResults" class="global-results" hidden></div>
+    </div>
+
+    <div class="top-actions">
+      <span id="syncStatus" class="sync-status">시트 연결 중…</span>
+      <a class="sheet-link"
+         href="https://docs.google.com/spreadsheets/d/1KO-SaCxuEKRZCPn8zLfy72le1WJa-os3nj60G-QiDZY/edit"
+         target="_blank" rel="noreferrer">원본 시트 ↗</a>
+    </div>
+  </header>
+
+  <nav class="nav-wrap" aria-label="도감 메뉴">
+    <div class="nav-scroll" id="mainNav">
+      <a href="#dex" data-route="dex">🐴 도감</a>
+      <a href="#latest" data-route="latest">🆕 9.4.0 신규</a>
+      <a href="#mega" data-route="mega">🧬 메가진화</a>
+      <a href="#gmax" data-route="gmax">⏫ 거다이맥스</a>
+      <a href="#mining" data-route="mining">🔴 포켓볼·광질</a>
+      <a href="#items" data-route="items">✨ 아이템</a>
+      <a href="#guide" data-route="guide">📌 도감 안내</a>
+    </div>
+  </nav>
+
+  <main class="page-shell">
+    <section class="hero">
+      <div>
+        <img class="hero-logo" src="images/gongcatmon-logo.png" alt="공캣몬 - Battleground Factory Pixelmon Server" />
+        <p class="hero-copy">
+          공캣몬 서버의 포켓몬 도감, 메가진화, 거다이맥스,
+          포켓볼·아이템 정보를 한 사이트에서 검색할 수 있습니다.
+        </p>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-primary-count">
+          <strong id="heroCount">1,028</strong>
+          <span>포켓몬 도감</span>
+        </div>
+        <div class="hero-form-counts" aria-label="폼 도감 수">
+          <div class="hero-mini-stat">
+            <b id="heroMegaCount">54</b>
+            <span>메가진화</span>
+          </div>
+          <div class="hero-mini-stat">
+            <b id="heroGmaxCount">33</b>
+            <span>거다이맥스</span>
+          </div>
+          <div class="hero-mini-stat">
+            <b id="heroEternamaxCount">1</b>
+            <span>무한다이맥스</span>
+          </div>
+        </div>
+        <small>Pixelmon 업로드 파일 기준 · 중복 리소스 제외</small>
+      </div>
+    </section>
+
+    <section id="view" aria-live="polite"></section>
+  </main>
+
+  <div id="detailBackdrop" class="detail-backdrop" hidden></div>
+  <dialog id="detailDialog" class="detail-dialog">
+    <button class="dialog-close" aria-label="닫기" onclick="closePokemonDetail()">×</button>
+    <div id="dialogBody"></div>
+  </dialog>
+
+  <footer>
+    <p>도감 텍스트: 연결된 Google Sheets + Pixelmon 9.4.0 신규 데이터 · 사진: 인터넷 공식 이미지 우선</p>
+  </footer>
+
+  <script src="local-images.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
