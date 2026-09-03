@@ -11,6 +11,7 @@ const ROUTES={
  gmax:{title:"거다이맥스 / 무한다이맥스",subtitle:"거다이맥스 33폼과 무한다이맥스 1폼을 인터넷 이미지로 확인합니다.",sheet:"⏫거다이맥스",range:"A5:F40",headers:1,renderer:"forms"},
  mining:{title:"포켓볼 제작 및 광질 팁",subtitle:"포켓볼 사진·포획률·효과와 광물 추천 좌표를 함께 검색합니다.",sheet:"🔴포켓볼 제작 및 ⛏광질 팁",range:"A1:I109",headers:0,renderer:"mining"},
  items:{title:"편의성 및 특수 아이템",subtitle:"아이템 이미지·제작법·사용법을 검색합니다.",sheet:"✨편의성 및 특수 아이템",range:"A3:H105",headers:1,renderer:"items"},
+ recipes:{title:"마인크래프트·픽셀몬 전체 조합법",subtitle:"Minecraft 1.21.1과 Pixelmon 9.4.0의 실제 게임 파일에서 추출한 조합법입니다.",renderer:"recipes"},
  guide:{title:"도감 안내",subtitle:"원본 시트처럼 스폰 시간·확률·조건·바이옴 정보를 보기 좋게 정리했습니다.",sheet:"📌도감 안내(추가 설명)",range:"A1:M80",headers:0,renderer:"guide"}
 };
 
@@ -534,6 +535,70 @@ function renderMining(c,p){
  $("#miningQ").addEventListener("input",draw);applyPending("#miningQ",draw);draw();
 }
 
+function recipeIngredientHtml(item){
+ if(!item)return `<div class="recipe-slot empty" aria-hidden="true"></div>`;
+ const choices=item.options?.length?item.options.join(", "):item.name;
+ const badge=item.optionCount>1?`<span class="recipe-choice">+${item.optionCount-1}</span>`:"";
+ return `<div class="recipe-slot filled" title="${esc(choices)}">${item.icon?imgTag([item.icon],item.name,"pixel-item"):`<span class="recipe-question">?</span>`}<span class="recipe-slot-name">${esc(item.name)}</span>${badge}</div>`;
+}
+function recipeOutputHtml(output,layout){
+ const dynamic=!output.id;
+ return `<div class="recipe-result ${dynamic?"dynamic":""}">${output.icon?imgTag([output.icon],output.name,"pixel-item"):`<span class="recipe-question large">?</span>`}<div><strong>${esc(output.name)}</strong>${output.en&&output.en!==output.name?`<small>${esc(output.en)}</small>`:""}${output.count>1?`<b>×${output.count}</b>`:""}${dynamic?`<em>${layout==="smithing"?"적용한 방어구가 결과물입니다":"조건에 따라 결과가 달라집니다"}</em>`:""}</div></div>`;
+}
+function recipeBoardHtml(recipe){
+ let source="";
+ if(recipe.layout==="grid"){
+  source=`<div class="recipe-grid">${recipe.slots.map(recipeIngredientHtml).join("")}</div>`;
+ }else if(recipe.layout==="machine"||recipe.layout==="smithing"){
+  source=`<div class="recipe-inputs ${recipe.layout}">${recipe.inputs.map((item,i)=>`${i?`<b class="recipe-plus">+</b>`:""}${recipeIngredientHtml(item)}`).join("")}</div>`;
+ }else{
+  source=`<div class="recipe-special-note"><span>✦</span><p>게임 내 조건에 따라 재료나 결과가 달라지는 특수 조합입니다.</p></div>`;
+ }
+ return `<div class="recipe-workbench">${source}<div class="recipe-arrow">→</div>${recipeOutputHtml(recipe.output,recipe.layout)}</div>`;
+}
+function recipeMaterialRows(recipe){
+ const source=[...recipe.slots,...recipe.inputs].filter(Boolean),grouped=[];
+ source.forEach(item=>{const key=item.tag||item.id;const found=grouped.find(x=>x.key===key);if(found)found.count++;else grouped.push({key,item,count:1})});
+ return grouped.map(({item,count})=>`<div class="recipe-material-row">${item.icon?imgTag([item.icon],item.name,"pixel-item"):`<span class="recipe-question">?</span>`}<div><strong>${esc(item.name)}${count>1?` ×${count}`:""}</strong>${item.optionCount>1?`<small>${esc(item.options.join(" · "))} 중 하나</small>`:item.en&&item.en!==item.name?`<small>${esc(item.en)}</small>`:""}</div></div>`).join("");
+}
+function recipeDetailHtml(recipe){
+ if(!recipe)return `<div class="recipe-detail-empty">왼쪽 목록에서 조합법을 선택하세요.</div>`;
+ const origin=recipe.source==="minecraft"?"MINECRAFT":recipe.namespace==="tcg"?"PIXELMON TCG":"PIXELMON";
+ const time=recipe.time?`${Math.round(recipe.time/20*10)/10}초`:"";
+ const meta=[recipe.group,recipe.method,time,recipe.experience?`경험치 ${recipe.experience}`:""].filter(Boolean);
+ return `<div class="recipe-detail-head"><div><span class="recipe-origin ${recipe.source}">${origin}</span><span class="recipe-group">${esc(recipe.group)}</span>${recipe.variantTotal>1?`<span class="recipe-variant">조합 ${recipe.variantNo}/${recipe.variantTotal}</span>`:""}</div><h3>${esc(recipe.output.name)}</h3>${recipe.output.en&&recipe.output.en!==recipe.output.name?`<p>${esc(recipe.output.en)}</p>`:""}</div>${recipeBoardHtml(recipe)}<div class="recipe-detail-lower"><section><h4>필요한 재료</h4><div class="recipe-material-list">${recipeMaterialRows(recipe)||`<div class="recipe-special-copy">게임에서 조건에 따라 재료가 정해지는 특수 조합입니다.</div>`}</div></section><section><h4>조합 정보</h4><div class="recipe-info-chips">${meta.map(x=>`<span>${esc(x)}</span>`).join("")}</div><code>${esc(recipe.id)}</code></section></div>`;
+}
+function renderRecipes(c){
+ const data=window.GONGKETMON_RECIPES||{recipes:[],count:0,counts:{minecraft:0,pixelmon:0}};
+ const all=data.recipes||[];
+ const duplicateTotals=new Map(),duplicateSeen=new Map();
+ all.forEach(x=>{const key=x.output.id||x.output.name;duplicateTotals.set(key,(duplicateTotals.get(key)||0)+1)});
+ all.forEach((x,index)=>{const key=x.output.id||x.output.name,n=(duplicateSeen.get(key)||0)+1;duplicateSeen.set(key,n);x.variantNo=n;x.variantTotal=duplicateTotals.get(key);x.recipeIndex=index});
+ const methods=[...new Set(all.map(x=>x.method))].sort((a,b)=>a.localeCompare(b,"ko"));
+ const groups=[...new Set(all.map(x=>x.group))].sort((a,b)=>a.localeCompare(b,"ko"));
+ const optionHtml=list=>list.map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join("");
+ $("#view").innerHTML=`${headHtml(c,data.count.toLocaleString()+"개")}<div class="recipe-summary"><div><strong>${(data.count||0).toLocaleString()}</strong><span>전체 조합법</span></div><div><strong>${(data.counts?.minecraft||0).toLocaleString()}</strong><span>마인크래프트</span></div><div><strong>${(data.counts?.pixelmon||0).toLocaleString()}</strong><span>픽셀몬</span></div></div><div class="recipe-app"><aside class="recipe-sidebar"><div class="recipe-source-tabs"><button class="active" data-source="">전체</button><button data-source="minecraft">마인크래프트</button><button data-source="pixelmon">픽셀몬</button></div><input id="recipeQ" class="input" autocomplete="off" placeholder="아이템·재료 검색"><div class="recipe-side-filters"><select id="recipeMethod" class="select"><option value="">모든 제작 방식</option>${optionHtml(methods)}</select><select id="recipeGroup" class="select"><option value="">모든 분류</option>${optionHtml(groups)}</select></div><div id="recipeResultCount" class="recipe-side-count"></div><div id="recipeList" class="recipe-select-list"></div><button id="recipeMore" class="recipe-more" hidden>다음 조합법 보기</button></aside><section id="recipeDetail" class="recipe-detail-panel"></section></div>`;
+ let shown=80,filtered=[],source="",selected=null;
+ const selectRecipe=recipe=>{selected=recipe;$("#recipeDetail").innerHTML=recipeDetailHtml(recipe);$$('.recipe-select').forEach(x=>x.classList.toggle('active',+x.dataset.index===recipe?.recipeIndex));if(innerWidth<820)$("#recipeDetail").scrollIntoView({behavior:"smooth",block:"start"})};
+ const drawList=()=>{
+  const visible=filtered.slice(0,shown);
+  $("#recipeResultCount").textContent=`${filtered.length.toLocaleString()}개 조합법`;
+  $("#recipeList").innerHTML=visible.map(x=>`<button class="recipe-select ${selected?.recipeIndex===x.recipeIndex?"active":""}" data-index="${x.recipeIndex}">${x.output.icon?imgTag([x.output.icon],x.output.name,"pixel-item"):`<span class="recipe-question">?</span>`}<span><strong>${esc(x.output.name)}${x.variantNo>1?` <em>·${x.variantNo}</em>`:""}</strong><small>${esc(x.method)} · ${esc(x.group)}</small></span><b>${x.output.count>1?`×${x.output.count}`:"›"}</b></button>`).join("")||`<div class="recipe-list-empty">검색 결과가 없습니다.</div>`;
+  $$(".recipe-select").forEach(button=>button.addEventListener("click",()=>selectRecipe(all[+button.dataset.index])));
+  const more=$("#recipeMore");more.hidden=shown>=filtered.length;more.textContent=`다음 ${Math.min(80,filtered.length-shown)}개 보기`;
+ };
+ const filter=()=>{
+  const q=normalizeText($("#recipeQ").value).toLowerCase();
+  const method=$("#recipeMethod").value,group=$("#recipeGroup").value;
+  filtered=all.filter(x=>(!source||x.source===source)&&(!method||x.method===method)&&(!group||x.group===group)&&(!q||x.search.includes(q)));
+  shown=80;if(!selected||!filtered.includes(selected))selected=filtered[0]||null;drawList();$("#recipeDetail").innerHTML=recipeDetailHtml(selected);
+ };
+ ["recipeQ","recipeMethod","recipeGroup"].forEach(id=>{$("#"+id).addEventListener("input",filter);$("#"+id).addEventListener("change",filter)});
+ $$(".recipe-source-tabs button").forEach(button=>button.addEventListener("click",()=>{source=button.dataset.source;$$('.recipe-source-tabs button').forEach(x=>x.classList.toggle('active',x===button));filter()}));
+ $("#recipeMore").addEventListener("click",()=>{shown+=80;drawList()});
+ applyPending("#recipeQ",filter);filter();
+}
+
 function renderItems(c,p){const rows=p.rows.filter(r=>r.some(Boolean));$("#view").innerHTML=`${headHtml(c)}<div class="filters panel" style="grid-template-columns:1fr"><input id="itemQ" class="input" placeholder="아이템 이름·재료·설명 검색…"></div><div id="itemList" class="info-list"></div>`;
  const draw=()=>{const q=normalizeText($("#itemQ").value).toLowerCase();const a=rows.map(r=>({name:rowValue(r,0),recipe:[1,2,3,4,5,6].map(i=>rowValue(r,i)).filter(Boolean).join("\n"),desc:rowValue(r,7)})).filter(x=>x.name&&(!q||Object.values(x).join(" ").toLowerCase().includes(q)));$("#itemList").innerHTML=a.map(x=>`<article class="info-row"><div class="item-art">${imgTag(itemImageCandidates(x.name),x.name,"pixel-item")}</div><h3>${esc(x.name)}</h3><div class="info-values">${x.recipe?`<div class="info-cell"><strong>제작 / 획득</strong><span>${esc(x.recipe)}</span></div>`:""}${x.desc?`<div class="info-cell"><strong>설명</strong><span>${esc(x.desc)}</span></div>`:""}</div></article>`).join("")||`<div class="empty">검색 결과가 없습니다.</div>`};
  $("#itemQ").addEventListener("input",draw);applyPending("#itemQ",draw);draw()}
@@ -674,12 +739,13 @@ async function renderRoute(route){
  const c=ROUTES[route]||ROUTES.dex;state.route=route in ROUTES?route:"dex";state.quick="";
  $$("#mainNav a").forEach(a=>a.classList.toggle("active",a.dataset.route===state.route));
  if(c.renderer==="latest"){setSync("Pixelmon 9.4.0 데이터","ok");renderLatest(c);return}
+ if(c.renderer==="recipes"){const total=window.GONGKETMON_RECIPES?.count||0;setSync(`${total.toLocaleString()}개 조합 데이터`,"ok");renderRecipes(c);return}
  $("#view").innerHTML=`${headHtml(c)}<div class="loading">구글 시트에서 최신 데이터를 불러오는 중입니다.</div>`;setSync("시트 동기화 중…");
  try{const p=await loadGviz(c);setSync("시트 실시간 연동","ok");if(c.renderer==="dex")renderDex(c,p);else if(c.renderer==="forms")renderForms(c,p);else if(c.renderer==="mining")renderMining(c,p);else if(c.renderer==="items")renderItems(c,p);else if(c.renderer==="guide")renderGuide(c,p);else renderDocument(c,p)}catch(e){console.error(e);renderError(c,e)}
 }
 const getRoute=()=>location.hash.replace(/^#/,"")||"dex";
 
-function routeLabel(r){return({latest:"9.4.0 신규",dex:"도감",mega:"메가진화",gmax:"거다이맥스",mining:"포켓볼·광질",items:"아이템",guide:"도감 안내"})[r]||r}
+function routeLabel(r){return({latest:"9.4.0 신규",dex:"도감",mega:"메가진화",gmax:"거다이맥스",mining:"포켓볼·광질",items:"아이템",recipes:"조합법",guide:"도감 안내"})[r]||r}
 async function buildGlobalIndex(){
  if(state.globalIndex||state.globalBuilding)return state.globalIndex||[];state.globalBuilding=true;
  const entries=[];
@@ -687,6 +753,10 @@ async function buildGlobalIndex(){
   LATEST_940_FORMS.forEach(x=>entries.push({route:"latest",title:x.ko,sub:[x.en,x.type,"Pixelmon 9.4.0 신규"].join(" · "),query:x.ko.split(" · ")[0],img:latestImageCandidates(x),text:x.ko+" "+x.en+" "+x.type+" 9.4.0"}));
   for(const [route,c] of Object.entries(ROUTES)){
    if(["latest","changes","guide"].includes(route))continue;
+   if(route==="recipes"){
+    (window.GONGKETMON_RECIPES?.recipes||[]).forEach(x=>entries.push({route,title:x.output.name,sub:[x.method,x.group,x.source==="minecraft"?"마인크래프트":"픽셀몬"].join(" · "),query:x.output.name,img:x.output.icon?[x.output.icon]:[],text:x.search}));
+    continue;
+   }
    const p=await loadGviz(c);
    if(route==="dex")mapDexRows(p.rows).forEach(x=>{const n=splitPokemonName(x.name);entries.push({route,title:n.ko,sub:[n.en,x.type,x.biome,x.drop].filter(Boolean).join(" · "),query:n.ko,img:pokemonImageCandidates(x.name,x.no),text:Object.values(x).join(" ")})});
    else if(["mega","gmax"].includes(route)){let no="";p.rows.filter(r=>rowValue(r,2)).forEach(r=>{if(rowValue(r,0))no=rowValue(r,0);const name=rowValue(r,2),n=splitPokemonName(name);entries.push({route,title:n.ko,sub:[n.en,rowValue(r,3),rowValue(r,5)].filter(Boolean).join(" · "),query:n.ko,img:formImageCandidates(name,no,route),text:r.join(" ")})})}
