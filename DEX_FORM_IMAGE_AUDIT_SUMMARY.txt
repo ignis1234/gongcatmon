@@ -1,7 +1,0 @@
-Pixelmon 9.4.0 JAR dex/form image audit
-Dex rows checked: 1248
-Rows mapped to JAR sprite: 1248
-Unmapped rows: 0
-Unique JAR sprites extracted: 1247
-Mechanics forms with no separate sprite (base visual used): 1
-Different forms accidentally mapped to the same JAR sprite: 1
