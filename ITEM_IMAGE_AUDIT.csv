@@ -1,0 +1,966 @@
+﻿row,name_ko,registry_id,source_texture,method,local_image,status,width,height
+1,GS볼,pixelmon:gs_ball,assets/pixelmon/textures/item/pokeballs/gs_ball.png,Pixelmon item model layer0,images/items/exact/0000_gs_ball.png,OK,16,16
+2,N-루나라이저,pixelmon:n_lunarizer,assets/pixelmon/textures/item/n_lunarizer.png,Pixelmon item model layer0,images/items/exact/0001_n_lunarizer.png,OK,16,16
+3,N-솔라라이저,pixelmon:n_solarizer,assets/pixelmon/textures/item/n_solarizer.png,Pixelmon item model layer0,images/items/exact/0002_n_solarizer.png,OK,16,16
+4,Oa10712의 낚시 낚싯대,pixelmon:oas_rod,assets/pixelmon/textures/item/oasrod.png,Pixelmon item model layer0,images/items/exact/0003_oas_rod.png,OK,16,16
+5,PP 맥스,pixelmon:max_elixir,assets/pixelmon/textures/item/healingitems/maxelixir.png,Pixelmon item model layer0,images/items/exact/0004_max_elixir.png,OK,16,16
+6,PP 에이더,pixelmon:elixir,assets/pixelmon/textures/item/healingitems/elixir.png,Pixelmon item model layer0,images/items/exact/0005_elixir.png,OK,16,16
+7,PP 에이드,pixelmon:ether,assets/pixelmon/textures/item/healingitems/ether.png,Pixelmon item model layer0,images/items/exact/0006_ether.png,OK,16,16
+8,PP 회복,pixelmon:max_ether,assets/pixelmon/textures/item/healingitems/maxether.png,Pixelmon item model layer0,images/items/exact/0007_max_ether.png,OK,16,16
+9,§b워터듀드의 소원의덩어리,pixelmon:waterdude_wishing_piece,assets/pixelmon/textures/item/waterdude_wishing_piece.png,Pixelmon item model layer0,images/items/exact/0008_waterdude_wishing_piece.png,OK,16,16
+10,가느다란 뼈,pixelmon:curry_bone,assets/pixelmon/textures/item/curry/ingredients/brittle_bones.png,Pixelmon item model layer0,images/items/exact/0009_curry_bone.png,OK,16,16
+11,가디안나이트,pixelmon:gardevoirite,assets/pixelmon/textures/item/helditems/mega/gardevoirite.png,Pixelmon item model layer0,images/items/exact/0010_gardevoirite.png,OK,16,16
+12,가라두구가지,pixelmon:galarica_twig,assets/pixelmon/textures/item/galarica_twig.png,Pixelmon item model layer0,images/items/exact/0011_galarica_twig.png,OK,16,16
+13,가라두구머리장식,pixelmon:galarica_wreath,assets/pixelmon/textures/item/galarica_wreath.png,Pixelmon item model layer0,images/items/exact/0012_galarica_wreath.png,OK,16,16
+14,가벼운돌,pixelmon:float_stone,assets/pixelmon/textures/item/helditems/floatstone.png,Pixelmon item model layer0,images/items/exact/0013_float_stone.png,OK,16,16
+15,가지지열매,pixelmon:eggant_berry,assets/pixelmon/textures/item/berries/eggantberry.png,Pixelmon item model layer0,images/items/exact/0014_eggant_berry.png,OK,16,16
+16,각성의 돌,pixelmon:dawn_stone,assets/pixelmon/textures/item/evolutionstones/dawnstone.png,Pixelmon item model layer0,images/items/exact/0015_dawn_stone.png,OK,16,16
+17,각성의 돌 각반,pixelmon:dawn_stone_leggings,assets/pixelmon/textures/item/armor/dawnstoneleggings.png,Pixelmon item model layer0,images/items/exact/0016_dawn_stone_leggings.png,OK,16,16
+18,각성의 돌 검,pixelmon:dawn_stone_sword,assets/pixelmon/textures/item/tools/dawnstonesword.png,Pixelmon item model layer0,images/items/exact/0017_dawn_stone_sword.png,OK,16,16
+19,각성의 돌 곡괭이,pixelmon:dawn_stone_pickaxe,assets/pixelmon/textures/item/tools/dawnstonepickaxe.png,Pixelmon item model layer0,images/items/exact/0018_dawn_stone_pickaxe.png,OK,16,16
+20,각성의 돌 괭이,pixelmon:dawn_stone_hoe,assets/pixelmon/textures/item/tools/dawnstonehoe.png,Pixelmon item model layer0,images/items/exact/0019_dawn_stone_hoe.png,OK,16,16
+21,각성의 돌 도끼,pixelmon:dawn_stone_axe,assets/pixelmon/textures/item/tools/dawnstoneaxe.png,Pixelmon item model layer0,images/items/exact/0020_dawn_stone_axe.png,OK,16,16
+22,각성의 돌 망치,pixelmon:dawn_stone_hammer,assets/pixelmon/textures/item/tools/dawnstonehammer.png,Pixelmon item model layer0,images/items/exact/0021_dawn_stone_hammer.png,OK,16,16
+23,각성의 돌 부츠,pixelmon:dawn_stone_boots,assets/pixelmon/textures/item/armor/dawnstoneboots.png,Pixelmon item model layer0,images/items/exact/0022_dawn_stone_boots.png,OK,16,16
+24,각성의 돌 삽,pixelmon:dawn_stone_shovel,assets/pixelmon/textures/item/tools/dawnstoneshovel.png,Pixelmon item model layer0,images/items/exact/0023_dawn_stone_shovel.png,OK,16,16
+25,각성의 돌 조각,pixelmon:dawn_stone_shard,assets/pixelmon/textures/item/evolutionstones/dawnstoneshard.png,Pixelmon item model layer0,images/items/exact/0024_dawn_stone_shard.png,OK,16,16
+26,각성의 돌 투구,pixelmon:dawn_stone_helmet,assets/pixelmon/textures/item/armor/dawnstonehelmet.png,Pixelmon item model layer0,images/items/exact/0025_dawn_stone_helmet.png,OK,16,16
+27,각성의 돌 흉갑,pixelmon:dawn_stone_chestplate,assets/pixelmon/textures/item/armor/dawnstonechestplate.png,Pixelmon item model layer0,images/items/exact/0026_dawn_stone_chestplate.png,OK,16,16
+28,감정의 루비,pixelmon:ruby_mesprit,assets/pixelmon/textures/item/ruby.png,Pixelmon item model layer0,images/items/exact/0027_ruby_mesprit.png,OK,16,16
+29,강철Z,pixelmon:steelium_z,assets/pixelmon/textures/item/helditems/z/steelium_z.png,Pixelmon item model layer0,images/items/exact/0028_steelium_z.png,OK,16,16
+30,강철주얼,pixelmon:steel_gem,assets/pixelmon/textures/item/helditems/gems/steelgem.png,Pixelmon item model layer0,images/items/exact/0029_steel_gem.png,OK,16,16
+31,강철톤나이트,pixelmon:steelixite,assets/pixelmon/textures/item/helditems/mega/steelixite.png,Pixelmon item model layer0,images/items/exact/0030_steelixite.png,OK,16,16
+32,강철플레이트,pixelmon:iron_plate,assets/pixelmon/textures/item/helditems/plates/ironplate.png,Pixelmon item model layer0,images/items/exact/0031_iron_plate.png,OK,16,16
+33,강한 강철 루어,pixelmon:lure_steel_strong,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0032_lure_steel_strong.png,OK,16,16
+34,강한 격투 루어,pixelmon:lure_fighting_strong,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0033_lure_fighting_strong.png,OK,16,16
+35,강한 고스트 루어,pixelmon:lure_ghost_strong,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0034_lure_ghost_strong.png,OK,16,16
+36,강한 노말 루어,pixelmon:lure_normal_strong,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0035_lure_normal_strong.png,OK,16,16
+37,강한 독 루어,pixelmon:lure_poison_strong,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0036_lure_poison_strong.png,OK,16,16
+38,강한 드래곤 루어,pixelmon:lure_dragon_strong,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0037_lure_dragon_strong.png,OK,16,16
+39,강한 땅 루어,pixelmon:lure_ground_strong,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0038_lure_ground_strong.png,OK,16,16
+40,강한 물 루어,pixelmon:lure_water_strong,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0039_lure_water_strong.png,OK,16,16
+41,강한 바위 루어,pixelmon:lure_rock_strong,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0040_lure_rock_strong.png,OK,16,16
+42,강한 벌레 루어,pixelmon:lure_bug_strong,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0041_lure_bug_strong.png,OK,16,16
+43,강한 불 루어,pixelmon:lure_fire_strong,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0042_lure_fire_strong.png,OK,16,16
+44,강한 비행 루어,pixelmon:lure_flying_strong,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0043_lure_flying_strong.png,OK,16,16
+45,강한 숨겨진 특성 루어,pixelmon:lure_ha_strong,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0044_lure_ha_strong.png,OK,16,16
+46,강한 악 루어,pixelmon:lure_dark_strong,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0045_lure_dark_strong.png,OK,16,16
+47,강한 얼음 루어,pixelmon:lure_ice_strong,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0046_lure_ice_strong.png,OK,16,16
+48,강한 에스퍼 루어,pixelmon:lure_psychic_strong,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0047_lure_psychic_strong.png,OK,16,16
+49,강한 이로치 루어,pixelmon:lure_shiny_strong,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0048_lure_shiny_strong.png,OK,16,16
+50,강한 전기 루어,pixelmon:lure_electric_strong,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0049_lure_electric_strong.png,OK,16,16
+51,강한 페어리 루어,pixelmon:lure_fairy_strong,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0050_lure_fairy_strong.png,OK,16,16
+52,강한 풀 루어,pixelmon:lure_grass_strong,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0051_lure_grass_strong.png,OK,16,16
+53,갤럭시단 모자,pixelmon:galactic_helmet,assets/pixelmon/textures/item/armor/galactichelmet.png,Pixelmon item model layer0,images/items/exact/0052_galactic_helmet.png,OK,16,16
+54,갤럭시단 바지,pixelmon:galactic_leggings,assets/pixelmon/textures/item/armor/galacticleggings.png,Pixelmon item model layer0,images/items/exact/0053_galactic_leggings.png,OK,16,16
+55,갤럭시단 장화,pixelmon:galactic_boots,assets/pixelmon/textures/item/armor/galacticboots.png,Pixelmon item model layer0,images/items/exact/0054_galactic_boots.png,OK,16,16
+56,갤럭시단 조끼,pixelmon:galactic_chestplate,assets/pixelmon/textures/item/armor/galacticchestplate.png,Pixelmon item model layer0,images/items/exact/0055_galactic_chestplate.png,OK,16,16
+57,갸라도스나이트,pixelmon:gyaradosite,assets/pixelmon/textures/item/helditems/mega/gyaradosite.png,Pixelmon item model layer0,images/items/exact/0056_gyaradosite.png,OK,16,16
+58,거북왕나이트,pixelmon:blastoisinite,assets/pixelmon/textures/item/helditems/mega/blastoisinite.png,Pixelmon item model layer0,images/items/exact/0057_blastoisinite.png,OK,16,16
+59,걸작찻잔,pixelmon:masterpiece_teacup,assets/pixelmon/textures/item/masterpiece_teacup.png,Pixelmon item model layer0,images/items/exact/0058_masterpiece_teacup.png,OK,16,16
+60,검은 텀블스톤,pixelmon:black_tumblestone,assets/pixelmon/textures/item/black_tumblestone.png,Pixelmon item model layer0,images/items/exact/0059_black_tumblestone.png,OK,16,16
+61,검은띠,pixelmon:black_belt,assets/pixelmon/textures/item/helditems/blackbelt.png,Pixelmon item model layer0,images/items/exact/0060_black_belt.png,OK,16,16
+62,검은색 배지케이스,pixelmon:blackbadgecase,assets/pixelmon/textures/item/badgecases/blackbadgecase.png,Pixelmon item model layer0,images/items/exact/0061_blackbadgecase.png,OK,16,16
+63,검은안경,pixelmon:black_glasses,assets/pixelmon/textures/item/helditems/blackglasses.png,Pixelmon item model layer0,images/items/exact/0062_black_glasses.png,OK,16,16
+64,검은진흙,pixelmon:black_sludge,assets/pixelmon/textures/item/helditems/blacksludge.png,Pixelmon item model layer0,images/items/exact/0063_black_sludge.png,OK,16,16
+65,검은철구,pixelmon:iron_ball,assets/pixelmon/textures/item/helditems/ironball.png,Pixelmon item model layer0,images/items/exact/0064_iron_ball.png,OK,16,16
+66,검은휘석,pixelmon:black_augurite,assets/pixelmon/textures/item/helditems/black_augurite.png,Pixelmon item model layer0,images/items/exact/0065_black_augurite.png,OK,16,16
+67,검정비드로,pixelmon:black_flute,assets/pixelmon/textures/item/battleitems/black_flute.png,Pixelmon item model layer0,images/items/exact/0066_black_flute.png,OK,16,16
+68,게이볼그,pixelmon:gaebolg,assets/pixelmon/textures/item/gaebolg.png,Pixelmon item model layer0,images/items/exact/0067_gaebolg.png,OK,32,32
+69,겨냥표적,pixelmon:ring_target,assets/pixelmon/textures/item/helditems/ringtarget.png,Pixelmon item model layer0,images/items/exact/0068_ring_target.png,OK,16,16
+70,격투Z,pixelmon:fightinium_z,assets/pixelmon/textures/item/helditems/z/fightinium_z.png,Pixelmon item model layer0,images/items/exact/0069_fightinium_z.png,OK,16,16
+71,격투주얼,pixelmon:fighting_gem,assets/pixelmon/textures/item/helditems/gems/fightinggem.png,Pixelmon item model layer0,images/items/exact/0070_fighting_gem.png,OK,16,16
+72,경단진주,pixelmon:pearl_string,assets/pixelmon/textures/item/valuables/pearl_string.png,Pixelmon item model layer0,images/items/exact/0071_pearl_string.png,OK,16,16
+73,경험사탕L,pixelmon:l_exp_candy,assets/pixelmon/textures/item/healingitems/l_exp_candy.png,Pixelmon item model layer0,images/items/exact/0072_l_exp_candy.png,OK,16,16
+74,경험사탕M,pixelmon:m_exp_candy,assets/pixelmon/textures/item/healingitems/m_exp_candy.png,Pixelmon item model layer0,images/items/exact/0073_m_exp_candy.png,OK,16,16
+75,경험사탕S,pixelmon:s_exp_candy,assets/pixelmon/textures/item/healingitems/s_exp_candy.png,Pixelmon item model layer0,images/items/exact/0074_s_exp_candy.png,OK,16,16
+76,경험사탕XL,pixelmon:xl_exp_candy,assets/pixelmon/textures/item/healingitems/xl_exp_candy.png,Pixelmon item model layer0,images/items/exact/0075_xl_exp_candy.png,OK,16,16
+77,경험사탕XS,pixelmon:xs_exp_candy,assets/pixelmon/textures/item/healingitems/xs_exp_candy.png,Pixelmon item model layer0,images/items/exact/0076_xs_exp_candy.png,OK,16,16
+78,고급 상처약,pixelmon:hyper_potion,assets/pixelmon/textures/item/healingitems/hyperpotion.png,Pixelmon item model layer0,images/items/exact/0077_hyper_potion.png,OK,16,16
+79,고대의 몬스터볼 뚜껑,pixelmon:ancient_poke_ball_lid,assets/pixelmon/textures/item/pokeballs/ancient_poke_ball_lid.png,Pixelmon item model layer0,images/items/exact/0078_ancient_poke_ball_lid.png,OK,16,16
+80,고대의 수퍼볼 뚜껑,pixelmon:ancient_great_ball_lid,assets/pixelmon/textures/item/pokeballs/ancient_great_ball_lid.png,Pixelmon item model layer0,images/items/exact/0079_ancient_great_ball_lid.png,OK,16,16
+81,고대의 하이퍼볼 뚜껑,pixelmon:ancient_ultra_ball_lid,assets/pixelmon/textures/item/pokeballs/ancient_ultra_ball_lid.png,Pixelmon item model layer0,images/items/exact/0080_ancient_ultra_ball_lid.png,OK,16,16
+82,고대의 헤비볼,pixelmon:ancient_heavy_ball,assets/pixelmon/textures/item/pokeballs/ancient_heavy_ball.png,Pixelmon item model layer0,images/items/exact/0081_ancient_heavy_ball.png,OK,16,16
+83,고대의 헤비볼 뚜껑,pixelmon:ancient_heavy_ball_lid,assets/pixelmon/textures/item/pokeballs/ancient_heavy_ball_lid.png,Pixelmon item model layer0,images/items/exact/0082_ancient_heavy_ball_lid.png,OK,16,16
+84,고대의금화,pixelmon:relic_gold,assets/pixelmon/textures/item/valuables/relic_gold.png,Pixelmon item model layer0,images/items/exact/0083_relic_gold.png,OK,16,16
+85,고대의동화,pixelmon:relic_copper,assets/pixelmon/textures/item/valuables/relic_copper.png,Pixelmon item model layer0,images/items/exact/0084_relic_copper.png,OK,16,16
+86,고대의은화,pixelmon:relic_silver,assets/pixelmon/textures/item/valuables/relic_silver.png,Pixelmon item model layer0,images/items/exact/0085_relic_silver.png,OK,16,16
+87,고드름플레이트,pixelmon:icicle_plate,assets/pixelmon/textures/item/helditems/plates/icicleplate.png,Pixelmon item model layer0,images/items/exact/0086_icicle_plate.png,OK,16,16
+88,고래왕자물뿌리개,pixelmon:wailmer_pail,assets/pixelmon/textures/item/wailmerpail.png,Pixelmon item model layer0,images/items/exact/0087_wailmer_pail.png,OK,16,16
+89,고스트Z,pixelmon:ghostium_z,assets/pixelmon/textures/item/helditems/z/ghostium_z.png,Pixelmon item model layer0,images/items/exact/0088_ghostium_z.png,OK,16,16
+90,고스트메모리,pixelmon:ghost_memory,assets/pixelmon/textures/item/helditems/ghostmemory.png,Pixelmon item model layer0,images/items/exact/0089_ghost_memory.png,OK,16,16
+91,고스트주얼,pixelmon:ghost_gem,assets/pixelmon/textures/item/helditems/gems/ghostgem.png,Pixelmon item model layer0,images/items/exact/0090_ghost_gem.png,OK,16,16
+92,고스티열매,pixelmon:magost_berry,assets/pixelmon/textures/item/berries/magostberry.png,Pixelmon item model layer0,images/items/exact/0091_magost_berry.png,OK,16,16
+93,고운날개,pixelmon:pretty_feather,assets/pixelmon/textures/item/valuables/pretty_feather.png,Pixelmon item model layer0,images/items/exact/0092_pretty_feather.png,OK,16,16
+94,고운날개,pixelmon:pretty_wing,assets/pixelmon/textures/item/valuables/pretty_wing.png,Pixelmon item model layer0,images/items/exact/0093_pretty_wing.png,OK,16,16
+95,고운모래,pixelmon:soft_sand,assets/pixelmon/textures/item/helditems/softsand.png,Pixelmon item model layer0,images/items/exact/0094_soft_sand.png,OK,16,16
+96,고운비늘,pixelmon:prism_scale,assets/pixelmon/textures/item/helditems/prismscale.png,Pixelmon item model layer0,images/items/exact/0095_prism_scale.png,OK,16,16
+97,고초열매,pixelmon:touga_berry,assets/pixelmon/textures/item/berries/tougaberry.png,Pixelmon item model layer0,images/items/exact/0096_touga_berry.png,OK,16,16
+98,골드 루어 케이스,pixelmon:lure_casing_strong,assets/pixelmon/textures/item/lure_gold.png,Pixelmon item model layer0,images/items/exact/0097_lure_casing_strong.png,OK,16,16
+99,골드스프레이[30분],pixelmon:max_repel,assets/pixelmon/textures/item/max_repel.png,Pixelmon item model layer0,images/items/exact/0098_max_repel.png,OK,16,16
+100,공포플레이트,pixelmon:dread_plate,assets/pixelmon/textures/item/helditems/plates/dreadplate.png,Pixelmon item model layer0,images/items/exact/0099_dread_plate.png,OK,16,16
+101,과사열매,pixelmon:leppa_berry,assets/pixelmon/textures/item/berries/leppaberry.png,Pixelmon item model layer0,images/items/exact/0100_leppa_berry.png,OK,16,16
+102,광각렌즈,pixelmon:wide_lens,assets/pixelmon/textures/item/helditems/widelens.png,Pixelmon item model layer0,images/items/exact/0101_wide_lens.png,OK,16,16
+103,괴상한패치,pixelmon:dubious_disc,assets/pixelmon/textures/item/helditems/dubiousdisc.png,Pixelmon item model layer0,images/items/exact/0102_dubious_disc.png,OK,16,16
+104,교정깁스,pixelmon:macho_brace,assets/pixelmon/textures/item/helditems/machobrace.png,Pixelmon item model layer0,images/items/exact/0103_macho_brace.png,OK,16,16
+105,교환기계 모니터,pixelmon:trade_monitor,assets/pixelmon/textures/item/tradingmachinepieces/tradingmonitor.png,Pixelmon item model layer0,images/items/exact/0104_trade_monitor.png,OK,16,16
+106,교환기계 몸체,pixelmon:trade_panel,assets/pixelmon/textures/item/tradingmachinepieces/tradingpanel.png,Pixelmon item model layer0,images/items/exact/0105_trade_panel.png,OK,16,16
+107,교환기계 오른쪽 장치,pixelmon:trade_holder_right,assets/pixelmon/textures/item/tradingmachinepieces/tradingholderr.png,Pixelmon item model layer0,images/items/exact/0106_trade_holder_right.png,OK,16,16
+108,교환기계 왼쪽 장치,pixelmon:trade_holder_left,assets/pixelmon/textures/item/tradingmachinepieces/tradingholderl.png,Pixelmon item model layer0,images/items/exact/0107_trade_holder_left.png,OK,16,16
+109,구근,pixelmon:absorb_bulb,assets/pixelmon/textures/item/helditems/absorbbulb.png,Pixelmon item model layer0,images/items/exact/0108_absorb_bulb.png,OK,16,16
+110,구름아이스,pixelmon:casteliacone,assets/pixelmon/textures/item/healingitems/casteliacone.png,Pixelmon item model layer0,images/items/exact/0109_casteliacone.png,OK,16,16
+111,구애머리띠,pixelmon:choice_band,assets/pixelmon/textures/item/helditems/choiceband.png,Pixelmon item model layer0,images/items/exact/0110_choice_band.png,OK,16,16
+112,구애스카프,pixelmon:choice_scarf,assets/pixelmon/textures/item/helditems/choicescarf.png,Pixelmon item model layer0,images/items/exact/0111_choice_scarf.png,OK,16,16
+113,구애안경,pixelmon:choice_specs,assets/pixelmon/textures/item/helditems/choicespecs.png,Pixelmon item model layer0,images/items/exact/0112_choice_specs.png,OK,16,16
+114,굴레의항아리,pixelmon:prison_bottle,assets/pixelmon/textures/item/prison_bottle.png,Pixelmon item model layer0,images/items/exact/0113_prison_bottle.png,OK,16,16
+115,굵은뼈,pixelmon:thick_club,assets/pixelmon/textures/item/helditems/thickclub.png,Pixelmon item model layer0,images/items/exact/0114_thick_club.png,OK,16,16
+116,귀중한뼈,pixelmon:rare_bone,assets/pixelmon/textures/item/valuables/rare_bone.png,Pixelmon item model layer0,images/items/exact/0115_rare_bone.png,OK,16,16
+117,규살열매,pixelmon:apicot_berry,assets/pixelmon/textures/item/berries/apicotberry.png,Pixelmon item model layer0,images/items/exact/0116_apicot_berry.png,OK,16,16
+118,그라시데아꽃,pixelmon:gracidea,assets/pixelmon/textures/item/gracidea.png,Pixelmon 9.4.0 actual resource texture,images/items/exact/0117_gracidea.png,OK,16,16
+119,그라운드메모리,pixelmon:ground_memory,assets/pixelmon/textures/item/helditems/groundmemory.png,Pixelmon item model layer0,images/items/exact/0118_ground_memory.png,OK,16,16
+120,그라운드코트,pixelmon:terrain_extender,assets/pixelmon/textures/item/helditems/terrain_extender.png,Pixelmon item model layer0,images/items/exact/0119_terrain_extender.png,OK,16,16
+121,그랑블루마운틴,pixelmon:komala_coffee,assets/pixelmon/textures/item/komala_coffee.png,Pixelmon item model layer0,images/items/exact/0120_komala_coffee.png,OK,16,16
+122,그래스메모리,pixelmon:grass_memory,assets/pixelmon/textures/item/helditems/grassmemory.png,Pixelmon item model layer0,images/items/exact/0121_grass_memory.png,OK,16,16
+123,그래스시드,pixelmon:grassy_seed,assets/pixelmon/textures/item/helditems/grassy_seed.png,Pixelmon item model layer0,images/items/exact/0122_grassy_seed.png,OK,16,16
+124,그린베리 보트(상자 포함),pixelmon:green_berry_wood_chest_boat,assets/pixelmon/textures/item/green_berry_wood_chest_boat.png,Pixelmon item model layer0,images/items/exact/0123_green_berry_wood_chest_boat.png,OK,16,16
+125,그린쥬스,pixelmon:green_juice,assets/pixelmon/textures/item/evivitems/green_juice.png,Pixelmon item model layer0,images/items/exact/0124_green_juice.png,OK,16,16
+126,근력 날개,pixelmon:muscle_wing,assets/pixelmon/textures/item/healingitems/muscle_wing.png,Pixelmon item model layer0,images/items/exact/0125_muscle_wing.png,OK,16,16
+127,근력날개,pixelmon:muscle_feather,assets/pixelmon/textures/item/healingitems/muscle_feather.png,Pixelmon item model layer0,images/items/exact/0126_muscle_feather.png,OK,16,16
+128,금 망치,pixelmon:gold_hammer,assets/pixelmon/textures/item/tools/goldhammer.png,Pixelmon item model layer0,images/items/exact/0127_gold_hammer.png,OK,16,16
+129,금 잎,pixelmon:gold_leaf,assets/pixelmon/textures/item/valuables/gold_leaf.png,Pixelmon item model layer0,images/items/exact/0128_gold_leaf.png,OK,16,16
+130,금강옥,pixelmon:adamant_orb,assets/pixelmon/textures/item/helditems/adamant_orb.png,Pixelmon item model layer0,images/items/exact/0129_adamant_orb.png,OK,16,16
+131,금구슬,pixelmon:nugget,assets/pixelmon/textures/item/valuables/nugget.png,Pixelmon item model layer0,images/items/exact/0130_nugget.png,OK,16,16
+132,금속코트,pixelmon:metal_coat,assets/pixelmon/textures/item/helditems/metalcoat.png,Pixelmon item model layer0,images/items/exact/0131_metal_coat.png,OK,16,16
+133,금속파우더,pixelmon:metal_powder,assets/pixelmon/textures/item/helditems/metalpowder.png,Pixelmon item model layer0,images/items/exact/0132_metal_powder.png,OK,16,16
+134,금왕관,pixelmon:gold_bottle_cap,assets/pixelmon/textures/item/evivitems/golden_bottlecap.png,Pixelmon item model layer0,images/items/exact/0133_gold_bottle_cap.png,OK,16,16
+135,기가톤 뚜껑,pixelmon:gigaton_ball_lid,assets/pixelmon/textures/item/pokeballs/gigaton_ball_lid.png,Pixelmon item model layer0,images/items/exact/0134_gigaton_ball_lid.png,OK,16,16
+136,기가톤볼,pixelmon:gigaton_ball,assets/pixelmon/textures/item/pokeballs/gigaton_ball.png,Pixelmon item model layer0,images/items/exact/0135_gigaton_ball.png,OK,16,16
+137,기력의덩어리,pixelmon:max_revive,assets/pixelmon/textures/item/healingitems/maxrevive.png,Pixelmon item model layer0,images/items/exact/0136_max_revive.png,OK,16,16
+138,기력의조각,pixelmon:revive,assets/pixelmon/textures/item/healingitems/revive.png,Pixelmon item model layer0,images/items/exact/0137_revive.png,OK,16,16
+139,기믹골 동전,pixelmon:gimmighoul_coin,assets/pixelmon/textures/item/gimmighoul_coin.png,Pixelmon item model layer0,images/items/exact/0138_gimmighoul_coin.png,OK,16,16
+140,기적의씨,pixelmon:miracle_seed,assets/pixelmon/textures/item/helditems/miracleseed.png,Pixelmon item model layer0,images/items/exact/0139_miracle_seed.png,OK,16,16
+141,기합의띠,pixelmon:focus_sash,assets/pixelmon/textures/item/helditems/focussash.png,Pixelmon item model layer0,images/items/exact/0140_focus_sash.png,OK,16,16
+142,기합의머리띠,pixelmon:focus_band,assets/pixelmon/textures/item/helditems/focusband.png,Pixelmon item model layer0,images/items/exact/0141_focus_band.png,OK,16,16
+143,깜까미나이트,pixelmon:sablenite,assets/pixelmon/textures/item/helditems/mega/sablenite.png,Pixelmon item model layer0,images/items/exact/0142_sablenite.png,OK,16,16
+144,깨진포트,pixelmon:cracked_pot,assets/pixelmon/textures/item/helditems/cracked_pot.png,Pixelmon item model layer0,images/items/exact/0143_cracked_pot.png,OK,16,16
+145,꼬리훈제,pixelmon:curry_smoke_poke,assets/pixelmon/textures/item/curry/ingredients/smoke_poke_tail.png,Pixelmon item model layer0,images/items/exact/0144_curry_smoke_poke.png,OK,32,32
+146,꼬시개열매,pixelmon:passho_berry,assets/pixelmon/textures/item/berries/passhoberry.png,Pixelmon item model layer0,images/items/exact/0145_passho_berry.png,OK,16,16
+147,꽃사탕공예,pixelmon:sweet_flower,assets/pixelmon/textures/item/sweets/flower_sweet.png,Pixelmon item model layer0,images/items/exact/0146_sweet_flower.png,OK,16,16
+148,꽃향로,pixelmon:rose_incense,assets/pixelmon/textures/item/helditems/roseincense.png,Pixelmon item model layer0,images/items/exact/0147_rose_incense.png,OK,16,16
+149,꿀맛사과,pixelmon:syrupy_apple,assets/pixelmon/textures/item/evoitems/syrupy_apple.png,Pixelmon item model layer0,images/items/exact/0148_syrupy_apple.png,OK,16,16
+150,끈기갈고리손톱,pixelmon:grip_claw,assets/pixelmon/textures/item/helditems/gripclaw.png,Pixelmon item model layer0,images/items/exact/0149_grip_claw.png,OK,16,16
+151,끈적끈적바늘,pixelmon:sticky_barb,assets/pixelmon/textures/item/helditems/stickybomb.png,Pixelmon item model layer0,images/items/exact/0150_sticky_barb.png,OK,16,16
+152,나무 망치,pixelmon:wood_hammer,assets/pixelmon/textures/item/tools/woodhammer.png,Pixelmon item model layer0,images/items/exact/0151_wood_hammer.png,OK,16,16
+153,나무 베이스,pixelmon:wooden_base,assets/pixelmon/textures/item/pokeballs/wooden_base.png,Pixelmon item model layer0,images/items/exact/0152_wooden_base.png,OK,16,16
+154,나무열매쥬스,pixelmon:berry_juice,assets/pixelmon/textures/item/healingitems/berryjuice.png,Pixelmon item model layer0,images/items/exact/0153_berry_juice.png,OK,16,16
+155,나무킹나이트,pixelmon:sceptilite,assets/pixelmon/textures/item/helditems/mega/sceptilite.png,Pixelmon item model layer0,images/items/exact/0154_sceptilite.png,OK,16,16
+156,낡은 낚싯대,pixelmon:old_rod,assets/pixelmon/textures/item/oldrod.png,Pixelmon item model layer0,images/items/exact/0155_old_rod.png,OK,16,16
+157,네더라이트 망치,pixelmon:netherite_hammer,assets/pixelmon/textures/item/tools/netheritehammer.png,Pixelmon item model layer0,images/items/exact/0156_netherite_hammer.png,OK,16,16
+158,네스트볼,pixelmon:nest_ball,assets/pixelmon/textures/item/pokeballs/nest_ball.png,Pixelmon item model layer0,images/items/exact/0157_nest_ball.png,OK,16,16
+159,네스트볼 뚜껑,pixelmon:nest_ball_lid,assets/pixelmon/textures/item/pokeballs/nest_ball_lid.png,Pixelmon item model layer0,images/items/exact/0158_nest_ball_lid.png,OK,16,16
+160,네오 플라스마단 장화,pixelmon:neo_plasma_boots,assets/pixelmon/textures/item/armor/neoplasmaboots.png,Pixelmon item model layer0,images/items/exact/0159_neo_plasma_boots.png,OK,16,16
+161,네오플라스마단 모자,pixelmon:neo_plasma_helmet,assets/pixelmon/textures/item/armor/neoplasmahelmet.png,Pixelmon item model layer0,images/items/exact/0160_neo_plasma_helmet.png,OK,16,16
+162,네오플라스마단 바지,pixelmon:neo_plasma_leggings,assets/pixelmon/textures/item/armor/neoplasmaleggings.png,Pixelmon item model layer0,images/items/exact/0161_neo_plasma_leggings.png,OK,16,16
+163,네오플라스마단 조끼,pixelmon:neo_plasma_chestplate,assets/pixelmon/textures/item/armor/neoplasmachestplate.png,Pixelmon item model layer0,images/items/exact/0162_neo_plasma_chestplate.png,OK,16,16
+164,네잎사탕공예,pixelmon:sweet_clover,assets/pixelmon/textures/item/sweets/clover_sweet.png,Pixelmon item model layer0,images/items/exact/0163_sweet_clover.png,OK,16,16
+165,넷트볼,pixelmon:net_ball,assets/pixelmon/textures/item/pokeballs/net_ball.png,Pixelmon item model layer0,images/items/exact/0164_net_ball.png,OK,16,16
+166,넷트볼 뚜껑,pixelmon:net_ball_lid,assets/pixelmon/textures/item/pokeballs/net_ball_lid.png,Pixelmon item model layer0,images/items/exact/0165_net_ball_lid.png,OK,16,16
+167,노란 베리 보트 (상자 포함),pixelmon:yellow_berry_wood_chest_boat,assets/pixelmon/textures/item/yellow_berry_wood_chest_boat.png,Pixelmon item model layer0,images/items/exact/0166_yellow_berry_wood_chest_boat.png,OK,16,16
+168,노란색 배지케이스,pixelmon:yellowbadgecase,assets/pixelmon/textures/item/badgecases/yellowbadgecase.png,Pixelmon item model layer0,images/items/exact/0167_yellowbadgecase.png,OK,16,16
+169,노란열매 나무 보트,pixelmon:yellow_berry_wood_boat,assets/pixelmon/textures/item/block/berry_yellow_boat.png,Pixelmon item model layer0,images/items/exact/0168_yellow_berry_wood_boat.png,OK,16,16
+170,노랑비드로,pixelmon:yellow_flute,assets/pixelmon/textures/item/battleitems/yellow_flute.png,Pixelmon item model layer0,images/items/exact/0169_yellow_flute.png,OK,16,16
+171,노말Z,pixelmon:normalium_z,assets/pixelmon/textures/item/helditems/z/normalium_z.png,Pixelmon item model layer0,images/items/exact/0170_normalium_z.png,OK,16,16
+172,노말주얼,pixelmon:normal_gem,assets/pixelmon/textures/item/helditems/gems/normalgem.png,Pixelmon item model layer0,images/items/exact/0171_normal_gem.png,OK,16,16
+173,노멜열매,pixelmon:nomel_berry,assets/pixelmon/textures/item/berries/nomelberry.png,Pixelmon item model layer0,images/items/exact/0172_nomel_berry.png,OK,16,16
+174,녹색 탱크,pixelmon:green_tank,assets/pixelmon/textures/item/clonerpieces/clonergreen.png,Pixelmon item model layer0,images/items/exact/0173_green_tank.png,OK,16,16
+175,녹슨검,pixelmon:rusted_sword,assets/pixelmon/textures/item/helditems/rusted_sword.png,Pixelmon item model layer0,images/items/exact/0174_rusted_sword.png,OK,16,16
+176,녹슨방패,pixelmon:rusted_shield,assets/pixelmon/textures/item/helditems/rusted_shield.png,Pixelmon item model layer0,images/items/exact/0175_rusted_shield.png,OK,16,16
+177,녹지않는얼음,pixelmon:never_melt_ice,assets/pixelmon/textures/item/helditems/nevermeltice.png,Pixelmon item model layer0,images/items/exact/0176_never_melt_ice.png,OK,16,16
+178,누리레느Z,pixelmon:primarium_z,assets/pixelmon/textures/item/helditems/z/primarium_z.png,Pixelmon item model layer0,images/items/exact/0177_primarium_z.png,OK,16,16
+179,눈덩이,pixelmon:snowball,assets/pixelmon/textures/item/helditems/snowball.png,Pixelmon item model layer0,images/items/exact/0178_snowball.png,OK,16,16
+180,눈설왕나이트,pixelmon:abomasite,assets/pixelmon/textures/item/helditems/mega/abomasite.png,Pixelmon item model layer0,images/items/exact/0179_abomasite.png,OK,16,16
+181,느림보꼬리,pixelmon:lagging_tail,assets/pixelmon/textures/item/helditems/laggingtail.png,Pixelmon item model layer0,images/items/exact/0180_lagging_tail.png,OK,16,16
+182,다부니나이트,pixelmon:audinite,assets/pixelmon/textures/item/helditems/mega/audinite.png,Pixelmon item model layer0,images/items/exact/0181_audinite.png,OK,16,16
+183,다우징머신,pixelmon:item_finder,assets/pixelmon/textures/item/itemfindernohit.png,Pixelmon item model layer0,images/items/exact/0182_item_finder.png,OK,16,16
+184,다이 수프,pixelmon:max_soup,assets/pixelmon/textures/item/max_soup.png,Pixelmon item model layer0,images/items/exact/0183_max_soup.png,OK,16,16
+185,다이맥스사탕,pixelmon:dynamax_candy,assets/pixelmon/textures/item/dynamax_candy.png,Pixelmon item model layer0,images/items/exact/0184_dynamax_candy.png,OK,16,16
+186,다이브볼,pixelmon:dive_ball,assets/pixelmon/textures/item/pokeballs/dive_ball.png,Pixelmon item model layer0,images/items/exact/0185_dive_ball.png,OK,16,16
+187,다이브볼 뚜껑,pixelmon:dive_ball_lid,assets/pixelmon/textures/item/pokeballs/dive_ball_lid.png,Pixelmon item model layer0,images/items/exact/0186_dive_ball_lid.png,OK,16,16
+188,다이아 망치,pixelmon:diamond_hammer,assets/pixelmon/textures/item/tools/diamondhammer.png,Pixelmon item model layer0,images/items/exact/0187_diamond_hammer.png,OK,16,16
+189,다크메모리,pixelmon:dark_memory,assets/pixelmon/textures/item/helditems/darkmemory.png,Pixelmon item model layer0,images/items/exact/0188_dark_memory.png,OK,16,16
+190,다크볼,pixelmon:dusk_ball,assets/pixelmon/textures/item/pokeballs/dusk_ball.png,Pixelmon item model layer0,images/items/exact/0189_dusk_ball.png,OK,16,16
+191,다크볼 뚜껑,pixelmon:dusk_ball_lid,assets/pixelmon/textures/item/pokeballs/dusk_ball_lid.png,Pixelmon item model layer0,images/items/exact/0190_dusk_ball_lid.png,OK,16,16
+192,다크펫나이트,pixelmon:banettite,assets/pixelmon/textures/item/helditems/mega/banettite.png,Pixelmon item model layer0,images/items/exact/0191_banettite.png,OK,16,16
+193,다홍꿀,pixelmon:red_nectar,assets/pixelmon/textures/item/nectar/rednectar.png,Pixelmon item model layer0,images/items/exact/0192_red_nectar.png,OK,16,16
+194,달의 돌,pixelmon:moon_stone,assets/pixelmon/textures/item/evolutionstones/moonstone.png,Pixelmon item model layer0,images/items/exact/0193_moon_stone.png,OK,16,16
+195,달의 돌 각반,pixelmon:moon_stone_leggings,assets/pixelmon/textures/item/armor/moonstoneleggings.png,Pixelmon item model layer0,images/items/exact/0194_moon_stone_leggings.png,OK,16,16
+196,달의 돌 검,pixelmon:moon_stone_sword,assets/pixelmon/textures/item/tools/moonstonesword.png,Pixelmon item model layer0,images/items/exact/0195_moon_stone_sword.png,OK,16,16
+197,달의 돌 곡괭이,pixelmon:moon_stone_pickaxe,assets/pixelmon/textures/item/tools/moonstonepickaxe.png,Pixelmon item model layer0,images/items/exact/0196_moon_stone_pickaxe.png,OK,16,16
+198,달의 돌 괭이,pixelmon:moon_stone_hoe,assets/pixelmon/textures/item/tools/moonstonehoe.png,Pixelmon item model layer0,images/items/exact/0197_moon_stone_hoe.png,OK,16,16
+199,달의 돌 도끼,pixelmon:moon_stone_axe,assets/pixelmon/textures/item/tools/moonstoneaxe.png,Pixelmon item model layer0,images/items/exact/0198_moon_stone_axe.png,OK,16,16
+200,달의 돌 망치,pixelmon:moon_stone_hammer,assets/pixelmon/textures/item/tools/moonstonehammer.png,Pixelmon item model layer0,images/items/exact/0199_moon_stone_hammer.png,OK,16,16
+201,달의 돌 부츠,pixelmon:moon_stone_boots,assets/pixelmon/textures/item/armor/moonstoneboots.png,Pixelmon item model layer0,images/items/exact/0200_moon_stone_boots.png,OK,16,16
+202,달의 돌 삽,pixelmon:moon_stone_shovel,assets/pixelmon/textures/item/tools/moonstoneshovel.png,Pixelmon item model layer0,images/items/exact/0201_moon_stone_shovel.png,OK,16,16
+203,달의 돌 조각,pixelmon:moon_stone_shard,assets/pixelmon/textures/item/evolutionstones/moonstoneshard.png,Pixelmon item model layer0,images/items/exact/0202_moon_stone_shard.png,OK,16,16
+204,달의 돌 투구,pixelmon:moon_stone_helmet,assets/pixelmon/textures/item/armor/moonstonehelmet.png,Pixelmon item model layer0,images/items/exact/0203_moon_stone_helmet.png,OK,16,16
+205,달의 돌 흉갑,pixelmon:moon_stone_chestplate,assets/pixelmon/textures/item/armor/moonstonechestplate.png,Pixelmon item model layer0,images/items/exact/0204_moon_stone_chestplate.png,OK,16,16
+206,달인의띠,pixelmon:expert_belt,assets/pixelmon/textures/item/helditems/expertbelt.png,Pixelmon item model layer0,images/items/exact/0205_expert_belt.png,OK,16,16
+207,달콤한사과,pixelmon:sweet_apple,assets/pixelmon/textures/item/evoitems/sweet_apple.png,Pixelmon item model layer0,images/items/exact/0206_sweet_apple.png,OK,16,16
+208,대단한 낚싯대,pixelmon:super_rod,assets/pixelmon/textures/item/superrod.png,Pixelmon item model layer0,images/items/exact/0207_super_rod.png,OK,16,16
+209,대장의징표,pixelmon:leaders_crest,assets/pixelmon/textures/item/helditems/leaders_crest.png,Pixelmon item model layer0,images/items/exact/0208_leaders_crest.png,OK,16,16
+210,대지플레이트,pixelmon:earth_plate,assets/pixelmon/textures/item/helditems/plates/earthplate.png,Pixelmon item model layer0,images/items/exact/0209_earth_plate.png,OK,16,16
+211,대짱이나이트,pixelmon:swampertite,assets/pixelmon/textures/item/helditems/mega/swampertite.png,Pixelmon item model layer0,images/items/exact/0210_swampertite.png,OK,16,16
+212,대파,pixelmon:leek,assets/pixelmon/textures/item/helditems/leek.png,Pixelmon item model layer0,images/items/exact/0211_leek.png,OK,16,16
+213,더트자전거,pixelmon:acro_bike,assets/pixelmon/textures/item/bikes/acro.png,Pixelmon item model layer0,images/items/exact/0212_acro_bike.png,OK,16,16
+214,더트자전거 프레임,pixelmon:acro_bike_frame,assets/pixelmon/textures/item/bikes/acro_frame.png,Pixelmon item model layer0,images/items/exact/0213_acro_bike_frame.png,OK,16,16
+215,데인저스프,pixelmon:perilous_soup,assets/pixelmon/textures/item/perilous_soup.png,Pixelmon item model layer0,images/items/exact/0214_perilous_soup.png,OK,16,16
+216,독Z,pixelmon:poisonium_z,assets/pixelmon/textures/item/helditems/z/poisonium_z.png,Pixelmon item model layer0,images/items/exact/0215_poisonium_z.png,OK,16,16
+217,독바늘,pixelmon:poison_barb,assets/pixelmon/textures/item/helditems/poisonbarb.png,Pixelmon item model layer0,images/items/exact/0216_poison_barb.png,OK,16,16
+218,독주얼,pixelmon:poison_gem,assets/pixelmon/textures/item/helditems/gems/poisongem.png,Pixelmon item model layer0,images/items/exact/0217_poison_gem.png,OK,16,16
+219,독침붕나이트,pixelmon:beedrillite,assets/pixelmon/textures/item/helditems/mega/beedrillite.png,Pixelmon item model layer0,images/items/exact/0218_beedrillite.png,OK,16,16
+220,돌 망치,pixelmon:stone_hammer,assets/pixelmon/textures/item/tools/stonehammer.png,Pixelmon item model layer0,images/items/exact/0219_stone_hammer.png,OK,16,16
+221,돌격조끼,pixelmon:assault_vest,assets/pixelmon/textures/item/helditems/assaultvest.png,Pixelmon item model layer0,images/items/exact/0220_assault_vest.png,OK,16,16
+222,동글동글돌,pixelmon:oval_stone,assets/pixelmon/textures/item/helditems/ovalstone.png,Pixelmon item model layer0,images/items/exact/0221_oval_stone.png,OK,16,16
+223,동상 치료제,pixelmon:ice_heal,assets/pixelmon/textures/item/healingitems/iceheal.png,Pixelmon item model layer0,images/items/exact/0222_ice_heal.png,OK,16,16
+224,두리열매,pixelmon:durin_berry,assets/pixelmon/textures/item/berries/durinberry.png,Pixelmon item model layer0,images/items/exact/0223_durin_berry.png,OK,16,16
+225,드래곤Z,pixelmon:dragonium_z,assets/pixelmon/textures/item/helditems/z/dragonium_z.png,Pixelmon item model layer0,images/items/exact/0224_dragonium_z.png,OK,16,16
+226,드래곤메모리,pixelmon:dragon_memory,assets/pixelmon/textures/item/helditems/dragonmemory.png,Pixelmon item model layer0,images/items/exact/0225_dragon_memory.png,OK,16,16
+227,드래곤주얼,pixelmon:dragon_gem,assets/pixelmon/textures/item/helditems/gems/dragongem.png,Pixelmon item model layer0,images/items/exact/0226_dragon_gem.png,OK,16,16
+228,드림볼,pixelmon:dream_ball,assets/pixelmon/textures/item/pokeballs/dream_ball.png,Pixelmon item model layer0,images/items/exact/0227_dream_ball.png,OK,16,16
+229,디안시나이트,pixelmon:diancite,assets/pixelmon/textures/item/helditems/mega/diancite.png,Pixelmon item model layer0,images/items/exact/0228_diancite.png,OK,16,16
+230,디펜드업,pixelmon:x_defense,assets/pixelmon/textures/item/battleitems/xdefense.png,Pixelmon item model layer0,images/items/exact/0229_x_defense.png,OK,16,16
+231,따라큐Z,pixelmon:mimikium_z,assets/pixelmon/textures/item/helditems/z/mimikium_z.png,Pixelmon item model layer0,images/items/exact/0230_mimikium_z.png,OK,16,16
+232,딱딱한돌,pixelmon:hard_stone,assets/pixelmon/textures/item/helditems/hardstone.png,Pixelmon item model layer0,images/items/exact/0231_hard_stone.png,OK,16,16
+233,딸기사탕공예,pixelmon:sweet_strawberry,assets/pixelmon/textures/item/sweets/strawberry_sweet.png,Pixelmon item model layer0,images/items/exact/0232_sweet_strawberry.png,OK,16,16
+234,땅Z,pixelmon:groundium_z,assets/pixelmon/textures/item/helditems/z/groundium_z.png,Pixelmon item model layer0,images/items/exact/0233_groundium_z.png,OK,16,16
+235,땅주얼,pixelmon:ground_gem,assets/pixelmon/textures/item/helditems/gems/groundgem.png,Pixelmon item model layer0,images/items/exact/0234_ground_gem.png,OK,16,16
+236,또뽀열매,pixelmon:grepa_berry,assets/pixelmon/textures/item/berries/grepaberry.png,Pixelmon item model layer0,images/items/exact/0235_grepa_berry.png,OK,16,16
+237,뜨거운바위,pixelmon:heat_rock,assets/pixelmon/textures/item/helditems/heatrock.png,Pixelmon item model layer0,images/items/exact/0236_heat_rock.png,OK,16,16
+238,라부탐열매,pixelmon:rabuta_berry,assets/pixelmon/textures/item/berries/rabutaberry.png,Pixelmon item model layer0,images/items/exact/0237_rabuta_berry.png,OK,16,16
+239,라티아스나이트,pixelmon:latiasite,assets/pixelmon/textures/item/helditems/mega/latiasite.png,Pixelmon item model layer0,images/items/exact/0238_latiasite.png,OK,16,16
+240,라티오스나이트,pixelmon:latiosite,assets/pixelmon/textures/item/helditems/mega/latiosite.png,Pixelmon item model layer0,images/items/exact/0239_latiosite.png,OK,16,16
+241,락메모리,pixelmon:rock_memory,assets/pixelmon/textures/item/helditems/rockmemory.png,Pixelmon item model layer0,images/items/exact/0240_rock_memory.png,OK,16,16
+242,랑사열매,pixelmon:lansat_berry,assets/pixelmon/textures/item/berries/lansatberry.png,Pixelmon item model layer0,images/items/exact/0241_lansat_berry.png,OK,16,16
+243,러브러브볼,pixelmon:love_ball,assets/pixelmon/textures/item/pokeballs/love_ball.png,Pixelmon item model layer0,images/items/exact/0242_love_ball.png,OK,16,16
+244,러브러브볼 뚜껑,pixelmon:love_ball_lid,assets/pixelmon/textures/item/pokeballs/love_ball_lid.png,Pixelmon item model layer0,images/items/exact/0243_love_ball_lid.png,OK,16,16
+245,럭셔리볼,pixelmon:luxury_ball,assets/pixelmon/textures/item/pokeballs/luxury_ball.png,Pixelmon item model layer0,images/items/exact/0244_luxury_ball.png,OK,16,16
+246,럭셔리볼 뚜껑,pixelmon:luxury_ball_lid,assets/pixelmon/textures/item/pokeballs/luxury_ball_lid.png,Pixelmon item model layer0,images/items/exact/0245_luxury_ball_lid.png,OK,16,16
+247,럭키펀치,pixelmon:lucky_punch,assets/pixelmon/textures/item/helditems/luckypunch.png,Pixelmon item model layer0,images/items/exact/0246_lucky_punch.png,OK,16,16
+248,레드베리 상자 보트,pixelmon:red_berry_wood_chest_boat,assets/pixelmon/textures/item/red_berry_wood_chest_boat.png,Pixelmon item model layer0,images/items/exact/0247_red_berry_wood_chest_boat.png,OK,16,16
+249,레드쥬스,pixelmon:red_juice,assets/pixelmon/textures/item/evivitems/red_juice.png,Pixelmon item model layer0,images/items/exact/0248_red_juice.png,OK,16,16
+250,레드카드,pixelmon:red_card,assets/pixelmon/textures/item/helditems/redcard.png,Pixelmon item model layer0,images/items/exact/0249_red_card.png,OK,16,16
+251,레벨볼,pixelmon:level_ball,assets/pixelmon/textures/item/pokeballs/level_ball.png,Pixelmon item model layer0,images/items/exact/0250_level_ball.png,OK,16,16
+252,레벨볼 뚜껑,pixelmon:level_ball_lid,assets/pixelmon/textures/item/pokeballs/level_ball_lid.png,Pixelmon item model layer0,images/items/exact/0251_level_ball_lid.png,OK,16,16
+253,레전드플레이트,pixelmon:legend_plate,assets/pixelmon/textures/item/helditems/plates/legendplate.png,Pixelmon item model layer0,images/items/exact/0252_legend_plate.png,OK,16,16
+254,로매열매,pixelmon:hondew_berry,assets/pixelmon/textures/item/berries/hondewberry.png,Pixelmon item model layer0,images/items/exact/0253_hondew_berry.png,OK,16,16
+255,로셀열매,pixelmon:roseli_berry,assets/pixelmon/textures/item/berries/roseliberry.png,Pixelmon item model layer0,images/items/exact/0254_roseli_berry.png,OK,16,16
+256,로즈레이티,pixelmon:roserade_tea,assets/pixelmon/textures/item/roserade_tea.png,Pixelmon item model layer0,images/items/exact/0255_roserade_tea.png,OK,16,16
+257,로켓단 모자,pixelmon:rocket_helmet,assets/pixelmon/textures/item/armor/rockethelmet.png,Pixelmon item model layer0,images/items/exact/0256_rocket_helmet.png,OK,16,16
+258,로켓단 바지,pixelmon:rocket_leggings,assets/pixelmon/textures/item/armor/rocketleggings.png,Pixelmon item model layer0,images/items/exact/0257_rocket_leggings.png,OK,16,16
+259,로켓단 장화,pixelmon:rocket_boots,assets/pixelmon/textures/item/armor/rocketboots.png,Pixelmon item model layer0,images/items/exact/0258_rocket_boots.png,OK,16,16
+260,로켓단 조끼,pixelmon:rocket_chestplate,assets/pixelmon/textures/item/armor/rocketchestplate.png,Pixelmon item model layer0,images/items/exact/0259_rocket_chestplate.png,OK,16,16
+261,로플열매,pixelmon:chople_berry,assets/pixelmon/textures/item/berries/chopleberry.png,Pixelmon item model layer0,images/items/exact/0260_chople_berry.png,OK,16,16
+262,루가루암Z,pixelmon:lycanium_z,assets/pixelmon/textures/item/helditems/z/lycanium_z.png,Pixelmon item model layer0,images/items/exact/0261_lycanium_z.png,OK,16,16
+263,루기아의 눈,pixelmon:eye_of_lugia,assets/pixelmon/textures/item/eye_of_lugia.png,Pixelmon item model layer0,images/items/exact/0262_eye_of_lugia.png,OK,16,16
+264,루나아라Z,pixelmon:lunalium_z,assets/pixelmon/textures/item/helditems/z/lunalium_z.png,Pixelmon item model layer0,images/items/exact/0263_lunalium_z.png,OK,16,16
+265,루미열매,pixelmon:charti_berry,assets/pixelmon/textures/item/berries/chartiberry.png,Pixelmon item model layer0,images/items/exact/0264_charti_berry.png,OK,16,16
+266,루베열매,pixelmon:belue_berry,assets/pixelmon/textures/item/berries/belueberry.png,Pixelmon item model layer0,images/items/exact/0265_belue_berry.png,OK,16,16
+267,루비,pixelmon:ruby,assets/pixelmon/textures/item/ruby.png,Pixelmon item model layer0,images/items/exact/0266_ruby.png,OK,16,16
+268,루비 검,pixelmon:ruby_sword,assets/pixelmon/textures/item/tools/rubysword.png,Pixelmon item model layer0,images/items/exact/0267_ruby_sword.png,OK,16,16
+269,루비 곡괭이,pixelmon:ruby_pickaxe,assets/pixelmon/textures/item/tools/rubypickaxe.png,Pixelmon item model layer0,images/items/exact/0268_ruby_pickaxe.png,OK,16,16
+270,루비 괭이,pixelmon:ruby_hoe,assets/pixelmon/textures/item/tools/rubyhoe.png,Pixelmon item model layer0,images/items/exact/0269_ruby_hoe.png,OK,16,16
+271,루비 도끼,pixelmon:ruby_axe,assets/pixelmon/textures/item/tools/rubyaxe.png,Pixelmon item model layer0,images/items/exact/0270_ruby_axe.png,OK,16,16
+272,루비 망치,pixelmon:ruby_hammer,assets/pixelmon/textures/item/tools/rubyhammer.png,Pixelmon item model layer0,images/items/exact/0271_ruby_hammer.png,OK,16,16
+273,루비 삽,pixelmon:ruby_shovel,assets/pixelmon/textures/item/tools/rubyshovel.png,Pixelmon item model layer0,images/items/exact/0272_ruby_shovel.png,OK,16,16
+274,루어볼,pixelmon:lure_ball,assets/pixelmon/textures/item/pokeballs/lure_ball.png,Pixelmon item model layer0,images/items/exact/0273_lure_ball.png,OK,16,16
+275,루어볼 뚜껑,pixelmon:lure_ball_lid,assets/pixelmon/textures/item/pokeballs/lure_ball_lid.png,Pixelmon item model layer0,images/items/exact/0274_lure_ball_lid.png,OK,16,16
+276,루카리오나이트,pixelmon:lucarionite,assets/pixelmon/textures/item/helditems/mega/lucarionite.png,Pixelmon item model layer0,images/items/exact/0275_lucarionite.png,OK,16,16
+277,룸서비스,pixelmon:room_service,assets/pixelmon/textures/item/helditems/room_service.png,Pixelmon item model layer0,images/items/exact/0276_room_service.png,OK,32,32
+278,리보플라빈,pixelmon:calcium,assets/pixelmon/textures/item/healingitems/calcium.png,Pixelmon item model layer0,images/items/exact/0277_calcium.png,OK,16,16
+279,리본사탕공예,pixelmon:sweet_ribbon,assets/pixelmon/textures/item/sweets/ribbon_sweet.png,Pixelmon item model layer0,images/items/exact/0278_sweet_ribbon.png,OK,16,16
+280,리샘열매,pixelmon:lum_berry,assets/pixelmon/textures/item/berries/lumberry.png,Pixelmon item model layer0,images/items/exact/0279_lum_berry.png,OK,16,16
+281,리자몽나이트X,pixelmon:charizardite_x,assets/pixelmon/textures/item/helditems/mega/charizarditex.png,Pixelmon item model layer0,images/items/exact/0280_charizardite_x.png,OK,16,16
+282,리자몽나이트Y,pixelmon:charizardite_y,assets/pixelmon/textures/item/helditems/mega/charizarditey.png,Pixelmon item model layer0,images/items/exact/0281_charizardite_y.png,OK,16,16
+283,리체열매,pixelmon:tanga_berry,assets/pixelmon/textures/item/berries/tangaberry.png,Pixelmon item model layer0,images/items/exact/0282_tanga_berry.png,OK,16,16
+284,리프의 돌,pixelmon:leaf_stone,assets/pixelmon/textures/item/evolutionstones/leafstone.png,Pixelmon item model layer0,images/items/exact/0283_leaf_stone.png,OK,16,16
+285,리프의 돌 각반,pixelmon:leaf_stone_leggings,assets/pixelmon/textures/item/armor/leafstoneleggings.png,Pixelmon item model layer0,images/items/exact/0284_leaf_stone_leggings.png,OK,16,16
+286,리프의 돌 검,pixelmon:leaf_stone_sword,assets/pixelmon/textures/item/tools/leafstonesword.png,Pixelmon item model layer0,images/items/exact/0285_leaf_stone_sword.png,OK,16,16
+287,리프의 돌 곡괭이,pixelmon:leaf_stone_pickaxe,assets/pixelmon/textures/item/tools/leafstonepickaxe.png,Pixelmon item model layer0,images/items/exact/0286_leaf_stone_pickaxe.png,OK,16,16
+288,리프의 돌 괭이,pixelmon:leaf_stone_hoe,assets/pixelmon/textures/item/tools/leafstonehoe.png,Pixelmon item model layer0,images/items/exact/0287_leaf_stone_hoe.png,OK,16,16
+289,리프의 돌 도끼,pixelmon:leaf_stone_axe,assets/pixelmon/textures/item/tools/leafstoneaxe.png,Pixelmon item model layer0,images/items/exact/0288_leaf_stone_axe.png,OK,16,16
+290,리프의 돌 망치,pixelmon:leaf_stone_hammer,assets/pixelmon/textures/item/tools/leafstonehammer.png,Pixelmon item model layer0,images/items/exact/0289_leaf_stone_hammer.png,OK,16,16
+291,리프의 돌 부츠,pixelmon:leaf_stone_boots,assets/pixelmon/textures/item/armor/leafstoneboots.png,Pixelmon item model layer0,images/items/exact/0290_leaf_stone_boots.png,OK,16,16
+292,리프의 돌 삽,pixelmon:leaf_stone_shovel,assets/pixelmon/textures/item/tools/leafstoneshovel.png,Pixelmon item model layer0,images/items/exact/0291_leaf_stone_shovel.png,OK,16,16
+293,리프의 돌 조각,pixelmon:leaf_stone_shard,assets/pixelmon/textures/item/evolutionstones/leafstoneshard.png,Pixelmon item model layer0,images/items/exact/0292_leaf_stone_shard.png,OK,16,16
+294,리프의 돌 투구,pixelmon:leaf_stone_helmet,assets/pixelmon/textures/item/armor/leafstonehelmet.png,Pixelmon item model layer0,images/items/exact/0293_leaf_stone_helmet.png,OK,16,16
+295,리프의 돌 흉갑,pixelmon:leaf_stone_chestplate,assets/pixelmon/textures/item/armor/leafstonechestplate.png,Pixelmon item model layer0,images/items/exact/0294_leaf_stone_chestplate.png,OK,16,16
+296,리피드볼,pixelmon:repeat_ball,assets/pixelmon/textures/item/pokeballs/repeat_ball.png,Pixelmon item model layer0,images/items/exact/0295_repeat_ball.png,OK,16,16
+297,리피드볼 뚜껑,pixelmon:repeat_ball_lid,assets/pixelmon/textures/item/pokeballs/repeat_ball_lid.png,Pixelmon item model layer0,images/items/exact/0296_repeat_ball_lid.png,OK,16,16
+298,린드열매,pixelmon:rindo_berry,assets/pixelmon/textures/item/berries/rindoberry.png,Pixelmon item model layer0,images/items/exact/0297_rindo_berry.png,OK,16,16
+299,링킹코드,pixelmon:linking_cord,assets/pixelmon/textures/item/linking_cord.png,Pixelmon item model layer0,images/items/exact/0298_linking_cord.png,OK,16,16
+300,마고열매,pixelmon:mago_berry,assets/pixelmon/textures/item/berries/magoberry.png,Pixelmon item model layer0,images/items/exact/0299_mago_berry.png,OK,16,16
+301,마그마단 모자,pixelmon:ruby_helmet,assets/pixelmon/textures/item/armor/rubyhelmet.png,Pixelmon item model layer0,images/items/exact/0300_ruby_helmet.png,OK,16,16
+302,마그마단 바지,pixelmon:ruby_leggings,assets/pixelmon/textures/item/armor/rubyleggings.png,Pixelmon item model layer0,images/items/exact/0301_ruby_leggings.png,OK,16,16
+303,마그마단 장화,pixelmon:ruby_boots,assets/pixelmon/textures/item/armor/rubyboots.png,Pixelmon item model layer0,images/items/exact/0302_ruby_boots.png,OK,16,16
+304,마그마단 조끼,pixelmon:ruby_chestplate,assets/pixelmon/textures/item/armor/rubychestplate.png,Pixelmon item model layer0,images/items/exact/0303_ruby_chestplate.png,OK,16,16
+305,마그마부스터,pixelmon:magmarizer,assets/pixelmon/textures/item/helditems/magmarizer.png,Pixelmon item model layer0,images/items/exact/0304_magmarizer.png,OK,16,16
+306,마기라스나이트,pixelmon:tyranitarite,assets/pixelmon/textures/item/helditems/mega/tyranitarite.png,Pixelmon item model layer0,images/items/exact/0305_tyranitarite.png,OK,16,16
+307,마비 치료제,pixelmon:paralyze_heal,assets/pixelmon/textures/item/healingitems/paralyzeheal.png,Pixelmon item model layer0,images/items/exact/0306_paralyze_heal.png,OK,16,16
+308,마샤도Z,pixelmon:marshadium_z,assets/pixelmon/textures/item/helditems/z/marshadium_z.png,Pixelmon item model layer0,images/items/exact/0307_marshadium_z.png,OK,16,16
+309,마스터 학습장치,pixelmon:exp_all,assets/pixelmon/textures/item/expall.png,Pixelmon item model layer0,images/items/exact/0308_exp_all.png,OK,16,16
+310,마스터볼,pixelmon:master_ball,assets/pixelmon/textures/item/pokeballs/master_ball.png,Pixelmon item model layer0,images/items/exact/0309_master_ball.png,OK,16,16
+311,마음의물방울,pixelmon:soul_dew,assets/pixelmon/textures/item/helditems/souldew.png,Pixelmon item model layer0,images/items/exact/0310_soul_dew.png,OK,16,16
+312,마코열매,pixelmon:colbur_berry,assets/pixelmon/textures/item/berries/colburberry.png,Pixelmon item model layer0,images/items/exact/0311_colbur_berry.png,OK,16,16
+313,마하자전거,pixelmon:mach_bike,assets/pixelmon/textures/item/bikes/mach.png,Pixelmon item model layer0,images/items/exact/0312_mach_bike.png,OK,16,16
+314,마하자전거 프레임,pixelmon:mach_bike_frame,assets/pixelmon/textures/item/bikes/mach_frame.png,Pixelmon item model layer0,images/items/exact/0313_mach_bike_frame.png,OK,16,16
+315,만능가루,pixelmon:heal_powder,assets/pixelmon/textures/item/healingitems/healpowder.png,Pixelmon item model layer0,images/items/exact/0314_heal_powder.png,OK,16,16
+316,만능우산,pixelmon:utility_umbrella,assets/pixelmon/textures/item/helditems/utility_umbrella.png,Pixelmon item model layer0,images/items/exact/0315_utility_umbrella.png,OK,16,16
+317,만병통치제,pixelmon:full_heal,assets/pixelmon/textures/item/healingitems/fullheal.png,Pixelmon item model layer0,images/items/exact/0316_full_heal.png,OK,16,16
+318,만복향로,pixelmon:full_incense,assets/pixelmon/textures/item/helditems/fullincense.png,Pixelmon item model layer0,images/items/exact/0317_full_incense.png,OK,16,16
+319,맛있는꼬리,pixelmon:slowpoke_tail,assets/pixelmon/textures/item/valuables/slowpoke_tail.png,Pixelmon item model layer0,images/items/exact/0318_slowpoke_tail.png,OK,16,16
+320,맛있는물,pixelmon:fresh_water,assets/pixelmon/textures/item/healingitems/freshwater.png,Pixelmon item model layer0,images/items/exact/0319_fresh_water.png,OK,16,16
+321,맥스업,pixelmon:hp_up,assets/pixelmon/textures/item/healingitems/hpup.png,Pixelmon item model layer0,images/items/exact/0320_hp_up.png,OK,16,16
+322,맹독구슬,pixelmon:toxic_orb,assets/pixelmon/textures/item/helditems/toxicorb.png,Pixelmon item model layer0,images/items/exact/0321_toxic_orb.png,OK,16,16
+323,맹독플레이트,pixelmon:toxic_plate,assets/pixelmon/textures/item/helditems/plates/toxicplate.png,Pixelmon item model layer0,images/items/exact/0322_toxic_plate.png,OK,16,16
+324,먹다남은음식,pixelmon:leftovers,assets/pixelmon/textures/item/helditems/leftovers.png,Pixelmon item model layer0,images/items/exact/0323_leftovers.png,OK,16,16
+325,메가톤볼,pixelmon:leaden_ball,assets/pixelmon/textures/item/pokeballs/leaden_ball.png,Pixelmon item model layer0,images/items/exact/0324_leaden_ball.png,OK,16,16
+326,메가톤볼 뚜껑,pixelmon:leaden_ball_lid,assets/pixelmon/textures/item/pokeballs/leaden_ball_lid.png,Pixelmon item model layer0,images/items/exact/0325_leaden_ball_lid.png,OK,16,16
+327,메타그로스나이트,pixelmon:metagrossite,assets/pixelmon/textures/item/helditems/mega/metagrossite.png,Pixelmon item model layer0,images/items/exact/0326_metagrossite.png,OK,16,16
+328,메트로놈,pixelmon:metronome,assets/pixelmon/textures/item/helditems/metronome.png,Pixelmon item model layer0,images/items/exact/0327_metronome.png,OK,16,16
+329,메호키열매,pixelmon:spelon_berry,assets/pixelmon/textures/item/berries/spelonberry.png,Pixelmon item model layer0,images/items/exact/0328_spelon_berry.png,OK,16,16
+330,멘탈허브,pixelmon:mental_herb,assets/pixelmon/textures/item/helditems/mentalherb.png,Pixelmon item model layer0,images/items/exact/0329_mental_herb.png,OK,16,16
+331,모크나이퍼Z,pixelmon:decidium_z,assets/pixelmon/textures/item/helditems/z/decidium_z.png,Pixelmon item model layer0,images/items/exact/0330_decidium_z.png,OK,16,16
+332,목스프레이,pixelmon:throat_spray,assets/pixelmon/textures/item/helditems/throat_spray.png,Pixelmon item model layer0,images/items/exact/0331_throat_spray.png,OK,16,16
+333,목탄,pixelmon:charcoal,assets/pixelmon/textures/item/helditems/charcoal.png,Pixelmon item model layer0,images/items/exact/0332_charcoal.png,OK,16,16
+334,몬스터볼,pixelmon:ancient_poke_ball,assets/pixelmon/textures/item/pokeballs/ancient_poke_ball.png,Pixelmon item model layer0,images/items/exact/0333_ancient_poke_ball.png,OK,16,16
+335,몬스터볼,pixelmon:poke_ball,assets/pixelmon/textures/item/pokeballs/poke_ball.png,Pixelmon item model layer0,images/items/exact/0334_poke_ball.png,OK,16,16
+336,무사태평향로,pixelmon:lax_incense,assets/pixelmon/textures/item/helditems/laxincense.png,Pixelmon item model layer0,images/items/exact/0335_lax_incense.png,OK,16,16
+337,무순열매,pixelmon:drash_berry,assets/pixelmon/textures/item/berries/drashberry.png,Pixelmon item model layer0,images/items/exact/0336_drash_berry.png,OK,16,16
+338,무지개 날개,pixelmon:rainbow_wing,assets/pixelmon/textures/item/rainbow_wing.png,Pixelmon item model layer0,images/items/exact/0337_rainbow_wing.png,OK,16,16
+339,무화열매,pixelmon:figy_berry,assets/pixelmon/textures/item/berries/figberry.png,Pixelmon item model layer0,images/items/exact/0338_figy_berry.png,OK,16,16
+340,문볼,pixelmon:moon_ball,assets/pixelmon/textures/item/pokeballs/moon_ball.png,Pixelmon item model layer0,images/items/exact/0339_moon_ball.png,OK,16,16
+341,문볼 뚜껑,pixelmon:moon_ball_lid,assets/pixelmon/textures/item/pokeballs/moon_ball_lid.png,Pixelmon item model layer0,images/items/exact/0340_moon_ball_lid.png,OK,16,16
+342,물Z,pixelmon:waterium_z,assets/pixelmon/textures/item/helditems/z/waterium_z.png,Pixelmon item model layer0,images/items/exact/0341_waterium_z.png,OK,16,16
+343,물가허브팩,pixelmon:curry_herb,assets/pixelmon/textures/item/curry/ingredients/pungent_root.png,Pixelmon item model layer0,images/items/exact/0342_curry_herb.png,OK,16,16
+344,물방울플레이트,pixelmon:splash_plate,assets/pixelmon/textures/item/helditems/plates/splashplate.png,Pixelmon item model layer0,images/items/exact/0343_splash_plate.png,OK,16,16
+345,물의 돌,pixelmon:water_stone,assets/pixelmon/textures/item/evolutionstones/waterstone.png,Pixelmon item model layer0,images/items/exact/0344_water_stone.png,OK,16,16
+346,물의 돌 각반,pixelmon:water_stone_leggings,assets/pixelmon/textures/item/armor/waterstoneleggings.png,Pixelmon item model layer0,images/items/exact/0345_water_stone_leggings.png,OK,16,16
+347,물의 돌 검,pixelmon:water_stone_sword,assets/pixelmon/textures/item/tools/waterstonesword.png,Pixelmon item model layer0,images/items/exact/0346_water_stone_sword.png,OK,16,16
+348,물의 돌 곡괭이,pixelmon:water_stone_pickaxe,assets/pixelmon/textures/item/tools/waterstonepickaxe.png,Pixelmon item model layer0,images/items/exact/0347_water_stone_pickaxe.png,OK,16,16
+349,물의 돌 괭이,pixelmon:water_stone_hoe,assets/pixelmon/textures/item/tools/waterstonehoe.png,Pixelmon item model layer0,images/items/exact/0348_water_stone_hoe.png,OK,16,16
+350,물의 돌 도끼,pixelmon:water_stone_axe,assets/pixelmon/textures/item/tools/waterstoneaxe.png,Pixelmon item model layer0,images/items/exact/0349_water_stone_axe.png,OK,16,16
+351,물의 돌 망치,pixelmon:water_stone_hammer,assets/pixelmon/textures/item/tools/waterstonehammer.png,Pixelmon item model layer0,images/items/exact/0350_water_stone_hammer.png,OK,16,16
+352,물의 돌 부츠,pixelmon:water_stone_boots,assets/pixelmon/textures/item/armor/waterstoneboots.png,Pixelmon item model layer0,images/items/exact/0351_water_stone_boots.png,OK,16,16
+353,물의 돌 삽,pixelmon:water_stone_shovel,assets/pixelmon/textures/item/tools/waterstoneshovel.png,Pixelmon item model layer0,images/items/exact/0352_water_stone_shovel.png,OK,16,16
+354,물의 돌 조각,pixelmon:water_stone_shard,assets/pixelmon/textures/item/evolutionstones/waterstoneshard.png,Pixelmon item model layer0,images/items/exact/0353_water_stone_shard.png,OK,16,16
+355,물의 돌 투구,pixelmon:water_stone_helmet,assets/pixelmon/textures/item/armor/waterstonehelmet.png,Pixelmon item model layer0,images/items/exact/0354_water_stone_helmet.png,OK,16,16
+356,물의 돌 흉갑,pixelmon:water_stone_chestplate,assets/pixelmon/textures/item/armor/waterstonechestplate.png,Pixelmon item model layer0,images/items/exact/0355_water_stone_chestplate.png,OK,16,16
+357,물의 족자,pixelmon:scroll_of_waters,assets/pixelmon/textures/entity/scroll/scroll_of_waters.png,Pixelmon 9.4.0 actual resource texture (custom-rendered item; actual texture thumbnail),images/items/exact/0356_scroll_of_waters.png,OK,66,66
+358,물주얼,pixelmon:water_gem,assets/pixelmon/textures/item/helditems/gems/watergem.png,Pixelmon item model layer0,images/items/exact/0357_water_gem.png,OK,16,16
+359,뮤Z,pixelmon:mewnium_z,assets/pixelmon/textures/item/helditems/z/mewnium_z.png,Pixelmon item model layer0,images/items/exact/0358_mewnium_z.png,OK,16,16
+360,뮤츠나이트X,pixelmon:mewtwonite_x,assets/pixelmon/textures/item/helditems/mega/mewtwonite_x.png,Pixelmon item model layer0,images/items/exact/0359_mewtwonite_x.png,OK,16,16
+361,뮤츠나이트Y,pixelmon:mewtwonite_y,assets/pixelmon/textures/item/helditems/mega/mewtwonite_y.png,Pixelmon item model layer0,images/items/exact/0360_mewtwonite_y.png,OK,16,16
+362,미네랄사이다,pixelmon:soda_pop,assets/pixelmon/textures/item/healingitems/sodapop.png,Pixelmon item model layer0,images/items/exact/0361_soda_pop.png,OK,16,16
+363,미라클사이다,pixelmon:rare_soda,assets/pixelmon/textures/item/rare_soda.png,Pixelmon item model layer0,images/items/exact/0362_rare_soda.png,OK,16,16
+364,미르갈레트,pixelmon:lumiose_galette,assets/pixelmon/textures/item/healingitems/lumiosegalette.png,Pixelmon item model layer0,images/items/exact/0363_lumiose_galette.png,OK,16,16
+365,미스트시드,pixelmon:misty_seed,assets/pixelmon/textures/item/helditems/misty_seed.png,Pixelmon item model layer0,images/items/exact/0364_misty_seed.png,OK,16,16
+366,미클열매,pixelmon:micle_berry,assets/pixelmon/textures/item/berries/micleberry.png,Pixelmon item model layer0,images/items/exact/0365_micle_berry.png,OK,16,16
+367,바닷물향로,pixelmon:sea_incense,assets/pixelmon/textures/item/helditems/seaincense.png,Pixelmon item model layer0,images/items/exact/0366_sea_incense.png,OK,16,16
+368,바리비열매,pixelmon:babiri_berry,assets/pixelmon/textures/item/berries/babiriberry.png,Pixelmon item model layer0,images/items/exact/0367_babiri_berry.png,OK,16,16
+369,바위Z,pixelmon:rockium_z,assets/pixelmon/textures/item/helditems/z/rockium_z.png,Pixelmon item model layer0,images/items/exact/0368_rockium_z.png,OK,16,16
+370,바위주얼,pixelmon:rock_gem,assets/pixelmon/textures/item/helditems/gems/rockgem.png,Pixelmon item model layer0,images/items/exact/0369_rock_gem.png,OK,16,16
+371,바코열매,pixelmon:coba_berry,assets/pixelmon/textures/item/berries/cobaberry.png,Pixelmon item model layer0,images/items/exact/0370_coba_berry.png,OK,16,16
+372,바퀴,pixelmon:wheel,assets/pixelmon/textures/item/bikes/wheel.png,Pixelmon item model layer0,images/items/exact/0371_wheel.png,OK,16,16
+373,박식안경,pixelmon:wise_glasses,assets/pixelmon/textures/item/helditems/wiseglasses.png,Pixelmon item model layer0,images/items/exact/0372_wise_glasses.png,OK,16,16
+374,반짝가루,pixelmon:bright_powder,assets/pixelmon/textures/item/helditems/brightpowder.png,Pixelmon item model layer0,images/items/exact/0373_bright_powder.png,OK,16,16
+375,방진고글,pixelmon:safety_goggles,assets/pixelmon/textures/item/helditems/safetygoggles.png,Pixelmon item model layer0,images/items/exact/0374_safety_goggles.png,OK,16,16
+376,방호패드,pixelmon:protective_pads,assets/pixelmon/textures/item/helditems/protective_pads.png,Pixelmon item model layer0,images/items/exact/0375_protective_pads.png,OK,16,16
+377,배리열매,pixelmon:aspear_berry,assets/pixelmon/textures/item/berries/aspearberry.png,Pixelmon item model layer0,images/items/exact/0376_aspear_berry.png,OK,16,16
+378,백금 검,pixelmon:platinum_sword,assets/pixelmon/textures/item/tools/platinumsword.png,Pixelmon item model layer0,images/items/exact/0377_platinum_sword.png,OK,16,16
+379,백금 곡괭이,pixelmon:platinum_pickaxe,assets/pixelmon/textures/item/tools/platinumpickaxe.png,Pixelmon item model layer0,images/items/exact/0378_platinum_pickaxe.png,OK,16,16
+380,백금 괭이,pixelmon:platinum_hoe,assets/pixelmon/textures/item/tools/platinumhoe.png,Pixelmon item model layer0,images/items/exact/0379_platinum_hoe.png,OK,16,16
+381,백금 도끼,pixelmon:platinum_axe,assets/pixelmon/textures/item/tools/platinumaxe.png,Pixelmon item model layer0,images/items/exact/0380_platinum_axe.png,OK,16,16
+382,백금 레깅스,pixelmon:platinum_leggings,assets/pixelmon/textures/item/armor/platinumleggings.png,Pixelmon item model layer0,images/items/exact/0381_platinum_leggings.png,OK,16,16
+383,백금 베이스,pixelmon:platinum_base,assets/pixelmon/textures/item/pokeballs/platinum_base.png,Pixelmon item model layer0,images/items/exact/0382_platinum_base.png,OK,16,16
+384,백금 부츠,pixelmon:platinum_boots,assets/pixelmon/textures/item/armor/platinumboots.png,Pixelmon item model layer0,images/items/exact/0383_platinum_boots.png,OK,16,16
+385,백금 삽,pixelmon:platinum_shovel,assets/pixelmon/textures/item/tools/platinumshovel.png,Pixelmon item model layer0,images/items/exact/0384_platinum_shovel.png,OK,16,16
+386,백금 주괴,pixelmon:platinum_ingot,assets/pixelmon/textures/item/platinum_ingot.png,Pixelmon item model layer0,images/items/exact/0385_platinum_ingot.png,OK,16,16
+387,백금 투구,pixelmon:platinum_helmet,assets/pixelmon/textures/item/armor/platinumhelmet.png,Pixelmon item model layer0,images/items/exact/0386_platinum_helmet.png,OK,16,16
+388,백금 흉갑,pixelmon:platinum_chestplate,assets/pixelmon/textures/item/armor/platinumchestplate.png,Pixelmon item model layer0,images/items/exact/0387_platinum_chestplate.png,OK,16,16
+389,백금옥,pixelmon:griseous_orb,assets/pixelmon/textures/item/helditems/griseous_orb.png,Pixelmon item model layer0,images/items/exact/0388_griseous_orb.png,OK,16,16
+390,백옥,pixelmon:lustrous_orb,assets/pixelmon/textures/item/helditems/lustrous_orb.png,Pixelmon item model layer0,images/items/exact/0389_lustrous_orb.png,OK,16,16
+391,버그메모리,pixelmon:bug_memory,assets/pixelmon/textures/item/helditems/bugmemory.png,Pixelmon item model layer0,images/items/exact/0390_bug_memory.png,OK,16,16
+392,버섯팩,pixelmon:curry_mushroom,assets/pixelmon/textures/item/curry/ingredients/mixed_mushrooms.png,Pixelmon item model layer0,images/items/exact/0391_curry_mushroom.png,OK,16,16
+393,버치열매,pixelmon:cheri_berry,assets/pixelmon/textures/item/berries/cheriberry.png,Pixelmon item model layer0,images/items/exact/0392_cheri_berry.png,OK,16,16
+394,번개카세트,pixelmon:shock_drive,assets/pixelmon/textures/item/helditems/drives/shock_drive.png,Pixelmon item model layer0,images/items/exact/0393_shock_drive.png,OK,16,16
+395,번치코나이트,pixelmon:blazikenite,assets/pixelmon/textures/item/helditems/mega/blazikenite.png,Pixelmon item model layer0,images/items/exact/0394_blazikenite.png,OK,16,16
+396,벌레Z,pixelmon:buginium_z,assets/pixelmon/textures/item/helditems/z/buginium_z.png,Pixelmon item model layer0,images/items/exact/0395_buginium_z.png,OK,16,16
+397,벌레주얼,pixelmon:bug_gem,assets/pixelmon/textures/item/helditems/gems/buggem.png,Pixelmon item model layer0,images/items/exact/0396_bug_gem.png,OK,16,16
+398,벌레회피스프레이[5분],pixelmon:repel,assets/pixelmon/textures/item/repel.png,Pixelmon item model layer0,images/items/exact/0397_repel.png,OK,16,16
+399,범작찻잔,pixelmon:unremarkable_teacup,assets/pixelmon/textures/item/unremarkable_teacup.png,Pixelmon item model layer0,images/items/exact/0398_unremarkable_teacup.png,OK,16,16
+400,베리사탕공예,pixelmon:sweet_berry,assets/pixelmon/textures/item/sweets/berry_sweet.png,Pixelmon item model layer0,images/items/exact/0399_sweet_berry.png,OK,16,16
+401,벽록의가면,pixelmon:teal_mask,assets/pixelmon/textures/item/helditems/teal_mask.png,Pixelmon item model layer0,images/items/exact/0400_teal_mask.png,OK,16,16
+402,변함없는돌,pixelmon:ever_stone,assets/pixelmon/textures/item/helditems/everstone.png,Pixelmon item model layer0,images/items/exact/0401_ever_stone.png,OK,16,16
+403,별의모래,pixelmon:stardust,assets/pixelmon/textures/item/valuables/stardust.png,Pixelmon item model layer0,images/items/exact/0402_stardust.png,OK,16,16
+404,별의조각,pixelmon:star_piece,assets/pixelmon/textures/item/valuables/star_piece.png,Pixelmon item model layer0,images/items/exact/0403_star_piece.png,OK,16,16
+405,보라꿀,pixelmon:purple_nectar,assets/pixelmon/textures/item/nectar/purplenectar.png,Pixelmon item model layer0,images/items/exact/0404_purple_nectar.png,OK,16,16
+406,보라색열매 나무 보트,pixelmon:purple_berry_wood_boat,assets/pixelmon/textures/item/block/berry_purple_boat.png,Pixelmon item model layer0,images/items/exact/0405_purple_berry_wood_boat.png,OK,16,16
+407,보만다나이트,pixelmon:salamencite,assets/pixelmon/textures/item/helditems/mega/salamencite.png,Pixelmon item model layer0,images/items/exact/0406_salamencite.png,OK,16,16
+408,보송보송바위,pixelmon:smooth_rock,assets/pixelmon/textures/item/helditems/smoothrock.png,Pixelmon item model layer0,images/items/exact/0407_smooth_rock.png,OK,16,16
+409,보스로라나이트,pixelmon:aggronite,assets/pixelmon/textures/item/helditems/mega/aggronite.png,Pixelmon item model layer0,images/items/exact/0408_aggronite.png,OK,16,16
+410,복분열매,pixelmon:rawst_berry,assets/pixelmon/textures/item/berries/rawstberry.png,Pixelmon item model layer0,images/items/exact/0409_rawst_berry.png,OK,16,16
+411,복슝열매,pixelmon:pecha_berry,assets/pixelmon/textures/item/berries/pechaberry.png,Pixelmon item model layer0,images/items/exact/0410_pecha_berry.png,OK,16,16
+412,복제머신 연결기,pixelmon:cloner_cord,assets/pixelmon/textures/item/clonerpieces/clonercord.png,Pixelmon item model layer0,images/items/exact/0411_cloner_cord.png,OK,16,16
+413,부스트에너지,pixelmon:booster_energy,assets/pixelmon/textures/item/helditems/booster_energy.png,Pixelmon item model layer0,images/items/exact/0412_booster_energy.png,OK,16,16
+414,부적금화,pixelmon:amulet_coin,assets/pixelmon/textures/item/helditems/amuletcoin.png,Pixelmon item model layer0,images/items/exact/0413_amulet_coin.png,OK,16,16
+415,부활초,pixelmon:revival_herb,assets/pixelmon/textures/item/healingitems/revivalherb.png,Pixelmon item model layer0,images/items/exact/0414_revival_herb.png,OK,16,16
+416,분노의호두과자,pixelmon:rage_candy_bar,assets/pixelmon/textures/item/healingitems/ragecandybar.png,Pixelmon item model layer0,images/items/exact/0415_rage_candy_bar.png,OK,16,16
+417,분홍색 배지케이스,pixelmon:pinkbadgecase,assets/pixelmon/textures/item/badgecases/pinkbadgecase.png,Pixelmon item model layer0,images/items/exact/0416_pinkbadgecase.png,OK,16,16
+418,분홍열매 나무 보트,pixelmon:pink_berry_wood_boat,assets/pixelmon/textures/item/block/berry_pink_boat.png,Pixelmon item model layer0,images/items/exact/0417_pink_berry_wood_boat.png,OK,16,16
+419,불구슬플레이트,pixelmon:flame_plate,assets/pixelmon/textures/item/helditems/plates/flameplate.png,Pixelmon item model layer0,images/items/exact/0418_flame_plate.png,OK,16,16
+420,불꽃Z,pixelmon:firium_z,assets/pixelmon/textures/item/helditems/z/firium_z.png,Pixelmon item model layer0,images/items/exact/0419_firium_z.png,OK,16,16
+421,불꽃의 돌,pixelmon:fire_stone,assets/pixelmon/textures/item/evolutionstones/firestone.png,Pixelmon item model layer0,images/items/exact/0420_fire_stone.png,OK,16,16
+422,불꽃의 돌 검,pixelmon:fire_stone_sword,assets/pixelmon/textures/item/tools/firestonesword.png,Pixelmon item model layer0,images/items/exact/0421_fire_stone_sword.png,OK,16,16
+423,불꽃의 돌 곡괭이,pixelmon:fire_stone_pickaxe,assets/pixelmon/textures/item/tools/firestonepickaxe.png,Pixelmon item model layer0,images/items/exact/0422_fire_stone_pickaxe.png,OK,16,16
+424,불꽃의 돌 괭이,pixelmon:fire_stone_hoe,assets/pixelmon/textures/item/tools/firestonehoe.png,Pixelmon item model layer0,images/items/exact/0423_fire_stone_hoe.png,OK,16,16
+425,불꽃의 돌 도끼,pixelmon:fire_stone_axe,assets/pixelmon/textures/item/tools/firestoneaxe.png,Pixelmon item model layer0,images/items/exact/0424_fire_stone_axe.png,OK,16,16
+426,불꽃의 돌 망치,pixelmon:fire_stone_hammer,assets/pixelmon/textures/item/tools/firestonehammer.png,Pixelmon item model layer0,images/items/exact/0425_fire_stone_hammer.png,OK,16,16
+427,불꽃의 돌 삽,pixelmon:fire_stone_shovel,assets/pixelmon/textures/item/tools/firestoneshovel.png,Pixelmon item model layer0,images/items/exact/0426_fire_stone_shovel.png,OK,16,16
+428,불꽃주얼,pixelmon:fire_gem,assets/pixelmon/textures/item/helditems/gems/firegem.png,Pixelmon item model layer0,images/items/exact/0427_fire_gem.png,OK,16,16
+429,불의 돌 각반,pixelmon:fire_stone_leggings,assets/pixelmon/textures/item/armor/firestoneleggings.png,Pixelmon item model layer0,images/items/exact/0428_fire_stone_leggings.png,OK,16,16
+430,불의 돌 부츠,pixelmon:fire_stone_boots,assets/pixelmon/textures/item/armor/firestoneboots.png,Pixelmon item model layer0,images/items/exact/0429_fire_stone_boots.png,OK,16,16
+431,불의 돌 조각,pixelmon:fire_stone_shard,assets/pixelmon/textures/item/evolutionstones/firestoneshard.png,Pixelmon item model layer0,images/items/exact/0430_fire_stone_shard.png,OK,16,16
+432,불의 돌 투구,pixelmon:fire_stone_helmet,assets/pixelmon/textures/item/armor/firestonehelmet.png,Pixelmon item model layer0,images/items/exact/0431_fire_stone_helmet.png,OK,16,16
+433,불의 돌 흉갑,pixelmon:fire_stone_chestplate,assets/pixelmon/textures/item/armor/firestonechestplate.png,Pixelmon item model layer0,images/items/exact/0432_fire_stone_chestplate.png,OK,16,16
+434,불타는 영혼의 보주,pixelmon:tres_orb,assets/pixelmon/textures/item/tresorb.png,Pixelmon item model layer0,images/items/exact/0433_tres_orb.png,OK,16,16
+435,블레이즈카세트,pixelmon:burn_drive,assets/pixelmon/textures/item/helditems/drives/burn_drive.png,Pixelmon item model layer0,images/items/exact/0434_burn_drive.png,OK,16,16
+436,블루베리 보트(상자 포함),pixelmon:blue_berry_wood_chest_boat,assets/pixelmon/textures/item/blue_berry_wood_chest_boat.png,Pixelmon item model layer0,images/items/exact/0435_blue_berry_wood_chest_boat.png,OK,16,16
+437,블루쥬스,pixelmon:blue_juice,assets/pixelmon/textures/item/evivitems/blue_juice.png,Pixelmon item model layer0,images/items/exact/0436_blue_juice.png,OK,16,16
+438,비단벌레플레이트,pixelmon:insect_plate,assets/pixelmon/textures/item/helditems/plates/insectplate.png,Pixelmon item model layer0,images/items/exact/0437_insect_plate.png,OK,16,16
+439,비추는거울,pixelmon:reveal_glass,assets/pixelmon/textures/item/reveal_glass.png,Pixelmon item model layer0,images/items/exact/0438_reveal_glass.png,OK,16,16
+440,비행Z,pixelmon:flyinium_z,assets/pixelmon/textures/item/helditems/z/flyinium_z.png,Pixelmon item model layer0,images/items/exact/0439_flyinium_z.png,OK,16,16
+441,비행주얼,pixelmon:flying_gem,assets/pixelmon/textures/item/helditems/gems/flyinggem.png,Pixelmon item model layer0,images/items/exact/0440_flying_gem.png,OK,16,16
+442,빈 TR,pixelmon:tr8_blank,assets/pixelmon/textures/item/trs/trblank.png,Pixelmon item model layer0,images/items/exact/0441_tr8_blank.png,OK,16,16
+443,빈 가라르 기술머신,pixelmon:tm8_blank,assets/pixelmon/textures/item/tms/tmblank.png,Pixelmon item model layer0,images/items/exact/0442_tm8_blank.png,OK,16,16
+444,빈 관동 기술머신,pixelmon:tm_gen1_blank,assets/pixelmon/textures/item/tms/tmblank.png,Pixelmon item model layer0,images/items/exact/0443_tm_gen1_blank.png,OK,16,16
+445,빈 성도 기술머신,pixelmon:tm_gen2_blank,assets/pixelmon/textures/item/tms/tmblank.png,Pixelmon item model layer0,images/items/exact/0444_tm_gen2_blank.png,OK,16,16
+446,빈 신오 기술머신,pixelmon:tm_gen4_blank,assets/pixelmon/textures/item/tms/tmblank.png,Pixelmon item model layer0,images/items/exact/0445_tm_gen4_blank.png,OK,16,16
+447,빈 알로라 기술머신,pixelmon:tm_gen7_blank,assets/pixelmon/textures/item/tms/tmblank.png,Pixelmon item model layer0,images/items/exact/0446_tm_gen7_blank.png,OK,16,16
+448,빈 칼로스 기술머신,pixelmon:tm_gen6_blank,assets/pixelmon/textures/item/tms/tmblank.png,Pixelmon item model layer0,images/items/exact/0447_tm_gen6_blank.png,OK,16,16
+449,빈 팔데아 기술머신,pixelmon:tm9_blank,assets/pixelmon/textures/item/tms/tmblank.png,Pixelmon item model layer0,images/items/exact/0448_tm9_blank.png,OK,16,16
+450,빈 하나 기술머신,pixelmon:tm_gen5_blank,assets/pixelmon/textures/item/tms/tmblank.png,Pixelmon item model layer0,images/items/exact/0449_tm_gen5_blank.png,OK,16,16
+451,빈 호연 기술머신,pixelmon:tm_gen3_blank,assets/pixelmon/textures/item/tms/tmblank.png,Pixelmon item model layer0,images/items/exact/0450_tm_gen3_blank.png,OK,16,16
+452,빛의돌,pixelmon:shiny_stone,assets/pixelmon/textures/item/evolutionstones/shinystone.png,Pixelmon item model layer0,images/items/exact/0451_shiny_stone.png,OK,16,16
+453,빛의돌 각반,pixelmon:shiny_stone_leggings,assets/pixelmon/textures/item/armor/shinystoneleggings.png,Pixelmon item model layer0,images/items/exact/0452_shiny_stone_leggings.png,OK,16,16
+454,빛의돌 검,pixelmon:shiny_stone_sword,assets/pixelmon/textures/item/tools/shinystonesword.png,Pixelmon item model layer0,images/items/exact/0453_shiny_stone_sword.png,OK,16,16
+455,빛의돌 곡괭이,pixelmon:shiny_stone_pickaxe,assets/pixelmon/textures/item/tools/shinystonepickaxe.png,Pixelmon item model layer0,images/items/exact/0454_shiny_stone_pickaxe.png,OK,16,16
+456,빛의돌 괭이,pixelmon:shiny_stone_hoe,assets/pixelmon/textures/item/tools/shinystonehoe.png,Pixelmon item model layer0,images/items/exact/0455_shiny_stone_hoe.png,OK,16,16
+457,빛의돌 도끼,pixelmon:shiny_stone_axe,assets/pixelmon/textures/item/tools/shinystoneaxe.png,Pixelmon item model layer0,images/items/exact/0456_shiny_stone_axe.png,OK,16,16
+458,빛의돌 망치,pixelmon:shiny_stone_hammer,assets/pixelmon/textures/item/tools/shinystonehammer.png,Pixelmon item model layer0,images/items/exact/0457_shiny_stone_hammer.png,OK,16,16
+459,빛의돌 부츠,pixelmon:shiny_stone_boots,assets/pixelmon/textures/item/armor/shinystoneboots.png,Pixelmon item model layer0,images/items/exact/0458_shiny_stone_boots.png,OK,16,16
+460,빛의돌 삽,pixelmon:shiny_stone_shovel,assets/pixelmon/textures/item/tools/shinystoneshovel.png,Pixelmon item model layer0,images/items/exact/0459_shiny_stone_shovel.png,OK,16,16
+461,빛의돌 조각,pixelmon:shiny_stone_shard,assets/pixelmon/textures/item/evolutionstones/shinystoneshard.png,Pixelmon item model layer0,images/items/exact/0460_shiny_stone_shard.png,OK,16,16
+462,빛의돌 투구,pixelmon:shiny_stone_helmet,assets/pixelmon/textures/item/armor/shinystonehelmet.png,Pixelmon item model layer0,images/items/exact/0461_shiny_stone_helmet.png,OK,16,16
+463,빛의돌 흉갑,pixelmon:shiny_stone_chestplate,assets/pixelmon/textures/item/armor/shinystonechestplate.png,Pixelmon item model layer0,images/items/exact/0462_shiny_stone_chestplate.png,OK,16,16
+464,빛의점토,pixelmon:light_clay,assets/pixelmon/textures/item/helditems/lightclay.png,Pixelmon item model layer0,images/items/exact/0463_light_clay.png,OK,16,16
+465,빛이끼,pixelmon:luminous_moss,assets/pixelmon/textures/item/helditems/luminousmoss.png,Pixelmon item model layer0,images/items/exact/0464_luminous_moss.png,OK,16,16
+466,빨간색 배지케이스,pixelmon:redbadgecase,assets/pixelmon/textures/item/badgecases/redbadgecase.png,Pixelmon item model layer0,images/items/exact/0465_redbadgecase.png,OK,16,16
+467,빨간쇠사슬,pixelmon:red_chain,assets/pixelmon/textures/item/red_chain.png,Pixelmon item model layer0,images/items/exact/0466_red_chain.png,OK,16,16
+468,빨간쇠사슬 조각,pixelmon:red_chain_shard,assets/pixelmon/textures/item/red_chain_shard.png,Pixelmon 9.4.0 actual resource texture,images/items/exact/0467_red_chain_shard.png,OK,16,16
+469,빨간실,pixelmon:destiny_knot,assets/pixelmon/textures/item/helditems/destinyknot.png,Pixelmon item model layer0,images/items/exact/0468_destiny_knot.png,OK,16,16
+470,빨간열매 나무 보트,pixelmon:red_berry_wood_boat,assets/pixelmon/textures/item/block/berry_red_boat.png,Pixelmon item model layer0,images/items/exact/0469_red_berry_wood_boat.png,OK,16,16
+471,빨강비드로,pixelmon:red_flute,assets/pixelmon/textures/item/battleitems/red_flute.png,Pixelmon item model layer0,images/items/exact/0470_red_flute.png,OK,16,16
+472,쁘사이저나이트,pixelmon:pinsirite,assets/pixelmon/textures/item/helditems/mega/pinsirite.png,Pixelmon item model layer0,images/items/exact/0471_pinsirite.png,OK,16,16
+473,사라사블레,pixelmon:shalour_sable,assets/pixelmon/textures/item/healingitems/shaloursable.png,Pixelmon item model layer0,images/items/exact/0472_shalour_sable.png,OK,16,16
+474,사이코시드,pixelmon:psychic_seed,assets/pixelmon/textures/item/helditems/psychic_seed.png,Pixelmon item model layer0,images/items/exact/0473_psychic_seed.png,OK,16,16
+475,사이킥메모리,pixelmon:psychic_memory,assets/pixelmon/textures/item/helditems/psychicmemory.png,Pixelmon item model layer0,images/items/exact/0474_psychic_memory.png,OK,16,16
+476,사파리볼,pixelmon:safari_ball,assets/pixelmon/textures/item/pokeballs/safari_ball.png,Pixelmon item model layer0,images/items/exact/0475_safari_ball.png,OK,16,16
+477,사파리볼 뚜껑,pixelmon:safari_ball_lid,assets/pixelmon/textures/item/pokeballs/safari_ball_lid.png,Pixelmon item model layer0,images/items/exact/0476_safari_ball_lid.png,OK,16,16
+478,사파이어,pixelmon:sapphire,assets/pixelmon/textures/item/sapphire.png,Pixelmon item model layer0,images/items/exact/0477_sapphire.png,OK,16,16
+479,사파이어 검,pixelmon:sapphire_sword,assets/pixelmon/textures/item/tools/sapphiresword.png,Pixelmon item model layer0,images/items/exact/0478_sapphire_sword.png,OK,16,16
+480,사파이어 곡괭이,pixelmon:sapphire_pickaxe,assets/pixelmon/textures/item/tools/sapphirepickaxe.png,Pixelmon item model layer0,images/items/exact/0479_sapphire_pickaxe.png,OK,16,16
+481,사파이어 괭이,pixelmon:sapphire_hoe,assets/pixelmon/textures/item/tools/sapphirehoe.png,Pixelmon item model layer0,images/items/exact/0480_sapphire_hoe.png,OK,16,16
+482,사파이어 도끼,pixelmon:sapphire_axe,assets/pixelmon/textures/item/tools/sapphireaxe.png,Pixelmon item model layer0,images/items/exact/0481_sapphire_axe.png,OK,16,16
+483,사파이어 망치,pixelmon:sapphire_hammer,assets/pixelmon/textures/item/tools/sapphirehammer.png,Pixelmon item model layer0,images/items/exact/0482_sapphire_hammer.png,OK,16,16
+484,사파이어 삽,pixelmon:sapphire_shovel,assets/pixelmon/textures/item/tools/sapphireshovel.png,Pixelmon item model layer0,images/items/exact/0483_sapphire_shovel.png,OK,16,16
+485,사포닌,pixelmon:iron,assets/pixelmon/textures/item/healingitems/iron.png,Pixelmon item model layer0,images/items/exact/0484_iron.png,OK,16,16
+486,삶은알,pixelmon:curry_boiled_egg,assets/pixelmon/textures/item/curry/ingredients/boiled_egg.png,Pixelmon item model layer0,images/items/exact/0485_curry_boiled_egg.png,OK,32,32
+487,상처약,pixelmon:potion,assets/pixelmon/textures/item/healingitems/potion.png,Pixelmon item model layer0,images/items/exact/0486_potion.png,OK,16,16
+488,새 러닝슈즈,pixelmon:new_running_boots,assets/pixelmon/textures/item/runningboots.png,Pixelmon item model layer0,images/items/exact/0487_new_running_boots.png,OK,16,16
+489,새콤한사과,pixelmon:tart_apple,assets/pixelmon/textures/item/evoitems/tart_apple.png,Pixelmon item model layer0,images/items/exact/0488_tart_apple.png,OK,16,16
+490,생명의구슬,pixelmon:life_orb,assets/pixelmon/textures/item/helditems/lifeorb.png,Pixelmon item model layer0,images/items/exact/0489_life_orb.png,OK,16,16
+491,샤크니아나이트,pixelmon:sharpedonite,assets/pixelmon/textures/item/helditems/mega/sharpedonite.png,Pixelmon item model layer0,images/items/exact/0490_sharpedonite.png,OK,16,16
+492,선제공격손톱,pixelmon:quick_claw,assets/pixelmon/textures/item/helditems/quickclaw.png,Pixelmon item model layer0,images/items/exact/0491_quick_claw.png,OK,16,16
+493,성스러운분말,pixelmon:sacredash,assets/pixelmon/textures/item/healingitems/sacredash.png,Pixelmon item model layer0,images/items/exact/0492_sacredash.png,OK,16,16
+494,소원의덩어리,pixelmon:wishing_piece,assets/pixelmon/textures/item/wishing_piece.png,Pixelmon item model layer0,images/items/exact/0493_wishing_piece.png,OK,16,16
+495,속임수주사위,pixelmon:loaded_dice,assets/pixelmon/textures/item/helditems/loaded_dice.png,Pixelmon item model layer0,images/items/exact/0494_loaded_dice.png,OK,16,16
+496,솔가레오Z,pixelmon:solganium_z,assets/pixelmon/textures/item/helditems/z/solganium_z.png,Pixelmon item model layer0,images/items/exact/0495_solganium_z.png,OK,16,16
+497,수불열매,pixelmon:kasib_berry,assets/pixelmon/textures/item/berries/kasibberry.png,Pixelmon item model layer0,images/items/exact/0496_kasib_berry.png,OK,16,16
+498,수숙열매,pixelmon:cornn_berry,assets/pixelmon/textures/item/berries/cornnberry.png,Pixelmon item model layer0,images/items/exact/0497_cornn_berry.png,OK,16,16
+499,수퍼볼,pixelmon:ancient_great_ball,assets/pixelmon/textures/item/pokeballs/ancient_great_ball.png,Pixelmon item model layer0,images/items/exact/0498_ancient_great_ball.png,OK,16,16
+500,수퍼볼,pixelmon:great_ball,assets/pixelmon/textures/item/pokeballs/great_ball.png,Pixelmon item model layer0,images/items/exact/0499_great_ball.png,OK,16,16
+501,수퍼볼 뚜껑,pixelmon:great_ball_lid,assets/pixelmon/textures/item/pokeballs/great_ball_lid.png,Pixelmon item model layer0,images/items/exact/0500_great_ball_lid.png,OK,16,16
+502,순결의부적,pixelmon:cleanse_tag,assets/pixelmon/textures/item/helditems/cleansetag.png,Pixelmon item model layer0,images/items/exact/0501_cleanse_tag.png,OK,16,16
+503,순결의향로,pixelmon:pure_incense,assets/pixelmon/textures/item/helditems/pureincense.png,Pixelmon item model layer0,images/items/exact/0502_pure_incense.png,OK,16,16
+504,순발력 날개,pixelmon:swift_wing,assets/pixelmon/textures/item/healingitems/swift_wing.png,Pixelmon item model layer0,images/items/exact/0503_swift_wing.png,OK,16,16
+505,순발력날개,pixelmon:swift_feather,assets/pixelmon/textures/item/healingitems/swift_feather.png,Pixelmon item model layer0,images/items/exact/0504_swift_feather.png,OK,16,16
+506,순백플레이트,pixelmon:blank_plate,assets/pixelmon/textures/item/helditems/plates/blankplate.png,Pixelmon item model layer0,images/items/exact/0505_blank_plate.png,OK,16,16
+507,숲의양갱,pixelmon:old_gateau,assets/pixelmon/textures/item/healingitems/oldgateau.png,Pixelmon item model layer0,images/items/exact/0506_old_gateau.png,OK,16,16
+508,슈박열매,pixelmon:watmel_berry,assets/pixelmon/textures/item/berries/watmelberry.png,Pixelmon item model layer0,images/items/exact/0507_watmel_berry.png,OK,16,16
+509,슈캐열매,pixelmon:shuca_berry,assets/pixelmon/textures/item/berries/shucaberry.png,Pixelmon item model layer0,images/items/exact/0508_shuca_berry.png,OK,16,16
+510,스타사탕공예,pixelmon:sweet_star,assets/pixelmon/textures/item/sweets/star_sweet.png,Pixelmon item model layer0,images/items/exact/0509_sweet_star.png,OK,16,16
+511,스타열매,pixelmon:starf_berry,assets/pixelmon/textures/item/berries/starfberry.png,Pixelmon item model layer0,images/items/exact/0510_starf_berry.png,OK,16,16
+512,스트레인지볼,pixelmon:strange_ball,assets/pixelmon/textures/item/pokeballs/strange_ball.png,Pixelmon item model layer0,images/items/exact/0511_strange_ball.png,OK,16,16
+513,스틸메모리,pixelmon:steel_memory,assets/pixelmon/textures/item/helditems/steelmemory.png,Pixelmon item model layer0,images/items/exact/0512_steel_memory.png,OK,16,16
+514,스페셜가드,pixelmon:x_special_defense,assets/pixelmon/textures/item/battleitems/xspecialdefense.png,Pixelmon item model layer0,images/items/exact/0513_x_special_defense.png,OK,16,16
+515,스페셜업,pixelmon:x_special_attack,assets/pixelmon/textures/item/battleitems/xspecialattack.png,Pixelmon item model layer0,images/items/exact/0514_x_special_attack.png,OK,16,16
+516,스피드볼,pixelmon:fast_ball,assets/pixelmon/textures/item/pokeballs/fast_ball.png,Pixelmon item model layer0,images/items/exact/0515_fast_ball.png,OK,16,16
+517,스피드볼 뚜껑,pixelmon:fast_ball_lid,assets/pixelmon/textures/item/pokeballs/fast_ball_lid.png,Pixelmon item model layer0,images/items/exact/0516_fast_ball_lid.png,OK,16,16
+518,스피드업,pixelmon:x_speed,assets/pixelmon/textures/item/battleitems/xspeed.png,Pixelmon item model layer0,images/items/exact/0517_x_speed.png,OK,16,16
+519,스피드파우더,pixelmon:quick_powder,assets/pixelmon/textures/item/helditems/quickpowder.png,Pixelmon item model layer0,images/items/exact/0518_quick_powder.png,OK,16,16
+520,시마열매,pixelmon:kelpsy_berry,assets/pixelmon/textures/item/berries/kelpsyberry.png,Pixelmon item model layer0,images/items/exact/0519_kelpsy_berry.png,OK,16,16
+521,시몬열매,pixelmon:persim_berry,assets/pixelmon/textures/item/berries/persimberry.png,Pixelmon item model layer0,images/items/exact/0520_persim_berry.png,OK,16,16
+522,식빵,pixelmon:curry_toast,assets/pixelmon/textures/item/curry/ingredients/bread.png,Pixelmon item model layer0,images/items/exact/0521_curry_toast.png,OK,16,16
+523,신비의물방울,pixelmon:mystic_water,assets/pixelmon/textures/item/helditems/mysticwater.png,Pixelmon item model layer0,images/items/exact/0522_mystic_water.png,OK,16,16
+524,실리콘,pixelmon:silicon,assets/pixelmon/textures/item/silicon.png,Pixelmon item model layer0,images/items/exact/0523_silicon.png,OK,16,16
+525,실버스프레이[15분],pixelmon:super_repel,assets/pixelmon/textures/item/super_repel.png,Pixelmon item model layer0,images/items/exact/0524_super_repel.png,OK,16,16
+526,실크스카프,pixelmon:silk_scarf,assets/pixelmon/textures/item/helditems/silkscarf.png,Pixelmon item model layer0,images/items/exact/0525_silk_scarf.png,OK,16,16
+527,심해의비늘,pixelmon:deep_sea_scale,assets/pixelmon/textures/item/helditems/deepseascale.png,Pixelmon item model layer0,images/items/exact/0526_deep_sea_scale.png,OK,16,16
+528,심해의이빨,pixelmon:deep_sea_tooth,assets/pixelmon/textures/item/helditems/deepseatooth.png,Pixelmon item model layer0,images/items/exact/0527_deep_sea_tooth.png,OK,16,16
+529,썬더볼트나이트,pixelmon:manectite,assets/pixelmon/textures/item/helditems/mega/manectite.png,Pixelmon item model layer0,images/items/exact/0528_manectite.png,OK,16,16
+530,아름다운 허물,pixelmon:shed_shell,assets/pixelmon/textures/item/helditems/shedshell.png,Pixelmon item model layer0,images/items/exact/0529_shed_shell.png,OK,16,16
+531,아바열매,pixelmon:aguav_berry,assets/pixelmon/textures/item/berries/aguavberry.png,Pixelmon item model layer0,images/items/exact/0530_aguav_berry.png,OK,16,16
+532,아이스메모리,pixelmon:ice_memory,assets/pixelmon/textures/item/helditems/icememory.png,Pixelmon item model layer0,images/items/exact/0531_ice_memory.png,OK,16,16
+533,아쿠아단 모자,pixelmon:sapphire_helmet,assets/pixelmon/textures/item/armor/sapphirehelmet.png,Pixelmon item model layer0,images/items/exact/0532_sapphire_helmet.png,OK,16,16
+534,아쿠아단 바지,pixelmon:sapphire_leggings,assets/pixelmon/textures/item/armor/sapphireleggings.png,Pixelmon item model layer0,images/items/exact/0533_sapphire_leggings.png,OK,16,16
+535,아쿠아단 장화,pixelmon:sapphire_boots,assets/pixelmon/textures/item/armor/sapphireboots.png,Pixelmon item model layer0,images/items/exact/0534_sapphire_boots.png,OK,16,16
+536,아쿠아단 조끼,pixelmon:sapphire_chestplate,assets/pixelmon/textures/item/armor/sapphirechestplate.png,Pixelmon item model layer0,images/items/exact/0535_sapphire_chestplate.png,OK,16,16
+537,아쿠아카세트,pixelmon:douse_drive,assets/pixelmon/textures/item/helditems/drives/douse_drive.png,Pixelmon item model layer0,images/items/exact/0536_douse_drive.png,OK,16,16
+538,악Z,pixelmon:darkinium_z,assets/pixelmon/textures/item/helditems/z/darkinium_z.png,Pixelmon item model layer0,images/items/exact/0537_darkinium_z.png,OK,16,16
+539,악의 족자,pixelmon:scroll_of_darkness,assets/pixelmon/textures/entity/scroll/scroll_of_darkness.png,Pixelmon 9.4.0 actual resource texture (custom-rendered item; actual texture thumbnail),images/items/exact/0538_scroll_of_darkness.png,OK,66,66
+540,악주얼,pixelmon:dark_gem,assets/pixelmon/textures/item/helditems/gems/darkgem.png,Pixelmon item model layer0,images/items/exact/0539_dark_gem.png,OK,16,16
+541,악키열매,pixelmon:kee_berry,assets/pixelmon/textures/item/berries/keeberry.png,Pixelmon item model layer0,images/items/exact/0540_kee_berry.png,OK,16,16
+542,알로라이Z,pixelmon:aloraichium_z,assets/pixelmon/textures/item/helditems/z/aloraichium_z.png,Pixelmon item model layer0,images/items/exact/0541_aloraichium_z.png,OK,16,16
+543,알루미늄 갑옷,pixelmon:aluminum_chestplate,assets/pixelmon/textures/item/armor/aluminumchestplate.png,Pixelmon item model layer0,images/items/exact/0542_aluminum_chestplate.png,OK,16,16
+544,알루미늄 곡괭이,pixelmon:aluminum_pickaxe,assets/pixelmon/textures/item/tools/aluminumpickaxe.png,Pixelmon item model layer0,images/items/exact/0543_aluminum_pickaxe.png,OK,16,16
+545,알루미늄 괭이,pixelmon:aluminum_hoe,assets/pixelmon/textures/item/tools/aluminumhoe.png,Pixelmon item model layer0,images/items/exact/0544_aluminum_hoe.png,OK,16,16
+546,알루미늄 도끼,pixelmon:aluminum_axe,assets/pixelmon/textures/item/tools/aluminumaxe.png,Pixelmon item model layer0,images/items/exact/0545_aluminum_axe.png,OK,16,16
+547,알루미늄 망치,pixelmon:aluminum_hammer,assets/pixelmon/textures/item/tools/aluminumhammer.png,Pixelmon item model layer0,images/items/exact/0546_aluminum_hammer.png,OK,16,16
+548,알루미늄 망치,pixelmon:platinum_hammer,assets/pixelmon/textures/item/tools/platinumhammer.png,Pixelmon item model layer0,images/items/exact/0547_platinum_hammer.png,OK,16,16
+549,알루미늄 바지,pixelmon:aluminum_leggings,assets/pixelmon/textures/item/armor/aluminumleggings.png,Pixelmon item model layer0,images/items/exact/0548_aluminum_leggings.png,OK,16,16
+550,알루미늄 베이스,pixelmon:aluminum_base,assets/pixelmon/textures/item/pokeballs/aluminum_base.png,Pixelmon item model layer0,images/items/exact/0549_aluminum_base.png,OK,16,16
+551,알루미늄 삽,pixelmon:aluminum_shovel,assets/pixelmon/textures/item/tools/aluminumspade.png,Pixelmon item model layer0,images/items/exact/0550_aluminum_shovel.png,OK,16,16
+552,알루미늄 신발,pixelmon:aluminum_boots,assets/pixelmon/textures/item/armor/aluminumboots.png,Pixelmon item model layer0,images/items/exact/0551_aluminum_boots.png,OK,16,16
+553,알루미늄 주괴,pixelmon:aluminum_ingot,assets/pixelmon/textures/item/aluminumingot.png,Pixelmon item model layer0,images/items/exact/0552_aluminum_ingot.png,OK,16,16
+554,알루미늄 칼,pixelmon:aluminum_sword,assets/pixelmon/textures/item/tools/aluminumsword.png,Pixelmon item model layer0,images/items/exact/0553_aluminum_sword.png,OK,16,16
+555,알루미늄 헬멧,pixelmon:aluminum_helmet,assets/pixelmon/textures/item/armor/aluminumhelmet.png,Pixelmon item model layer0,images/items/exact/0554_aluminum_helmet.png,OK,16,16
+556,알칼로이드,pixelmon:carbos,assets/pixelmon/textures/item/healingitems/carbos.png,Pixelmon item model layer0,images/items/exact/0555_carbos.png,OK,16,16
+557,암석플레이트,pixelmon:stone_plate,assets/pixelmon/textures/item/helditems/plates/stoneplate.png,Pixelmon item model layer0,images/items/exact/0556_stone_plate.png,OK,16,16
+558,암석향로,pixelmon:rock_incense,assets/pixelmon/textures/item/helditems/rockincense.png,Pixelmon item model layer0,images/items/exact/0557_rock_incense.png,OK,16,16
+559,애슈열매,pixelmon:custap_berry,assets/pixelmon/textures/item/berries/custapberry.png,Pixelmon item model layer0,images/items/exact/0558_custap_berry.png,OK,16,16
+560,애터열매,pixelmon:rowap_berry,assets/pixelmon/textures/item/berries/rowapberry.png,Pixelmon item model layer0,images/items/exact/0559_rowap_berry.png,OK,16,16
+561,앱솔나이트,pixelmon:absolite,assets/pixelmon/textures/item/helditems/mega/absolite.png,Pixelmon item model layer0,images/items/exact/0560_absolite.png,OK,16,16
+562,야도란나이트,pixelmon:slowbronite,assets/pixelmon/textures/item/helditems/mega/slowbronite.png,Pixelmon item model layer0,images/items/exact/0561_slowbronite.png,OK,16,16
+563,야타비열매,pixelmon:petaya_berry,assets/pixelmon/textures/item/berries/petayaberry.png,Pixelmon item model layer0,images/items/exact/0562_petaya_berry.png,OK,16,16
+564,야파열매,pixelmon:payapa_berry,assets/pixelmon/textures/item/berries/payapaberry.png,Pixelmon item model layer0,images/items/exact/0563_payapa_berry.png,OK,16,16
+565,약점보험,pixelmon:weakness_policy,assets/pixelmon/textures/item/helditems/weaknesspolicy.png,Pixelmon item model layer0,images/items/exact/0564_weakness_policy.png,OK,16,16
+566,약한 강철 루어,pixelmon:lure_steel_weak,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0565_lure_steel_weak.png,OK,16,16
+567,약한 격투 루어,pixelmon:lure_fighting_weak,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0566_lure_fighting_weak.png,OK,16,16
+568,약한 고스트 루어,pixelmon:lure_ghost_weak,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0567_lure_ghost_weak.png,OK,16,16
+569,약한 노말 루어,pixelmon:lure_normal_weak,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0568_lure_normal_weak.png,OK,16,16
+570,약한 독 루어,pixelmon:lure_poison_weak,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0569_lure_poison_weak.png,OK,16,16
+571,약한 드래곤 루어,pixelmon:lure_dragon_weak,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0570_lure_dragon_weak.png,OK,16,16
+572,약한 땅 루어,pixelmon:lure_ground_weak,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0571_lure_ground_weak.png,OK,16,16
+573,약한 물 루어,pixelmon:lure_water_weak,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0572_lure_water_weak.png,OK,16,16
+574,약한 바위 루어,pixelmon:lure_rock_weak,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0573_lure_rock_weak.png,OK,16,16
+575,약한 벌레 루어,pixelmon:lure_bug_weak,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0574_lure_bug_weak.png,OK,16,16
+576,약한 불 루어,pixelmon:lure_fire_weak,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0575_lure_fire_weak.png,OK,16,16
+577,약한 비행 루어,pixelmon:lure_flying_weak,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0576_lure_flying_weak.png,OK,16,16
+578,약한 숨겨진 특성 루어,pixelmon:lure_ha_weak,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0577_lure_ha_weak.png,OK,16,16
+579,약한 악 루어,pixelmon:lure_dark_weak,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0578_lure_dark_weak.png,OK,16,16
+580,약한 얼음 루어,pixelmon:lure_ice_weak,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0579_lure_ice_weak.png,OK,16,16
+581,약한 에스퍼 루어,pixelmon:lure_psychic_weak,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0580_lure_psychic_weak.png,OK,16,16
+582,약한 이로치 루어,pixelmon:lure_shiny_weak,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0581_lure_shiny_weak.png,OK,16,16
+583,약한 전기 루어,pixelmon:lure_electric_weak,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0582_lure_electric_weak.png,OK,16,16
+584,약한 페어리 루어,pixelmon:lure_fairy_weak,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0583_lure_fairy_weak.png,OK,16,16
+585,약한 풀 루어,pixelmon:lure_grass_weak,assets/pixelmon/textures/item/lure_back.png,Pixelmon item model layer0,images/items/exact/0584_lure_grass_weak.png,OK,16,16
+586,어둠의 돌,pixelmon:dusk_stone,assets/pixelmon/textures/item/evolutionstones/duskstone.png,Pixelmon item model layer0,images/items/exact/0585_dusk_stone.png,OK,16,16
+587,어둠의 돌 각반,pixelmon:dusk_stone_leggings,assets/pixelmon/textures/item/armor/duskstoneleggings.png,Pixelmon item model layer0,images/items/exact/0586_dusk_stone_leggings.png,OK,16,16
+588,어둠의 돌 검,pixelmon:dusk_stone_sword,assets/pixelmon/textures/item/tools/duskstonesword.png,Pixelmon item model layer0,images/items/exact/0587_dusk_stone_sword.png,OK,16,16
+589,어둠의 돌 곡괭이,pixelmon:dusk_stone_pickaxe,assets/pixelmon/textures/item/tools/duskstonepickaxe.png,Pixelmon item model layer0,images/items/exact/0588_dusk_stone_pickaxe.png,OK,16,16
+590,어둠의 돌 괭이,pixelmon:dusk_stone_hoe,assets/pixelmon/textures/item/tools/duskstonehoe.png,Pixelmon item model layer0,images/items/exact/0589_dusk_stone_hoe.png,OK,16,16
+591,어둠의 돌 도끼,pixelmon:dusk_stone_axe,assets/pixelmon/textures/item/tools/duskstoneaxe.png,Pixelmon item model layer0,images/items/exact/0590_dusk_stone_axe.png,OK,16,16
+592,어둠의 돌 망치,pixelmon:dusk_stone_hammer,assets/pixelmon/textures/item/tools/duskstonehammer.png,Pixelmon item model layer0,images/items/exact/0591_dusk_stone_hammer.png,OK,16,16
+593,어둠의 돌 부츠,pixelmon:dusk_stone_boots,assets/pixelmon/textures/item/armor/duskstoneboots.png,Pixelmon item model layer0,images/items/exact/0592_dusk_stone_boots.png,OK,16,16
+594,어둠의 돌 삽,pixelmon:dusk_stone_shovel,assets/pixelmon/textures/item/tools/duskstoneshovel.png,Pixelmon item model layer0,images/items/exact/0593_dusk_stone_shovel.png,OK,16,16
+595,어둠의 돌 조각,pixelmon:dusk_stone_shard,assets/pixelmon/textures/item/evolutionstones/duskstoneshard.png,Pixelmon item model layer0,images/items/exact/0594_dusk_stone_shard.png,OK,16,16
+596,어둠의 돌 투구,pixelmon:dusk_stone_helmet,assets/pixelmon/textures/item/armor/duskstonehelmet.png,Pixelmon item model layer0,images/items/exact/0595_dusk_stone_helmet.png,OK,16,16
+597,어둠의 돌 흉갑,pixelmon:dusk_stone_chestplate,assets/pixelmon/textures/item/armor/duskstonechestplate.png,Pixelmon item model layer0,images/items/exact/0596_dusk_stone_chestplate.png,OK,16,16
+598,어흥염Z,pixelmon:incinium_z,assets/pixelmon/textures/item/helditems/z/incinium_z.png,Pixelmon item model layer0,images/items/exact/0597_incinium_z.png,OK,16,16
+599,얼어 붙은 영혼의 보주,pixelmon:uno_orb,assets/pixelmon/textures/item/unoorb.png,Pixelmon item model layer0,images/items/exact/0598_uno_orb.png,OK,16,16
+600,얼음Z,pixelmon:icium_z,assets/pixelmon/textures/item/helditems/z/icium_z.png,Pixelmon item model layer0,images/items/exact/0599_icium_z.png,OK,16,16
+601,얼음귀신나이트,pixelmon:glalitite,assets/pixelmon/textures/item/helditems/mega/glalitite.png,Pixelmon item model layer0,images/items/exact/0600_glalitite.png,OK,16,16
+602,얼음의 돌,pixelmon:ice_stone,assets/pixelmon/textures/item/evolutionstones/icestone.png,Pixelmon item model layer0,images/items/exact/0601_ice_stone.png,OK,16,16
+603,얼음의돌 각반,pixelmon:ice_stone_leggings,assets/pixelmon/textures/item/armor/icestoneleggings.png,Pixelmon item model layer0,images/items/exact/0602_ice_stone_leggings.png,OK,16,16
+604,얼음의돌 곡괭이,pixelmon:ice_stone_pickaxe,assets/pixelmon/textures/item/tools/icestonepickaxe.png,Pixelmon item model layer0,images/items/exact/0603_ice_stone_pickaxe.png,OK,16,16
+605,얼음의돌 괭이,pixelmon:ice_stone_hoe,assets/pixelmon/textures/item/tools/icestonehoe.png,Pixelmon item model layer0,images/items/exact/0604_ice_stone_hoe.png,OK,16,16
+606,얼음의돌 도끼,pixelmon:ice_stone_axe,assets/pixelmon/textures/item/tools/icestoneaxe.png,Pixelmon item model layer0,images/items/exact/0605_ice_stone_axe.png,OK,16,16
+607,얼음의돌 망치,pixelmon:ice_stone_hammer,assets/pixelmon/textures/item/tools/icestonehammer.png,Pixelmon item model layer0,images/items/exact/0606_ice_stone_hammer.png,OK,16,16
+608,얼음의돌 부츠,pixelmon:ice_stone_boots,assets/pixelmon/textures/item/armor/icestoneboots.png,Pixelmon item model layer0,images/items/exact/0607_ice_stone_boots.png,OK,16,16
+609,얼음의돌 삽,pixelmon:ice_stone_shovel,assets/pixelmon/textures/item/tools/icestoneshovel.png,Pixelmon item model layer0,images/items/exact/0608_ice_stone_shovel.png,OK,16,16
+610,얼음의돌 조각,pixelmon:ice_stone_shard,assets/pixelmon/textures/item/evolutionstones/icestoneshard.png,Pixelmon item model layer0,images/items/exact/0609_ice_stone_shard.png,OK,16,16
+611,얼음의돌 칼,pixelmon:ice_stone_sword,assets/pixelmon/textures/item/tools/icestonesword.png,Pixelmon item model layer0,images/items/exact/0610_ice_stone_sword.png,OK,16,16
+612,얼음의돌 투구,pixelmon:ice_stone_helmet,assets/pixelmon/textures/item/armor/icestonehelmet.png,Pixelmon item model layer0,images/items/exact/0611_ice_stone_helmet.png,OK,16,16
+613,얼음의돌 흉갑,pixelmon:ice_stone_chestplate,assets/pixelmon/textures/item/armor/icestonechestplate.png,Pixelmon item model layer0,images/items/exact/0612_ice_stone_chestplate.png,OK,16,16
+614,얼음주얼,pixelmon:ice_gem,assets/pixelmon/textures/item/helditems/gems/icegem.png,Pixelmon item model layer0,images/items/exact/0613_ice_gem.png,OK,16,16
+615,업그레이드,pixelmon:up_grade,assets/pixelmon/textures/item/helditems/up_grade.png,Pixelmon item model layer0,images/items/exact/0614_up_grade.png,OK,16,16
+616,에나비 스무디,pixelmon:skitty_smoothie,assets/pixelmon/textures/item/skitty_smoothie.png,Pixelmon item model layer0,images/items/exact/0615_skitty_smoothie.png,OK,16,16
+617,에나비꼬리,pixelmon:fluffy_tail,assets/pixelmon/textures/item/battleitems/fluffytail.png,Pixelmon item model layer0,images/items/exact/0616_fluffy_tail.png,OK,16,16
+618,에나코코아,pixelmon:tapu_cocoa,assets/pixelmon/textures/item/tapu_cocoa.png,Pixelmon item model layer0,images/items/exact/0617_tapu_cocoa.png,OK,16,16
+619,에레키부스터,pixelmon:electirizer,assets/pixelmon/textures/item/helditems/electirizer.png,Pixelmon item model layer0,images/items/exact/0618_electirizer.png,OK,16,16
+620,에스퍼Z,pixelmon:psychium_z,assets/pixelmon/textures/item/helditems/z/psychium_z.png,Pixelmon item model layer0,images/items/exact/0619_psychium_z.png,OK,16,16
+621,에스퍼주얼,pixelmon:psychic_gem,assets/pixelmon/textures/item/helditems/gems/psychicgem.png,Pixelmon item model layer0,images/items/exact/0620_psychic_gem.png,OK,16,16
+622,엘레이드나이트,pixelmon:galladite,assets/pixelmon/textures/item/helditems/mega/galladite.png,Pixelmon item model layer0,images/items/exact/0621_galladite.png,OK,16,16
+623,여울소금,pixelmon:shoal_salt,assets/pixelmon/textures/item/valuables/shoal_salt.png,Pixelmon item model layer0,images/items/exact/0622_shoal_salt.png,OK,16,16
+624,여울조개껍질,pixelmon:shoal_shell,assets/pixelmon/textures/item/valuables/shoal_shell.png,Pixelmon item model layer0,images/items/exact/0623_shoal_shell.png,OK,16,16
+625,연둣빛구슬,pixelmon:jade_orb,assets/pixelmon/textures/item/quest/jade_orb.png,Pixelmon item model layer0,images/items/exact/0624_jade_orb.png,OK,16,16
+626,연막탄,pixelmon:smoke_ball,assets/pixelmon/textures/item/helditems/smokeball.png,Pixelmon item model layer0,images/items/exact/0625_smoke_ball.png,OK,16,16
+627,연분홍꿀,pixelmon:pink_nectar,assets/pixelmon/textures/item/nectar/pinknectar.png,Pixelmon item model layer0,images/items/exact/0626_pink_nectar.png,OK,16,16
+628,영계의천,pixelmon:reaper_cloth,assets/pixelmon/textures/item/helditems/reapercloth.png,Pixelmon item model layer0,images/items/exact/0627_reaper_cloth.png,OK,16,16
+629,예리한 손톱,pixelmon:razor_claw,assets/pixelmon/textures/item/helditems/razorclaw.png,Pixelmon item model layer0,images/items/exact/0628_razor_claw.png,OK,16,16
+630,예리한부리,pixelmon:sharp_beak,assets/pixelmon/textures/item/helditems/sharpbeak.png,Pixelmon item model layer0,images/items/exact/0629_sharp_beak.png,OK,16,16
+631,예리한이빨,pixelmon:razor_fang,assets/pixelmon/textures/item/helditems/razorfang.png,Pixelmon item model layer0,images/items/exact/0630_razor_fang.png,OK,16,16
+632,옐로쥬스,pixelmon:yellow_juice,assets/pixelmon/textures/item/evivitems/yellow_juice.png,Pixelmon item model layer0,images/items/exact/0631_yellow_juice.png,OK,16,16
+633,오래된 러닝슈즈,pixelmon:old_running_boots,assets/pixelmon/textures/item/oldrunningboots.png,Pixelmon item model layer0,images/items/exact/0632_old_running_boots.png,OK,16,16
+634,오랭열매,pixelmon:oran_berry,assets/pixelmon/textures/item/berries/oranberry.png,Pixelmon item model layer0,images/items/exact/0633_oran_berry.png,OK,16,16
+635,오리진볼,pixelmon:origin_ball,assets/pixelmon/textures/item/pokeballs/origin_ball.png,Pixelmon item model layer0,images/items/exact/0634_origin_ball.png,OK,16,16
+636,오박열매,pixelmon:pumkin_berry,assets/pixelmon/textures/item/berries/pumkinberry.png,Pixelmon item model layer0,images/items/exact/0635_pumkin_berry.png,OK,16,16
+637,오카열매,pixelmon:occa_berry,assets/pixelmon/textures/item/berries/occaberry.png,Pixelmon item model layer0,images/items/exact/0636_occa_berry.png,OK,16,16
+638,왕의징표석,pixelmon:kings_rock,assets/pixelmon/textures/item/helditems/kingsrock.png,Pixelmon item model layer0,images/items/exact/0637_kings_rock.png,OK,16,16
+639,요가램나이트,pixelmon:medichamite,assets/pixelmon/textures/item/helditems/mega/medichamite.png,Pixelmon item model layer0,images/items/exact/0638_medichamite.png,OK,16,16
+640,용아열매,pixelmon:ganlon_berry,assets/pixelmon/textures/item/berries/ganlonberry.png,Pixelmon item model layer0,images/items/exact/0639_ganlon_berry.png,OK,16,16
+641,용암전병,pixelmon:lava_cookie,assets/pixelmon/textures/item/healingitems/lavacookie.png,Pixelmon item model layer0,images/items/exact/0640_lava_cookie.png,OK,16,16
+642,용의비늘,pixelmon:dragon_scale,assets/pixelmon/textures/item/helditems/dragonscale.png,Pixelmon item model layer0,images/items/exact/0641_dragon_scale.png,OK,16,16
+643,용의이빨,pixelmon:dragon_fang,assets/pixelmon/textures/item/helditems/dragonfang.png,Pixelmon item model layer0,images/items/exact/0642_dragon_fang.png,OK,16,16
+644,용의플레이트,pixelmon:draco_plate,assets/pixelmon/textures/item/helditems/plates/dracoplate.png,Pixelmon item model layer0,images/items/exact/0643_draco_plate.png,OK,16,16
+645,우뢰플레이트,pixelmon:zap_plate,assets/pixelmon/textures/item/helditems/plates/zapplate.png,Pixelmon item model layer0,images/items/exact/0644_zap_plate.png,OK,16,16
+646,우물의가면,pixelmon:wellspring_mask,assets/pixelmon/textures/item/helditems/wellspring_mask.png,Pixelmon item model layer0,images/items/exact/0645_wellspring_mask.png,OK,16,16
+647,운석,pixelmon:meteorite,assets/pixelmon/textures/item/meteorite.png,Pixelmon item model layer0,images/items/exact/0646_meteorite.png,OK,16,16
+648,울퉁불퉁멧,pixelmon:rocky_helmet,assets/pixelmon/textures/item/helditems/rockyhelmet.png,Pixelmon item model layer0,images/items/exact/0647_rocky_helmet.png,OK,16,16
+649,울트라 느릅나무 보트,pixelmon:ultra_elm_boat,assets/pixelmon/textures/item/ultra_space/ultra_elm_boat.png,Pixelmon item model layer0,images/items/exact/0648_ultra_elm_boat.png,OK,16,16
+650,울트라 느릅나무 상자 보트,pixelmon:ultra_elm_chest_boat,assets/pixelmon/textures/item/ultra_space/ultra_elm_chest_boat.png,Pixelmon item model layer0,images/items/exact/0649_ultra_elm_chest_boat.png,OK,16,16
+651,울트라 은행나무 보트,pixelmon:ultra_ginkgo_boat,assets/pixelmon/textures/item/ultra_space/ultra_ginkgo_boat.png,Pixelmon item model layer0,images/items/exact/0650_ultra_ginkgo_boat.png,OK,16,16
+652,울트라 은행나무 상자 보트,pixelmon:ultra_ginkgo_chest_boat,assets/pixelmon/textures/item/ultra_space/ultra_ginkgo_chest_boat.png,Pixelmon item model layer0,images/items/exact/0651_ultra_ginkgo_chest_boat.png,OK,16,16
+653,울트라 정글 나무 보트,pixelmon:ultra_jungle_boat,assets/pixelmon/textures/item/ultra_space/ultra_jungle_boat.png,Pixelmon item model layer0,images/items/exact/0652_ultra_jungle_boat.png,OK,16,16
+654,울트라 정글 상자 보트,pixelmon:ultra_jungle_chest_boat,assets/pixelmon/textures/item/ultra_space/ultra_jungle_chest_boat.png,Pixelmon item model layer0,images/items/exact/0653_ultra_jungle_chest_boat.png,OK,16,16
+655,울트라네크로Z,pixelmon:ultranecrozium_z,assets/pixelmon/textures/item/helditems/z/ultranecrozium_z.png,Pixelmon item model layer0,images/items/exact/0654_ultranecrozium_z.png,OK,16,16
+656,울트라딥시열쇠,pixelmon:ultra_deep_sea_key,assets/pixelmon/textures/item/valuables/ultra_deep_sea_key.png,Pixelmon item model layer0,images/items/exact/0655_ultra_deep_sea_key.png,OK,16,16
+657,울트라볼,pixelmon:beast_ball,assets/pixelmon/textures/item/pokeballs/beast_ball.png,Pixelmon item model layer0,images/items/exact/0656_beast_ball.png,OK,16,16
+658,울트라빌딩열쇠,pixelmon:ultra_ruin_key,assets/pixelmon/textures/item/valuables/ultra_ruin_key.png,Pixelmon item model layer0,images/items/exact/0657_ultra_ruin_key.png,OK,16,16
+659,울트라포레스트열쇠,pixelmon:ultra_forest_key,assets/pixelmon/textures/item/valuables/ultra_forest_key.png,Pixelmon item model layer0,images/items/exact/0658_ultra_forest_key.png,OK,16,16
+660,워터메모리,pixelmon:water_memory,assets/pixelmon/textures/item/helditems/watermemory.png,Pixelmon item model layer0,images/items/exact/0659_water_memory.png,OK,16,16
+661,원더풀사이다,pixelmon:ultra_rare_soda,assets/pixelmon/textures/item/ultra_rare_soda.png,Pixelmon item model layer0,images/items/exact/0660_ultra_rare_soda.png,OK,16,16
+662,원령플레이트,pixelmon:spooky_plate,assets/pixelmon/textures/item/helditems/plates/spookyplate.png,Pixelmon item model layer0,images/items/exact/0661_spooky_plate.png,OK,16,16
+663,원석 백금,pixelmon:raw_platinum,assets/pixelmon/textures/item/ores/raw_platinum.png,Pixelmon item model layer0,images/items/exact/0662_raw_platinum.png,OK,16,16
+664,원석 철반석,pixelmon:raw_bauxite,assets/pixelmon/textures/item/ores/raw_bauxite.png,Pixelmon item model layer0,images/items/exact/0663_raw_bauxite.png,OK,16,16
+665,원시 실리콘,pixelmon:raw_silicon,assets/pixelmon/textures/item/ores/raw_silicon.png,Pixelmon item model layer0,images/items/exact/0664_raw_silicon.png,OK,16,16
+666,원시 은,pixelmon:raw_silver,assets/pixelmon/textures/item/ores/raw_silver.png,Pixelmon item model layer0,images/items/exact/0665_raw_silver.png,OK,16,16
+667,위키열매,pixelmon:wiki_berry,assets/pixelmon/textures/item/berries/wikiberry.png,Pixelmon item model layer0,images/items/exact/0666_wiki_berry.png,OK,16,16
+668,윙볼,pixelmon:wing_ball,assets/pixelmon/textures/item/pokeballs/wing_ball.png,Pixelmon item model layer0,images/items/exact/0667_wing_ball.png,OK,16,16
+669,윙볼 뚜껑,pixelmon:wing_ball_lid,assets/pixelmon/textures/item/pokeballs/wing_ball_lid.png,Pixelmon item model layer0,images/items/exact/0668_wing_ball_lid.png,OK,16,16
+670,유대의고삐,pixelmon:reins_of_unity,assets/pixelmon/textures/item/reins_of_unity.png,Pixelmon item model layer0,images/items/exact/0669_reins_of_unity.png,OK,16,16
+671,유루열매,pixelmon:chesto_berry,assets/pixelmon/textures/item/berries/chestoberry.png,Pixelmon item model layer0,images/items/exact/0670_chesto_berry.png,OK,16,16
+672,유석열매,pixelmon:pomeg_berry,assets/pixelmon/textures/item/berries/pomegberry.png,Pixelmon item model layer0,images/items/exact/0671_pomeg_berry.png,OK,16,16
+673,유전자쐐기,pixelmon:dna_splicers,assets/pixelmon/textures/item/dna_splicers.png,Pixelmon item model layer0,images/items/exact/0672_dna_splicers.png,OK,16,16
+674,으름열매,pixelmon:kebia_berry,assets/pixelmon/textures/item/berries/kebiaberry.png,Pixelmon item model layer0,images/items/exact/0673_kebia_berry.png,OK,16,16
+675,은 검,pixelmon:silver_sword,assets/pixelmon/textures/item/tools/silversword.png,Pixelmon item model layer0,images/items/exact/0674_silver_sword.png,OK,16,16
+676,은 곡괭이,pixelmon:silver_pickaxe,assets/pixelmon/textures/item/tools/silverpickaxe.png,Pixelmon item model layer0,images/items/exact/0675_silver_pickaxe.png,OK,16,16
+677,은 괭이,pixelmon:silver_hoe,assets/pixelmon/textures/item/tools/silverhoe.png,Pixelmon item model layer0,images/items/exact/0676_silver_hoe.png,OK,16,16
+678,은 도끼,pixelmon:silver_axe,assets/pixelmon/textures/item/tools/silveraxe.png,Pixelmon item model layer0,images/items/exact/0677_silver_axe.png,OK,16,16
+679,은 레깅스,pixelmon:silver_leggings,assets/pixelmon/textures/item/armor/silverleggings.png,Pixelmon item model layer0,images/items/exact/0678_silver_leggings.png,OK,16,16
+680,은 망치,pixelmon:silver_hammer,assets/pixelmon/textures/item/tools/silverhammer.png,Pixelmon item model layer0,images/items/exact/0679_silver_hammer.png,OK,16,16
+681,은 베이스,pixelmon:silver_base,assets/pixelmon/textures/item/pokeballs/silver_base.png,Pixelmon item model layer0,images/items/exact/0680_silver_base.png,OK,16,16
+682,은 부츠,pixelmon:silver_boots,assets/pixelmon/textures/item/armor/silverboots.png,Pixelmon item model layer0,images/items/exact/0681_silver_boots.png,OK,16,16
+683,은 삽,pixelmon:silver_shovel,assets/pixelmon/textures/item/tools/silvershovel.png,Pixelmon item model layer0,images/items/exact/0682_silver_shovel.png,OK,16,16
+684,은 잎,pixelmon:silver_leaf,assets/pixelmon/textures/item/valuables/silver_leaf.png,Pixelmon item model layer0,images/items/exact/0683_silver_leaf.png,OK,16,16
+685,은 주괴,pixelmon:silver_ingot,assets/pixelmon/textures/item/silver_ingot.png,Pixelmon item model layer0,images/items/exact/0684_silver_ingot.png,OK,16,16
+686,은 투구,pixelmon:silver_helmet,assets/pixelmon/textures/item/armor/silverhelmet.png,Pixelmon item model layer0,images/items/exact/0685_silver_helmet.png,OK,16,16
+687,은 흉갑,pixelmon:silver_chestplate,assets/pixelmon/textures/item/armor/silverchestplate.png,Pixelmon item model layer0,images/items/exact/0686_silver_chestplate.png,OK,16,16
+688,은밀망토,pixelmon:covert_cloak,assets/pixelmon/textures/item/helditems/covert_cloak.png,Pixelmon item model layer0,images/items/exact/0687_covert_cloak.png,OK,16,16
+689,은빛가루,pixelmon:silver_powder,assets/pixelmon/textures/item/helditems/silverpowder.png,Pixelmon item model layer0,images/items/exact/0688_silver_powder.png,OK,16,16
+690,은왕관,pixelmon:silver_bottle_cap,assets/pixelmon/textures/item/evivitems/silver_bottlecap.png,Pixelmon item model layer0,images/items/exact/0689_silver_bottle_cap.png,OK,16,16
+691,의문열매,pixelmon:enigma_berry,assets/pixelmon/textures/item/berries/enigmaberry.png,Pixelmon item model layer0,images/items/exact/0690_enigma_berry.png,OK,16,16
+692,의지의 루비,pixelmon:ruby_azelf,assets/pixelmon/textures/item/ruby.png,Pixelmon item model layer0,images/items/exact/0691_ruby_azelf.png,OK,16,16
+693,이브이Z,pixelmon:eevium_z,assets/pixelmon/textures/item/helditems/z/eevium_z.png,Pixelmon item model layer0,images/items/exact/0692_eevium_z.png,OK,16,16
+694,이빠진포트,pixelmon:chipped_pot,assets/pixelmon/textures/item/helditems/chipped_pot.png,Pixelmon item model layer0,images/items/exact/0693_chipped_pot.png,OK,16,16
+695,이상한사탕,pixelmon:rare_candy,assets/pixelmon/textures/item/healingitems/rarecandy.png,Pixelmon item model layer0,images/items/exact/0694_rare_candy.png,OK,16,16
+696,이상한장식품,pixelmon:strange_souvenier,assets/pixelmon/textures/item/valuables/strange_souvenir.png,Pixelmon 9.4.0 actual resource texture,images/items/exact/0695_strange_souvenier.png,OK,16,16
+697,이상한장식품,pixelmon:strange_souvenir,assets/pixelmon/textures/item/valuables/strange_souvenir.png,Pixelmon item model layer0,images/items/exact/0696_strange_souvenir.png,OK,16,16
+698,이상한플레이트,pixelmon:mind_plate,assets/pixelmon/textures/item/helditems/plates/mindplate.png,Pixelmon item model layer0,images/items/exact/0697_mind_plate.png,OK,16,16
+699,이상한향로,pixelmon:odd_incense,assets/pixelmon/textures/item/helditems/oddincense.png,Pixelmon item model layer0,images/items/exact/0698_odd_incense.png,OK,16,16
+700,이상해꽃나이트,pixelmon:venusaurite,assets/pixelmon/textures/item/helditems/mega/venusaurite.png,Pixelmon item model layer0,images/items/exact/0699_venusaurite.png,OK,16,16
+701,이어롭나이트,pixelmon:lopunnite,assets/pixelmon/textures/item/helditems/mega/lopunnite.png,Pixelmon item model layer0,images/items/exact/0700_lopunnite.png,OK,16,16
+702,이펙트가드,pixelmon:guard_spec,assets/pixelmon/textures/item/battleitems/guardspec.png,Pixelmon item model layer0,images/items/exact/0701_guard_spec.png,OK,16,16
+703,익은 검은 규토리,pixelmon:cooked_black_apricorn,assets/pixelmon/textures/item/apricorns/cookedblackapricorn.png,Pixelmon item model layer0,images/items/exact/0702_cooked_black_apricorn.png,OK,16,16
+704,익은 노랑 규토리,pixelmon:cooked_yellow_apricorn,assets/pixelmon/textures/item/apricorns/cookedyellowapricorn.png,Pixelmon item model layer0,images/items/exact/0703_cooked_yellow_apricorn.png,OK,16,16
+705,익은 담홍 규토리,pixelmon:cooked_pink_apricorn,assets/pixelmon/textures/item/apricorns/cookedpinkapricorn.png,Pixelmon item model layer0,images/items/exact/0704_cooked_pink_apricorn.png,OK,16,16
+706,익은 빨간 규토리,pixelmon:cooked_red_apricorn,assets/pixelmon/textures/item/apricorns/cookedredapricorn.png,Pixelmon item model layer0,images/items/exact/0705_cooked_red_apricorn.png,OK,16,16
+707,익은 초록 규토리,pixelmon:cooked_green_apricorn,assets/pixelmon/textures/item/apricorns/cookedgreenapricorn.png,Pixelmon item model layer0,images/items/exact/0706_cooked_green_apricorn.png,OK,16,16
+708,익은 파란 규토리,pixelmon:cooked_blue_apricorn,assets/pixelmon/textures/item/apricorns/cookedblueapricorn.png,Pixelmon item model layer0,images/items/exact/0707_cooked_blue_apricorn.png,OK,16,16
+709,익은 하얀 규토리,pixelmon:cooked_white_apricorn,assets/pixelmon/textures/item/apricorns/cookedwhiteapricorn.png,Pixelmon item model layer0,images/items/exact/0708_cooked_white_apricorn.png,OK,16,16
+710,일렉트릭메모리,pixelmon:electric_memory,assets/pixelmon/textures/item/helditems/electricmemory.png,Pixelmon item model layer0,images/items/exact/0709_electric_memory.png,OK,16,16
+711,일렉트릭시드,pixelmon:electric_seed,assets/pixelmon/textures/item/helditems/electric_seed.png,Pixelmon item model layer0,images/items/exact/0710_electric_seed.png,OK,16,16
+712,입치트나이트,pixelmon:mawilite,assets/pixelmon/textures/item/helditems/mega/mawilite.png,Pixelmon item model layer0,images/items/exact/0711_mawilite.png,OK,16,16
+713,자뭉열매,pixelmon:sitrus_berry,assets/pixelmon/textures/item/berries/sitrusberry.png,Pixelmon item model layer0,images/items/exact/0712_sitrus_berry.png,OK,16,16
+714,자보열매,pixelmon:jaboca_berry,assets/pixelmon/textures/item/berries/jabocaberry.png,Pixelmon item model layer0,images/items/exact/0713_jaboca_berry.png,OK,16,16
+715,자석,pixelmon:magnet,assets/pixelmon/textures/item/helditems/magnet.png,Pixelmon item model layer0,images/items/exact/0714_magnet.png,OK,16,16
+716,자야열매,pixelmon:pamtre_berry,assets/pixelmon/textures/item/berries/pamtreberry.png,Pixelmon item model layer0,images/items/exact/0715_pamtre_berry.png,OK,16,16
+717,작은버섯,pixelmon:tiny_mushroom,assets/pixelmon/textures/item/valuables/tiny_mushroom.png,Pixelmon item model layer0,images/items/exact/0716_tiny_mushroom.png,OK,16,16
+718,잔물결향로,pixelmon:wave_incense,assets/pixelmon/textures/item/helditems/waveincense.png,Pixelmon item model layer0,images/items/exact/0717_wave_incense.png,OK,16,16
+719,잘-맞히기,pixelmon:x_accuracy,assets/pixelmon/textures/item/battleitems/xaccuracy.png,Pixelmon item model layer0,images/items/exact/0718_x_accuracy.png,OK,16,16
+720,잠깨는 약,pixelmon:awakening,assets/pixelmon/textures/item/healingitems/awakening.png,Pixelmon item model layer0,images/items/exact/0719_awakening.png,OK,16,16
+721,잠만보Z,pixelmon:snorlium_z,assets/pixelmon/textures/item/helditems/z/snorlium_z.png,Pixelmon item model layer0,images/items/exact/0720_snorlium_z.png,OK,16,16
+722,저주받은갑옷,pixelmon:malicious_armor,assets/pixelmon/textures/item/malicious_armor.png,Pixelmon item model layer0,images/items/exact/0721_malicious_armor.png,OK,16,16
+723,저주의부적,pixelmon:spell_tag,assets/pixelmon/textures/item/helditems/spelltag.png,Pixelmon item model layer0,images/items/exact/0722_spell_tag.png,OK,16,16
+724,저항력 날개,pixelmon:resist_wing,assets/pixelmon/textures/item/healingitems/resist_wing.png,Pixelmon item model layer0,images/items/exact/0723_resist_wing.png,OK,16,16
+725,저항력날개,pixelmon:resist_feather,assets/pixelmon/textures/item/healingitems/resist_feather.png,Pixelmon item model layer0,images/items/exact/0724_resist_feather.png,OK,16,16
+726,전기Z,pixelmon:electrium_z,assets/pixelmon/textures/item/helditems/z/electrium_z.png,Pixelmon item model layer0,images/items/exact/0725_electrium_z.png,OK,16,16
+727,전기구슬,pixelmon:light_ball,assets/pixelmon/textures/item/helditems/lightball.png,Pixelmon item model layer0,images/items/exact/0726_light_ball.png,OK,16,16
+728,전기주얼,pixelmon:electric_gem,assets/pixelmon/textures/item/helditems/gems/electricgem.png,Pixelmon item model layer0,images/items/exact/0727_electric_gem.png,OK,16,16
+729,전룡나이트,pixelmon:ampharosite,assets/pixelmon/textures/item/helditems/mega/ampharosite.png,Pixelmon item model layer0,images/items/exact/0728_ampharosite.png,OK,16,16
+730,정령플레이트,pixelmon:pixie_plate,assets/pixelmon/textures/item/helditems/plates/pixieplate.png,Pixelmon item model layer0,images/items/exact/0729_pixie_plate.png,OK,16,16
+731,정신력 날개,pixelmon:clever_wing,assets/pixelmon/textures/item/healingitems/clever_wing.png,Pixelmon item model layer0,images/items/exact/0730_clever_wing.png,OK,16,16
+732,정신력날개,pixelmon:clever_feather,assets/pixelmon/textures/item/healingitems/clever_feather.png,Pixelmon item model layer0,images/items/exact/0731_clever_feather.png,OK,16,16
+733,정적의 영혼의 보주,pixelmon:dos_orb,assets/pixelmon/textures/item/dosorb.png,Pixelmon item model layer0,images/items/exact/0732_dos_orb.png,OK,16,16
+734,제트볼,pixelmon:jet_ball,assets/pixelmon/textures/item/pokeballs/jet_ball.png,Pixelmon item model layer0,images/items/exact/0733_jet_ball.png,OK,16,16
+735,제트볼 뚜껑,pixelmon:jet_ball_lid,assets/pixelmon/textures/item/pokeballs/jet_ball_lid.png,Pixelmon item model layer0,images/items/exact/0734_jet_ball_lid.png,OK,16,16
+736,조각칼,pixelmon:chisel,assets/pixelmon/textures/item/chisel.png,Pixelmon item model layer0,images/items/exact/0735_chisel.png,OK,16,16
+737,조개껍질방울,pixelmon:shell_bell,assets/pixelmon/textures/item/helditems/shellbell.png,Pixelmon item model layer0,images/items/exact/0736_shell_bell.png,OK,16,16
+738,조임밴드,pixelmon:binding_band,assets/pixelmon/textures/item/helditems/bindingband.png,Pixelmon item model layer0,images/items/exact/0737_binding_band.png,OK,16,16
+739,좋은 낚싯대,pixelmon:good_rod,assets/pixelmon/textures/item/goodrod.png,Pixelmon item model layer0,images/items/exact/0738_good_rod.png,OK,16,16
+740,좋은 상처약,pixelmon:super_potion,assets/pixelmon/textures/item/healingitems/superpotion.png,Pixelmon item model layer0,images/items/exact/0739_super_potion.png,OK,16,16
+741,주눅구슬,pixelmon:adrenaline_orb,assets/pixelmon/textures/item/helditems/adrenaline_orb.png,Pixelmon item model layer0,images/items/exact/0740_adrenaline_orb.png,OK,16,16
+742,주먹플레이트,pixelmon:fist_plate,assets/pixelmon/textures/item/helditems/plates/fistplate.png,Pixelmon item model layer0,images/items/exact/0741_fist_plate.png,OK,16,16
+743,주여열매,pixelmon:yago_berry,assets/pixelmon/textures/item/berries/yagoberry.png,Pixelmon item model layer0,images/items/exact/0742_yago_berry.png,OK,16,16
+744,주춧돌의가면,pixelmon:cornerstone_mask,assets/pixelmon/textures/item/helditems/cornerstone_mask.png,Pixelmon item model layer0,images/items/exact/0743_cornerstone_mask.png,OK,16,16
+745,주홍구슬,pixelmon:red_orb,assets/pixelmon/textures/item/helditems/red_orb.png,Pixelmon 9.4.0 actual resource texture,images/items/exact/0744_red_orb.png,OK,16,16
+746,주황색 탱크,pixelmon:orange_tank,assets/pixelmon/textures/item/clonerpieces/clonerorange.png,Pixelmon item model layer0,images/items/exact/0745_orange_tank.png,OK,16,16
+747,지가르데 큐브,pixelmon:zygarde_cube,assets/pixelmon/textures/item/zygarde_cube.png,Pixelmon item model layer0,images/items/exact/0746_zygarde_cube.png,OK,16,16
+748,지력 날개,pixelmon:genius_wing,assets/pixelmon/textures/item/healingitems/genius_wing.png,Pixelmon item model layer0,images/items/exact/0747_genius_wing.png,OK,16,16
+749,지력날개,pixelmon:genius_feather,assets/pixelmon/textures/item/healingitems/genius_feather.png,Pixelmon item model layer0,images/items/exact/0748_genius_feather.png,OK,16,16
+750,지식의 루비,pixelmon:ruby_uxie,assets/pixelmon/textures/item/ruby.png,Pixelmon item model layer0,images/items/exact/0749_ruby_uxie.png,OK,16,16
+751,지우피카Z,pixelmon:pikashunium_z,assets/pixelmon/textures/item/helditems/z/pikashunium_z.png,Pixelmon item model layer0,images/items/exact/0750_pikashunium_z.png,OK,16,16
+752,진노랑꿀,pixelmon:yellow_nectar,assets/pixelmon/textures/item/nectar/yellownectar.png,Pixelmon item model layer0,images/items/exact/0751_yellow_nectar.png,OK,16,16
+753,진주,pixelmon:pearl,assets/pixelmon/textures/item/valuables/pearl.png,Pixelmon item model layer0,images/items/exact/0752_pearl.png,OK,16,16
+754,진화의휘석,pixelmon:eviolite,assets/pixelmon/textures/item/helditems/eviolite.png,Pixelmon item model layer0,images/items/exact/0753_eviolite.png,OK,16,16
+755,짜랑고우거Z,pixelmon:kommonium_z,assets/pixelmon/textures/item/helditems/z/kommonium_z.png,Pixelmon item model layer0,images/items/exact/0754_kommonium_z.png,OK,16,16
+756,쪽빛구슬,pixelmon:blue_orb,assets/pixelmon/textures/item/helditems/blue_orb.png,Pixelmon 9.4.0 actual resource texture,images/items/exact/0755_blue_orb.png,OK,16,16
+757,차가운바위,pixelmon:icy_rock,assets/pixelmon/textures/item/helditems/icyrock.png,Pixelmon item model layer0,images/items/exact/0756_icy_rock.png,OK,16,16
+758,천계의피리,pixelmon:azure_flute,assets/pixelmon/textures/item/azure_flute.png,Pixelmon item model layer0,images/items/exact/0757_azure_flute.png,OK,16,16
+759,천둥의 돌,pixelmon:thunder_stone,assets/pixelmon/textures/item/evolutionstones/thunderstone.png,Pixelmon item model layer0,images/items/exact/0758_thunder_stone.png,OK,16,16
+760,천둥의 돌 각반,pixelmon:thunder_stone_leggings,assets/pixelmon/textures/item/armor/thunderstoneleggings.png,Pixelmon item model layer0,images/items/exact/0759_thunder_stone_leggings.png,OK,16,16
+761,천둥의 돌 검,pixelmon:thunder_stone_sword,assets/pixelmon/textures/item/tools/thunderstonesword.png,Pixelmon item model layer0,images/items/exact/0760_thunder_stone_sword.png,OK,16,16
+762,천둥의 돌 곡괭이,pixelmon:thunder_stone_pickaxe,assets/pixelmon/textures/item/tools/thunderstonepickaxe.png,Pixelmon item model layer0,images/items/exact/0761_thunder_stone_pickaxe.png,OK,16,16
+763,천둥의 돌 괭이,pixelmon:thunder_stone_hoe,assets/pixelmon/textures/item/tools/thunderstonehoe.png,Pixelmon item model layer0,images/items/exact/0762_thunder_stone_hoe.png,OK,16,16
+764,천둥의 돌 도끼,pixelmon:thunder_stone_axe,assets/pixelmon/textures/item/tools/thunderstoneaxe.png,Pixelmon item model layer0,images/items/exact/0763_thunder_stone_axe.png,OK,16,16
+765,천둥의 돌 망치,pixelmon:thunder_stone_hammer,assets/pixelmon/textures/item/tools/thunderstonehammer.png,Pixelmon item model layer0,images/items/exact/0764_thunder_stone_hammer.png,OK,16,16
+766,천둥의 돌 부츠,pixelmon:thunder_stone_boots,assets/pixelmon/textures/item/armor/thunderstoneboots.png,Pixelmon item model layer0,images/items/exact/0765_thunder_stone_boots.png,OK,16,16
+767,천둥의 돌 삽,pixelmon:thunder_stone_shovel,assets/pixelmon/textures/item/tools/thunderstoneshovel.png,Pixelmon item model layer0,images/items/exact/0766_thunder_stone_shovel.png,OK,16,16
+768,천둥의 돌 조각,pixelmon:thunder_stone_shard,assets/pixelmon/textures/item/evolutionstones/thunderstoneshard.png,Pixelmon item model layer0,images/items/exact/0767_thunder_stone_shard.png,OK,16,16
+769,천둥의 돌 투구,pixelmon:thunder_stone_helmet,assets/pixelmon/textures/item/armor/thunderstonehelmet.png,Pixelmon item model layer0,images/items/exact/0768_thunder_stone_helmet.png,OK,16,16
+770,천둥의 돌 흉갑,pixelmon:thunder_stone_chestplate,assets/pixelmon/textures/item/armor/thunderstonechestplate.png,Pixelmon item model layer0,images/items/exact/0769_thunder_stone_chestplate.png,OK,16,16
+771,철 루어 케이스,pixelmon:lure_casing_weak,assets/pixelmon/textures/item/lure_silver.png,Pixelmon item model layer0,images/items/exact/0770_lure_casing_weak.png,OK,16,16
+772,철 망치,pixelmon:iron_hammer,assets/pixelmon/textures/item/tools/ironhammer.png,Pixelmon item model layer0,images/items/exact/0771_iron_hammer.png,OK,16,16
+773,철 베이스,pixelmon:iron_base,assets/pixelmon/textures/item/pokeballs/iron_base.png,Pixelmon item model layer0,images/items/exact/0772_iron_base.png,OK,16,16
+774,체력 날개,pixelmon:health_wing,assets/pixelmon/textures/item/healingitems/health_wing.png,Pixelmon item model layer0,images/items/exact/0773_health_wing.png,OK,16,16
+775,체력날개,pixelmon:health_feather,assets/pixelmon/textures/item/healingitems/health_feather.png,Pixelmon item model layer0,images/items/exact/0774_health_feather.png,OK,16,16
+776,초나열매,pixelmon:wacan_berry,assets/pixelmon/textures/item/berries/wacanberry.png,Pixelmon item model layer0,images/items/exact/0775_wacan_berry.png,OK,16,16
+777,초록비드로,pixelmon:green_flute,assets/pixelmon/textures/item/battleitems/green_flute.png,Pixelmon item model layer0,images/items/exact/0776_green_flute.png,OK,16,16
+778,초록색 배지케이스,pixelmon:greenbadgecase,assets/pixelmon/textures/item/badgecases/greenbadgecase.png,Pixelmon item model layer0,images/items/exact/0777_greenbadgecase.png,OK,16,16
+779,초록열매 나무 보트,pixelmon:green_berry_wood_boat,assets/pixelmon/textures/item/block/berry_green_boat.png,Pixelmon item model layer0,images/items/exact/0778_green_berry_wood_boat.png,OK,16,16
+780,초록플레이트,pixelmon:meadow_plate,assets/pixelmon/textures/item/helditems/plates/meadowplate.png,Pixelmon item model layer0,images/items/exact/0779_meadow_plate.png,OK,16,16
+781,초점렌즈,pixelmon:scope_lens,assets/pixelmon/textures/item/helditems/scopelens.png,Pixelmon item model layer0,images/items/exact/0780_scope_lens.png,OK,16,16
+782,축복받은갑옷,pixelmon:auspicious_armor,assets/pixelmon/textures/item/auspicious_armor.png,Pixelmon item model layer0,images/items/exact/0781_auspicious_armor.png,OK,16,16
+783,축축한바위,pixelmon:damp_rock,assets/pixelmon/textures/item/helditems/damprock.png,Pixelmon item model layer0,images/items/exact/0782_damp_rock.png,OK,16,16
+784,충전지,pixelmon:cell_battery,assets/pixelmon/textures/item/helditems/cellbattery.png,Pixelmon item model layer0,images/items/exact/0783_cell_battery.png,OK,16,16
+785,치리열매,pixelmon:liechi_berry,assets/pixelmon/textures/item/berries/liechiberry.png,Pixelmon item model layer0,images/items/exact/0784_liechi_berry.png,OK,16,16
+786,카레도감,pixelmon:curry_dex,assets/pixelmon/textures/item/currydex.png,Pixelmon item model layer0,images/items/exact/0785_curry_dex.png,OK,16,16
+787,카리열매,pixelmon:chilan_berry,assets/pixelmon/textures/item/berries/chilanberry.png,Pixelmon item model layer0,images/items/exact/0786_chilan_berry.png,OK,16,16
+788,카메라,pixelmon:camera,assets/pixelmon/textures/item/camera.png,Pixelmon item model layer0,images/items/exact/0787_camera.png,OK,16,16
+789,카푸Z,pixelmon:tapunium_z,assets/pixelmon/textures/item/helditems/z/tapunium_z.png,Pixelmon item model layer0,images/items/exact/0788_tapunium_z.png,OK,16,16
+790,캄라열매,pixelmon:salac_berry,assets/pixelmon/textures/item/berries/salacberry.png,Pixelmon item model layer0,images/items/exact/0789_salac_berry.png,OK,16,16
+791,캥카나이트,pixelmon:kangaskhanite,assets/pixelmon/textures/item/helditems/mega/kangaskhanite.png,Pixelmon item model layer0,images/items/exact/0790_kangaskhanite.png,OK,16,16
+792,컬러풀셰이크,pixelmon:colorful_shake,assets/pixelmon/textures/item/evivitems/colorful_shake.png,Pixelmon item model layer0,images/items/exact/0791_colorful_shake.png,OK,16,16
+793,콤페볼,pixelmon:sport_ball,assets/pixelmon/textures/item/pokeballs/sport_ball.png,Pixelmon item model layer0,images/items/exact/0792_sport_ball.png,OK,16,16
+794,콤페볼 뚜껑,pixelmon:sport_ball_lid,assets/pixelmon/textures/item/pokeballs/sport_ball_lid.png,Pixelmon item model layer0,images/items/exact/0793_sport_ball_lid.png,OK,16,16
+795,퀘스트 에디터,pixelmon:quest_editor,assets/pixelmon/textures/item/quest.png,Pixelmon item model layer0,images/items/exact/0794_quest_editor.png,OK,16,16
+796,퀵볼,pixelmon:quick_ball,assets/pixelmon/textures/item/pokeballs/quick_ball.png,Pixelmon item model layer0,images/items/exact/0795_quick_ball.png,OK,16,16
+797,퀵볼 뚜껑,pixelmon:quick_ball_lid,assets/pixelmon/textures/item/pokeballs/quick_ball_lid.png,Pixelmon item model layer0,images/items/exact/0796_quick_ball_lid.png,OK,16,16
+798,크리스마스볼,pixelmon:christmas_ball,assets/pixelmon/textures/item/pokeballs/christmas_ball.png,Pixelmon 9.4.0 actual resource texture,images/items/exact/0797_christmas_ball.png,OK,16,16
+799,크리스탈,pixelmon:crystal,assets/pixelmon/textures/item/crystal.png,Pixelmon item model layer0,images/items/exact/0798_crystal.png,OK,16,16
+800,크리스탈 검,pixelmon:crystal_sword,assets/pixelmon/textures/item/tools/crystalsword.png,Pixelmon item model layer0,images/items/exact/0799_crystal_sword.png,OK,16,16
+801,크리스탈 곡괭이,pixelmon:crystal_pickaxe,assets/pixelmon/textures/item/tools/crystalpickaxe.png,Pixelmon item model layer0,images/items/exact/0800_crystal_pickaxe.png,OK,16,16
+802,크리스탈 괭이,pixelmon:crystal_hoe,assets/pixelmon/textures/item/tools/crystalhoe.png,Pixelmon item model layer0,images/items/exact/0801_crystal_hoe.png,OK,16,16
+803,크리스탈 도끼,pixelmon:crystal_axe,assets/pixelmon/textures/item/tools/crystalaxe.png,Pixelmon item model layer0,images/items/exact/0802_crystal_axe.png,OK,16,16
+804,크리스탈 망치,pixelmon:crystal_hammer,assets/pixelmon/textures/item/tools/crystalhammer.png,Pixelmon item model layer0,images/items/exact/0803_crystal_hammer.png,OK,16,16
+805,크리스탈 삽,pixelmon:crystal_shovel,assets/pixelmon/textures/item/tools/crystalshovel.png,Pixelmon item model layer0,images/items/exact/0804_crystal_shovel.png,OK,16,16
+806,크리티컬커터,pixelmon:dire_hit,assets/pixelmon/textures/item/battleitems/direhit.png,Pixelmon item model layer0,images/items/exact/0805_dire_hit.png,OK,16,16
+807,큰 말라사다,pixelmon:big_malasada,assets/pixelmon/textures/item/healingitems/bigmalasada.png,Pixelmon item model layer0,images/items/exact/0806_big_malasada.png,OK,16,16
+808,큰금구슬,pixelmon:big_nugget,assets/pixelmon/textures/item/valuables/big_nugget.png,Pixelmon item model layer0,images/items/exact/0807_big_nugget.png,OK,16,16
+809,큰버섯,pixelmon:big_mushroom,assets/pixelmon/textures/item/valuables/big_mushroom.png,Pixelmon item model layer0,images/items/exact/0808_big_mushroom.png,OK,16,16
+810,큰뿌리,pixelmon:big_root,assets/pixelmon/textures/item/helditems/bigroot.png,Pixelmon item model layer0,images/items/exact/0809_big_root.png,OK,16,16
+811,큰진주,pixelmon:big_pearl,assets/pixelmon/textures/item/valuables/big_pearl.png,Pixelmon item model layer0,images/items/exact/0810_big_pearl.png,OK,16,16
+812,클리어참,pixelmon:clear_amulet,assets/pixelmon/textures/item/helditems/clear_amulet.png,Pixelmon item model layer0,images/items/exact/0811_clear_amulet.png,OK,16,16
+813,키토산,pixelmon:zinc,assets/pixelmon/textures/item/healingitems/zinc.png,Pixelmon item model layer0,images/items/exact/0812_zinc.png,OK,16,16
+814,타라프열매,pixelmon:maranga_berry,assets/pixelmon/textures/item/berries/marangaberry.png,Pixelmon item model layer0,images/items/exact/0813_maranga_berry.png,OK,16,16
+815,타버린 향로,pixelmon:incense_burner,assets/pixelmon/textures/item/incense_burner.png,Pixelmon item model layer0,images/items/exact/0814_incense_burner.png,OK,16,16
+816,타우린,pixelmon:protein,assets/pixelmon/textures/item/healingitems/protein.png,Pixelmon item model layer0,images/items/exact/0815_protein.png,OK,16,16
+817,타이마볼,pixelmon:timer_ball,assets/pixelmon/textures/item/pokeballs/timer_ball.png,Pixelmon item model layer0,images/items/exact/0816_timer_ball.png,OK,16,16
+818,타이마볼 뚜껑,pixelmon:timer_ball_lid,assets/pixelmon/textures/item/pokeballs/timer_ball_lid.png,Pixelmon item model layer0,images/items/exact/0817_timer_ball_lid.png,OK,16,16
+819,탈출버튼,pixelmon:eject_button,assets/pixelmon/textures/item/helditems/ejectbutton.png,Pixelmon item model layer0,images/items/exact/0818_eject_button.png,OK,16,16
+820,탈출팩,pixelmon:eject_pack,assets/pixelmon/textures/item/helditems/ejectpack.png,Pixelmon item model layer0,images/items/exact/0819_eject_pack.png,OK,16,16
+821,태양의 돌,pixelmon:sun_stone,assets/pixelmon/textures/item/evolutionstones/sunstone.png,Pixelmon item model layer0,images/items/exact/0820_sun_stone.png,OK,16,16
+822,태양의 돌 각반,pixelmon:sun_stone_leggings,assets/pixelmon/textures/item/armor/sunstoneleggings.png,Pixelmon item model layer0,images/items/exact/0821_sun_stone_leggings.png,OK,16,16
+823,태양의 돌 검,pixelmon:sun_stone_sword,assets/pixelmon/textures/item/tools/sunstonesword.png,Pixelmon item model layer0,images/items/exact/0822_sun_stone_sword.png,OK,16,16
+824,태양의 돌 곡괭이,pixelmon:sun_stone_pickaxe,assets/pixelmon/textures/item/tools/sunstonepickaxe.png,Pixelmon item model layer0,images/items/exact/0823_sun_stone_pickaxe.png,OK,16,16
+825,태양의 돌 괭이,pixelmon:sun_stone_hoe,assets/pixelmon/textures/item/tools/sunstonehoe.png,Pixelmon item model layer0,images/items/exact/0824_sun_stone_hoe.png,OK,16,16
+826,태양의 돌 도끼,pixelmon:sun_stone_axe,assets/pixelmon/textures/item/tools/sunstoneaxe.png,Pixelmon item model layer0,images/items/exact/0825_sun_stone_axe.png,OK,16,16
+827,태양의 돌 망치,pixelmon:sun_stone_hammer,assets/pixelmon/textures/item/tools/sunstonehammer.png,Pixelmon item model layer0,images/items/exact/0826_sun_stone_hammer.png,OK,16,16
+828,태양의 돌 부츠,pixelmon:sun_stone_boots,assets/pixelmon/textures/item/armor/sunstoneboots.png,Pixelmon item model layer0,images/items/exact/0827_sun_stone_boots.png,OK,16,16
+829,태양의 돌 삽,pixelmon:sun_stone_shovel,assets/pixelmon/textures/item/tools/sunstoneshovel.png,Pixelmon item model layer0,images/items/exact/0828_sun_stone_shovel.png,OK,16,16
+830,태양의 돌 조각,pixelmon:sun_stone_shard,assets/pixelmon/textures/item/evolutionstones/sunstoneshard.png,Pixelmon item model layer0,images/items/exact/0829_sun_stone_shard.png,OK,16,16
+831,태양의 돌 투구,pixelmon:sun_stone_helmet,assets/pixelmon/textures/item/armor/sunstonehelmet.png,Pixelmon item model layer0,images/items/exact/0830_sun_stone_helmet.png,OK,16,16
+832,태양의 돌 흉갑,pixelmon:sun_stone_chestplate,assets/pixelmon/textures/item/armor/sunstonechestplate.png,Pixelmon item model layer0,images/items/exact/0831_sun_stone_chestplate.png,OK,16,16
+833,텀블스톤,pixelmon:tumblestone,assets/pixelmon/textures/item/tumblestone.png,Pixelmon item model layer0,images/items/exact/0832_tumblestone.png,OK,16,16
+834,테라피스 강철,pixelmon:steel_tera_shard,assets/pixelmon/textures/item/tera_shards/steel_tera_shard.png,Pixelmon item model layer0,images/items/exact/0833_steel_tera_shard.png,OK,16,16
+835,테라피스 격투,pixelmon:fighting_tera_shard,assets/pixelmon/textures/item/tera_shards/fighting_tera_shard.png,Pixelmon item model layer0,images/items/exact/0834_fighting_tera_shard.png,OK,16,16
+836,테라피스 고스트,pixelmon:ghost_tera_shard,assets/pixelmon/textures/item/tera_shards/ghost_tera_shard.png,Pixelmon item model layer0,images/items/exact/0835_ghost_tera_shard.png,OK,16,16
+837,테라피스 노말,pixelmon:normal_tera_shard,assets/pixelmon/textures/item/tera_shards/normal_tera_shard.png,Pixelmon item model layer0,images/items/exact/0836_normal_tera_shard.png,OK,16,16
+838,테라피스 독,pixelmon:poison_tera_shard,assets/pixelmon/textures/item/tera_shards/poison_tera_shard.png,Pixelmon item model layer0,images/items/exact/0837_poison_tera_shard.png,OK,16,16
+839,테라피스 드래곤,pixelmon:dragon_tera_shard,assets/pixelmon/textures/item/tera_shards/dragon_tera_shard.png,Pixelmon item model layer0,images/items/exact/0838_dragon_tera_shard.png,OK,16,16
+840,테라피스 땅,pixelmon:ground_tera_shard,assets/pixelmon/textures/item/tera_shards/ground_tera_shard.png,Pixelmon item model layer0,images/items/exact/0839_ground_tera_shard.png,OK,16,16
+841,테라피스 물,pixelmon:water_tera_shard,assets/pixelmon/textures/item/tera_shards/water_tera_shard.png,Pixelmon item model layer0,images/items/exact/0840_water_tera_shard.png,OK,16,16
+842,테라피스 바위,pixelmon:rock_tera_shard,assets/pixelmon/textures/item/tera_shards/rock_tera_shard.png,Pixelmon item model layer0,images/items/exact/0841_rock_tera_shard.png,OK,16,16
+843,테라피스 벌레,pixelmon:bug_tera_shard,assets/pixelmon/textures/item/tera_shards/bug_tera_shard.png,Pixelmon item model layer0,images/items/exact/0842_bug_tera_shard.png,OK,16,16
+844,테라피스 불꽃,pixelmon:fire_tera_shard,assets/pixelmon/textures/item/tera_shards/fire_tera_shard.png,Pixelmon item model layer0,images/items/exact/0843_fire_tera_shard.png,OK,16,16
+845,테라피스 비행,pixelmon:flying_tera_shard,assets/pixelmon/textures/item/tera_shards/flying_tera_shard.png,Pixelmon item model layer0,images/items/exact/0844_flying_tera_shard.png,OK,16,16
+846,테라피스 스텔라,pixelmon:stellar_tera_shard,assets/pixelmon/textures/item/tera_shards/stellar_tera_shard.png,Pixelmon item model layer0,images/items/exact/0845_stellar_tera_shard.png,OK,16,16
+847,테라피스 악,pixelmon:dark_tera_shard,assets/pixelmon/textures/item/tera_shards/dark_tera_shard.png,Pixelmon item model layer0,images/items/exact/0846_dark_tera_shard.png,OK,16,16
+848,테라피스 얼음,pixelmon:ice_tera_shard,assets/pixelmon/textures/item/tera_shards/ice_tera_shard.png,Pixelmon item model layer0,images/items/exact/0847_ice_tera_shard.png,OK,16,16
+849,테라피스 에스퍼,pixelmon:psychic_tera_shard,assets/pixelmon/textures/item/tera_shards/poison_tera_shard.png,Pixelmon item model layer0,images/items/exact/0848_psychic_tera_shard.png,OK,16,16
+850,테라피스 전기,pixelmon:electric_tera_shard,assets/pixelmon/textures/item/tera_shards/electric_tera_shard.png,Pixelmon item model layer0,images/items/exact/0849_electric_tera_shard.png,OK,16,16
+851,테라피스 페어리,pixelmon:fairy_tera_shard,assets/pixelmon/textures/item/tera_shards/fairy_tera_shard.png,Pixelmon item model layer0,images/items/exact/0850_fairy_tera_shard.png,OK,16,16
+852,테라피스 풀,pixelmon:grass_tera_shard,assets/pixelmon/textures/item/tera_shards/grass_tera_shard.png,Pixelmon item model layer0,images/items/exact/0851_grass_tera_shard.png,OK,16,16
+853,토망열매,pixelmon:tamato_berry,assets/pixelmon/textures/item/berries/tamatoberry.png,Pixelmon item model layer0,images/items/exact/0852_tamato_berry.png,OK,16,16
+854,통굽부츠,pixelmon:heavy_duty_boots,assets/pixelmon/textures/item/helditems/heavy_duty_boots.png,Pixelmon item model layer0,images/items/exact/0853_heavy_duty_boots.png,OK,32,32
+855,특성가드,pixelmon:ability_shield,assets/pixelmon/textures/item/helditems/ability_shield.png,Pixelmon item model layer0,images/items/exact/0854_ability_shield.png,OK,16,16
+856,특성캡슐,pixelmon:ability_capsule,assets/pixelmon/textures/item/abilitycapsule.png,Pixelmon item model layer0,images/items/exact/0855_ability_capsule.png,OK,16,16
+857,특성패치,pixelmon:ability_patch,assets/pixelmon/textures/item/abilitypatch.png,Pixelmon item model layer0,images/items/exact/0856_ability_patch.png,OK,16,16
+858,튼튼밀크,pixelmon:moomoo_milk,assets/pixelmon/textures/item/healingitems/moomoomilk.png,Pixelmon item model layer0,images/items/exact/0857_moomoo_milk.png,OK,16,16
+859,파란색 배지케이스,pixelmon:bluebadgecase,assets/pixelmon/textures/item/badgecases/bluebadgecase.png,Pixelmon item model layer0,images/items/exact/0858_bluebadgecase.png,OK,16,16
+860,파란열매 나무 보트,pixelmon:blue_berry_wood_boat,assets/pixelmon/textures/item/block/berry_blue_boat.png,Pixelmon item model layer0,images/items/exact/0859_blue_berry_wood_boat.png,OK,16,16
+861,파랑비드로,pixelmon:blue_flute,assets/pixelmon/textures/item/battleitems/blue_flute.png,Pixelmon item model layer0,images/items/exact/0860_blue_flute.png,OK,16,16
+862,파비열매,pixelmon:qualot_berry,assets/pixelmon/textures/item/berries/qualotberry.png,Pixelmon item model layer0,images/items/exact/0861_qualot_berry.png,OK,16,16
+863,파비코리나이트,pixelmon:altarianite,assets/pixelmon/textures/item/helditems/mega/altarianite.png,Pixelmon item model layer0,images/items/exact/0862_altarianite.png,OK,16,16
+864,파야열매,pixelmon:iapapa_berry,assets/pixelmon/textures/item/berries/iapapaberry.png,Pixelmon item model layer0,images/items/exact/0863_iapapa_berry.png,OK,16,16
+865,파양열매,pixelmon:ginema_berry,assets/pixelmon/textures/item/berries/ginemaberry.png,Pixelmon item model layer0,images/items/exact/0864_ginema_berry.png,OK,16,16
+866,파워렌즈,pixelmon:power_lens,assets/pixelmon/textures/item/helditems/powerlens.png,Pixelmon item model layer0,images/items/exact/0865_power_lens.png,OK,16,16
+867,파워리스트,pixelmon:power_bracer,assets/pixelmon/textures/item/helditems/powerbracer.png,Pixelmon item model layer0,images/items/exact/0866_power_bracer.png,OK,16,16
+868,파워밴드,pixelmon:power_band,assets/pixelmon/textures/item/helditems/powerband.png,Pixelmon item model layer0,images/items/exact/0867_power_band.png,OK,16,16
+869,파워벨트,pixelmon:power_belt,assets/pixelmon/textures/item/helditems/powerbelt.png,Pixelmon item model layer0,images/items/exact/0868_power_belt.png,OK,16,16
+870,파워앵클릿,pixelmon:power_anklet,assets/pixelmon/textures/item/helditems/poweranklet.png,Pixelmon item model layer0,images/items/exact/0869_power_anklet.png,OK,16,16
+871,파워웨이트,pixelmon:power_weight,assets/pixelmon/textures/item/helditems/powerweight.png,Pixelmon item model layer0,images/items/exact/0870_power_weight.png,OK,16,16
+872,파워풀허브,pixelmon:power_herb,assets/pixelmon/textures/item/helditems/powerherb.png,Pixelmon item model layer0,images/items/exact/0871_power_herb.png,OK,16,16
+873,파이어메모리,pixelmon:fire_memory,assets/pixelmon/textures/item/helditems/firememory.png,Pixelmon item model layer0,images/items/exact/0872_fire_memory.png,OK,16,16
+874,파이팅메모리,pixelmon:fighting_memory,assets/pixelmon/textures/item/helditems/fightingmemory.png,Pixelmon item model layer0,images/items/exact/0873_fighting_memory.png,OK,16,16
+875,파인쥬스,pixelmon:pinap_juice,assets/pixelmon/textures/item/pinap_juice.png,Pixelmon item model layer0,images/items/exact/0874_pinap_juice.png,OK,16,16
+876,파크볼,pixelmon:park_ball,assets/pixelmon/textures/item/pokeballs/park_ball.png,Pixelmon item model layer0,images/items/exact/0875_park_ball.png,OK,16,16
+877,팬텀나이트,pixelmon:gengarite,assets/pixelmon/textures/item/helditems/mega/gengarite.png,Pixelmon item model layer0,images/items/exact/0876_gengarite.png,OK,16,16
+878,퍼플 베리 상자 보트,pixelmon:purple_berry_wood_chest_boat,assets/pixelmon/textures/item/purple_berry_wood_chest_boat.png,Pixelmon item model layer0,images/items/exact/0877_purple_berry_wood_chest_boat.png,OK,16,16
+879,퍼플쥬스,pixelmon:purple_juice,assets/pixelmon/textures/item/evivitems/purple_juice.png,Pixelmon item model layer0,images/items/exact/0878_purple_juice.png,OK,16,16
+880,펀치글러브,pixelmon:punching_glove,assets/pixelmon/textures/item/helditems/punching_glove.png,Pixelmon item model layer0,images/items/exact/0879_punching_glove.png,OK,16,16
+881,페더볼,pixelmon:feather_ball,assets/pixelmon/textures/item/pokeballs/feather_ball.png,Pixelmon item model layer0,images/items/exact/0880_feather_ball.png,OK,16,16
+882,페더볼 뚜껑,pixelmon:feather_ball_lid,assets/pixelmon/textures/item/pokeballs/feather_ball_lid.png,Pixelmon item model layer0,images/items/exact/0881_feather_ball_lid.png,OK,16,16
+883,페어리 완드,pixelmon:fairy_wand,assets/pixelmon/textures/item/fairy_wand.png,Pixelmon item model layer0,images/items/exact/0882_fairy_wand.png,OK,16,16
+884,페어리Z,pixelmon:fairium_z,assets/pixelmon/textures/item/helditems/z/fairium_z.png,Pixelmon item model layer0,images/items/exact/0883_fairium_z.png,OK,16,16
+885,페어리메모리,pixelmon:fairy_memory,assets/pixelmon/textures/item/helditems/fairymemory.png,Pixelmon item model layer0,images/items/exact/0884_fairy_memory.png,OK,16,16
+886,페어리주얼,pixelmon:fairy_gem,assets/pixelmon/textures/item/helditems/gems/fairygem.png,Pixelmon item model layer0,images/items/exact/0885_fairy_gem.png,OK,16,16
+887,평온의 방울,pixelmon:soothe_bell,assets/pixelmon/textures/item/helditems/soothebell.png,Pixelmon item model layer0,images/items/exact/0886_soothe_bell.png,OK,16,16
+888,포이즌메모리,pixelmon:poison_memory,assets/pixelmon/textures/item/helditems/poisonmemory.png,Pixelmon item model layer0,images/items/exact/0887_poison_memory.png,OK,16,16
+889,포커스렌즈,pixelmon:zoom_lens,assets/pixelmon/textures/item/helditems/zoomlens.png,Pixelmon item model layer0,images/items/exact/0888_zoom_lens.png,OK,16,16
+890,포켓몬 액자,pixelmon:item_frame,minecraft:item/painting (Minecraft 1.21.1 recipe inventory render),Minecraft 1.21.1 inventory icon,images/items/exact/0889_item_frame.png,OK,128,128
+891,포켓몬볼 뚜껑,pixelmon:poke_ball_lid,assets/pixelmon/textures/item/pokeballs/poke_ball_lid.png,Pixelmon item model layer0,images/items/exact/0890_poke_ball_lid.png,OK,16,16
+892,포테이토팩,pixelmon:curry_potato,assets/pixelmon/textures/item/curry/ingredients/potato_pack.png,Pixelmon item model layer0,images/items/exact/0891_curry_potato.png,OK,16,16
+893,폭타나이트,pixelmon:cameruptite,assets/pixelmon/textures/item/helditems/mega/cameruptite.png,Pixelmon item model layer0,images/items/exact/0892_cameruptite.png,OK,16,16
+894,폴리곤,pixelmon:porygon_piece,assets/pixelmon/textures/item/porygonpieces/porygonfull.png,Pixelmon item model layer0,images/items/exact/0893_porygon_piece.png,OK,16,16
+895,푸른하늘플레이트,pixelmon:sky_plate,assets/pixelmon/textures/item/helditems/plates/skyplate.png,Pixelmon item model layer0,images/items/exact/0894_sky_plate.png,OK,16,16
+896,풀 회복약,pixelmon:max_potion,assets/pixelmon/textures/item/healingitems/maxpotion.png,Pixelmon item model layer0,images/items/exact/0895_max_potion.png,OK,16,16
+897,풀Z,pixelmon:grassium_z,assets/pixelmon/textures/item/helditems/z/grassium_z.png,Pixelmon item model layer0,images/items/exact/0896_grassium_z.png,OK,16,16
+898,풀주얼,pixelmon:grass_gem,assets/pixelmon/textures/item/helditems/gems/grassgem.png,Pixelmon item model layer0,images/items/exact/0897_grass_gem.png,OK,16,16
+899,풍선,pixelmon:air_balloon,assets/pixelmon/textures/item/helditems/airballoon.png,Pixelmon item model layer0,images/items/exact/0898_air_balloon.png,OK,16,16
+900,프레미어볼,pixelmon:premier_ball,assets/pixelmon/textures/item/pokeballs/premier_ball.png,Pixelmon item model layer0,images/items/exact/0899_premier_ball.png,OK,16,16
+901,프레미어볼 뚜껑,pixelmon:premier_ball_lid,assets/pixelmon/textures/item/pokeballs/premier_ball_lid.png,Pixelmon item model layer0,images/items/exact/0900_premier_ball_lid.png,OK,16,16
+902,프레셔스볼,pixelmon:cherish_ball,assets/pixelmon/textures/item/pokeballs/cherish_ball.png,Pixelmon item model layer0,images/items/exact/0901_cherish_ball.png,OK,16,16
+903,프렌드볼,pixelmon:friend_ball,assets/pixelmon/textures/item/pokeballs/friend_ball.png,Pixelmon item model layer0,images/items/exact/0902_friend_ball.png,OK,16,16
+904,프렌드볼 뚜껑,pixelmon:friend_ball_lid,assets/pixelmon/textures/item/pokeballs/friend_ball_lid.png,Pixelmon item model layer0,images/items/exact/0903_friend_ball_lid.png,OK,16,16
+905,프로텍터,pixelmon:protector,assets/pixelmon/textures/item/helditems/protector.png,Pixelmon item model layer0,images/items/exact/0904_protector.png,OK,16,16
+906,프리즈카세트,pixelmon:chill_drive,assets/pixelmon/textures/item/helditems/drives/chill_drive.png,Pixelmon item model layer0,images/items/exact/0905_chill_drive.png,OK,16,16
+907,프테라나이트,pixelmon:aerodactylite,assets/pixelmon/textures/item/helditems/mega/aerodactylite.png,Pixelmon item model layer0,images/items/exact/0906_aerodactylite.png,OK,16,16
+908,플라스마단 모자,pixelmon:plasma_helmet,assets/pixelmon/textures/item/armor/plasmahelmet.png,Pixelmon item model layer0,images/items/exact/0907_plasma_helmet.png,OK,16,16
+909,플라스마단 바지,pixelmon:plasma_leggings,assets/pixelmon/textures/item/armor/plasmaleggings.png,Pixelmon item model layer0,images/items/exact/0908_plasma_leggings.png,OK,16,16
+910,플라스마단 장화,pixelmon:plasma_boots,assets/pixelmon/textures/item/armor/plasmaboots.png,Pixelmon item model layer0,images/items/exact/0909_plasma_boots.png,OK,16,16
+911,플라스마단 조끼,pixelmon:plasma_chestplate,assets/pixelmon/textures/item/armor/plasmachestplate.png,Pixelmon item model layer0,images/items/exact/0910_plasma_chestplate.png,OK,16,16
+912,플라잉메모리,pixelmon:flying_memory,assets/pixelmon/textures/item/helditems/flyingmemory.png,Pixelmon item model layer0,images/items/exact/0911_flying_memory.png,OK,16,16
+913,플러스파워,pixelmon:x_attack,assets/pixelmon/textures/item/battleitems/xattack.png,Pixelmon item model layer0,images/items/exact/0912_x_attack.png,OK,16,16
+914,플카열매,pixelmon:yache_berry,assets/pixelmon/textures/item/berries/yacheberry.png,Pixelmon item model layer0,images/items/exact/0913_yache_berry.png,OK,16,16
+915,피죤투나이트,pixelmon:pidgeotite,assets/pixelmon/textures/item/helditems/mega/pidgeotite.png,Pixelmon item model layer0,images/items/exact/0914_pidgeotite.png,OK,16,16
+916,피카츄Z,pixelmon:pikanium_z,assets/pixelmon/textures/item/helditems/z/pikanium_z.png,Pixelmon item model layer0,images/items/exact/0915_pikanium_z.png,OK,16,16
+917,필름,pixelmon:film,assets/pixelmon/textures/item/film.png,Pixelmon item model layer0,images/items/exact/0916_film.png,OK,16,16
+918,핑크 베리 보트 상자,pixelmon:pink_berry_wood_chest_boat,assets/pixelmon/textures/item/pink_berry_wood_chest_boat.png,Pixelmon item model layer0,images/items/exact/0917_pink_berry_wood_chest_boat.png,OK,16,16
+919,핑크쥬스,pixelmon:pink_juice,assets/pixelmon/textures/item/evivitems/pink_juice.png,Pixelmon item model layer0,images/items/exact/0918_pink_juice.png,OK,16,16
+920,하늘 텀블스톤,pixelmon:sky_tumblestone,assets/pixelmon/textures/item/sky_tumblestone.png,Pixelmon item model layer0,images/items/exact/0919_sky_tumblestone.png,OK,16,16
+921,하반열매,pixelmon:haban_berry,assets/pixelmon/textures/item/berries/habanberry.png,Pixelmon item model layer0,images/items/exact/0920_haban_berry.png,OK,16,16
+922,하얀색 배지케이스,pixelmon:whitebadgecase,assets/pixelmon/textures/item/badgecases/whitebadgecase.png,Pixelmon item model layer0,images/items/exact/0921_whitebadgecase.png,OK,16,16
+923,하양비드로,pixelmon:white_flute,assets/pixelmon/textures/item/battleitems/white_flute.png,Pixelmon item model layer0,images/items/exact/0922_white_flute.png,OK,16,16
+924,하양허브,pixelmon:white_herb,assets/pixelmon/textures/item/helditems/whiteherb.png,Pixelmon item model layer0,images/items/exact/0923_white_herb.png,OK,16,16
+925,하이퍼볼,pixelmon:ancient_ultra_ball,assets/pixelmon/textures/item/pokeballs/ancient_ultra_ball.png,Pixelmon item model layer0,images/items/exact/0924_ancient_ultra_ball.png,OK,16,16
+926,하이퍼볼,pixelmon:ultra_ball,assets/pixelmon/textures/item/pokeballs/ultra_ball.png,Pixelmon item model layer0,images/items/exact/0925_ultra_ball.png,OK,16,16
+927,하이퍼볼 뚜껑,pixelmon:ultra_ball_lid,assets/pixelmon/textures/item/pokeballs/ultra_ball_lid.png,Pixelmon item model layer0,images/items/exact/0926_ultra_ball_lid.png,OK,16,16
+928,하트비늘,pixelmon:heart_scale,assets/pixelmon/textures/item/valuables/heart_scale.png,Pixelmon item model layer0,images/items/exact/0927_heart_scale.png,OK,16,16
+929,하트사탕공예,pixelmon:sweet_love,assets/pixelmon/textures/item/sweets/love_sweet.png,Pixelmon item model layer0,images/items/exact/0928_sweet_love.png,OK,16,16
+930,하트스위트,pixelmon:sweet_heart,assets/pixelmon/textures/item/sweet_heart.png,Pixelmon item model layer0,images/items/exact/0929_sweet_heart.png,OK,16,16
+931,학습장치,pixelmon:exp_share,assets/pixelmon/textures/item/helditems/expshare.png,Pixelmon item model layer0,images/items/exact/0930_exp_share.png,OK,16,16
+932,한카리아스나이트,pixelmon:garchompite,assets/pixelmon/textures/item/helditems/mega/garchompite.png,Pixelmon item model layer0,images/items/exact/0931_garchompite.png,OK,16,16
+933,핫삼나이트,pixelmon:scizorite,assets/pixelmon/textures/item/helditems/mega/scizorite.png,Pixelmon item model layer0,images/items/exact/0932_scizorite.png,OK,16,16
+934,해독제,pixelmon:antidote,assets/pixelmon/textures/item/healingitems/antidote.png,Pixelmon item model layer0,images/items/exact/0933_antidote.png,OK,16,16
+935,핸들,pixelmon:handles,assets/pixelmon/textures/item/bikes/handles.png,Pixelmon item model layer0,images/items/exact/0934_handles.png,OK,16,16
+936,행복의 알,pixelmon:lucky_egg,assets/pixelmon/textures/item/helditems/luckyegg.png,Pixelmon item model layer0,images/items/exact/0935_lucky_egg.png,OK,16,16
+937,행운의향로,pixelmon:luck_incense,assets/pixelmon/textures/item/helditems/luckincense.png,Pixelmon item model layer0,images/items/exact/0936_luck_incense.png,OK,16,16
+938,향기버섯,pixelmon:balm_mushroom,assets/pixelmon/textures/item/valuables/balm_mushroom.png,Pixelmon item model layer0,images/items/exact/0937_balm_mushroom.png,OK,16,16
+939,향기주머니,pixelmon:sachet,assets/pixelmon/textures/item/helditems/sachet.png,Pixelmon item model layer0,images/items/exact/0938_sachet.png,OK,16,16
+940,허탕보험,pixelmon:blunder_policy,assets/pixelmon/textures/item/helditems/blunderpolicy.png,Pixelmon item model layer0,images/items/exact/0939_blunder_policy.png,OK,16,16
+941,헤라크로스나이트,pixelmon:heracronite,assets/pixelmon/textures/item/helditems/mega/heracronite.png,Pixelmon item model layer0,images/items/exact/0940_heracronite.png,OK,16,16
+942,헤비볼,pixelmon:heavy_ball,assets/pixelmon/textures/item/pokeballs/heavy_ball.png,Pixelmon item model layer0,images/items/exact/0941_heavy_ball.png,OK,16,16
+943,헤비볼 뚜껑,pixelmon:heavy_ball_lid,assets/pixelmon/textures/item/pokeballs/heavy_ball_lid.png,Pixelmon item model layer0,images/items/exact/0942_heavy_ball_lid.png,OK,16,16
+944,헬가나이트,pixelmon:houndoominite,assets/pixelmon/textures/item/helditems/mega/houndoominite.png,Pixelmon item model layer0,images/items/exact/0943_houndoominite.png,OK,16,16
+945,혜성조각,pixelmon:comet_shard,assets/pixelmon/textures/item/valuables/comet_shard.png,Pixelmon item model layer0,images/items/exact/0944_comet_shard.png,OK,16,16
+946,화덕의가면,pixelmon:hearthflame_mask,assets/pixelmon/textures/item/helditems/hearthflame_mask.png,Pixelmon item model layer0,images/items/exact/0945_hearthflame_mask.png,OK,16,16
+947,화상 치료제,pixelmon:burn_heal,assets/pixelmon/textures/item/healingitems/burnheal.png,Pixelmon item model layer0,images/items/exact/0946_burn_heal.png,OK,16,16
+948,화석 복원기 뚜껑,pixelmon:fossil_machine_top,assets/pixelmon/textures/item/block/fossilmachinetop.png,Pixelmon item model layer0,images/items/exact/0947_fossil_machine_top.png,OK,16,16
+949,화석 복원기 모니터,pixelmon:fossil_machine_display,assets/pixelmon/textures/item/block/fossilmachinedisplay.png,Pixelmon item model layer0,images/items/exact/0948_fossil_machine_display.png,OK,16,16
+950,화석 복원기 본체,pixelmon:fossil_machine_base,assets/pixelmon/textures/item/block/fossilmachinebase.png,Pixelmon item model layer0,images/items/exact/0949_fossil_machine_base.png,OK,16,16
+951,화석 복원기 탱크,pixelmon:fossil_machine_tank,assets/pixelmon/textures/item/block/fossilmachinetank.png,Pixelmon item model layer0,images/items/exact/0950_fossil_machine_tank.png,OK,16,16
+952,화염구슬,pixelmon:flame_orb,assets/pixelmon/textures/item/helditems/flameorb.png,Pixelmon item model layer0,images/items/exact/0951_flame_orb.png,OK,16,16
+953,회복약,pixelmon:full_restore,assets/pixelmon/textures/item/healingitems/fullrestore.png,Pixelmon item model layer0,images/items/exact/0952_full_restore.png,OK,16,16
+954,후딘나이트,pixelmon:alakazite,assets/pixelmon/textures/item/helditems/mega/alakazite.png,Pixelmon item model layer0,images/items/exact/0953_alakazite.png,OK,16,16
+955,후르츠밀크,pixelmon:lemonade,assets/pixelmon/textures/item/healingitems/lemonade.png,Pixelmon item model layer0,images/items/exact/0954_lemonade.png,OK,16,16
+956,휘어진스푼,pixelmon:twisted_spoon,assets/pixelmon/textures/item/helditems/twistedspoon.png,Pixelmon item model layer0,images/items/exact/0955_twisted_spoon.png,OK,16,16
+957,휘핑팝,pixelmon:whipped_dream,assets/pixelmon/textures/item/helditems/whipped_dream.png,Pixelmon item model layer0,images/items/exact/0956_whipped_dream.png,OK,16,16
+958,흉내허브,pixelmon:mirror_herb,assets/pixelmon/textures/item/helditems/mirrorherb.png,Pixelmon item model layer0,images/items/exact/0957_mirror_herb.png,OK,16,16
+959,히로쿠의 금빛 렌즈,pixelmon:lens_gold,assets/pixelmon/textures/item/lensgold.png,Pixelmon item model layer0,images/items/exact/0958_lens_gold.png,OK,16,16
+960,히로쿠의 은빛 렌즈,pixelmon:lens_silver,assets/pixelmon/textures/item/lenssilver.png,Pixelmon item model layer0,images/items/exact/0959_lens_silver.png,OK,16,16
+961,힐볼,pixelmon:heal_ball,assets/pixelmon/textures/item/pokeballs/heal_ball.png,Pixelmon item model layer0,images/items/exact/0960_heal_ball.png,OK,16,16
+962,힐볼 뚜껑,pixelmon:heal_ball_lid,assets/pixelmon/textures/item/pokeballs/heal_ball_lid.png,Pixelmon item model layer0,images/items/exact/0961_heal_ball_lid.png,OK,16,16
+963,힘의 가루,pixelmon:energy_powder,assets/pixelmon/textures/item/healingitems/energypowder.png,Pixelmon item model layer0,images/items/exact/0962_energy_powder.png,OK,16,16
+964,힘의 뿌리,pixelmon:energy_root,assets/pixelmon/textures/item/healingitems/energyroot.png,Pixelmon item model layer0,images/items/exact/0963_energy_root.png,OK,16,16
+965,힘의머리띠,pixelmon:muscle_band,assets/pixelmon/textures/item/helditems/muscleband.png,Pixelmon item model layer0,images/items/exact/0964_muscle_band.png,OK,16,16

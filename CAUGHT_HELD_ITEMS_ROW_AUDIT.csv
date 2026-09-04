@@ -1,0 +1,1311 @@
+﻿dex_row,pokemon,displayed_caught_held_items
+1,이상해씨 | (Bulbasaur) | 스타팅,
+2,이상해풀 | (Ivysaur),
+3,이상해꽃 | (Venusaur),
+4,파이리 | (Charmander) | 스타팅,
+5,리자드 | (Charmeleon),
+6,리자몽 | (Charizard),
+7,꼬부기 | (Squirtle) | 스타팅,
+8,어니부기 | (Wartortle),
+9,거북왕 | (Blastoise),
+10,캐터피 | (Caterpie),
+11,단데기 | (Metapod),
+12,버터플 | (Butterfree),은빛가루 (Silver Powder) 5%
+13,뿔충이 | (Weedle),
+14,딱충이 | (Kakuna),
+15,독침붕 | (Beedrill),독바늘 (Poison Barb) 5%
+16,구구 | (Pidgey),
+17,피죤 | (Pidgeotto),
+18,피죤투 | (Pidgeot),
+19,꼬렛 | (Rattata),카리열매 (Chilan Berry) 5%
+20,꼬렛 | (Rattata) | 알로라,복슝열매 (Pecha Berry) 5%
+21,레트라 | (Raticate),카리열매 (Chilan Berry) 5%
+22,레트라 | (Raticate) | 알로라,복슝열매 (Pecha Berry) 5%
+23,깨비참 | (Spearow),예리한부리 (Sharp Beak) 5%
+24,깨비드릴조 | (Fearow),예리한부리 (Sharp Beak) 5%
+25,아보 | (Ekans),
+26,아보크 | (Arbok),
+27,피카츄 | (Pikachu),전기구슬 (Light Ball) 5%
+28,피카츄 | (Pikachu) | Belle,전기구슬 (Light Ball) 5%
+29,피카츄 | (Pikachu) | Cosplay,
+30,피카츄 | (Pikachu) | Phd,전기구슬 (Light Ball) 5%
+31,피카츄 | (Pikachu) | Popstar,전기구슬 (Light Ball) 5%
+32,피카츄 | (Pikachu) | Rockstar,전기구슬 (Light Ball) 5%
+33,피카츄 | (Pikachu) | Libre,전기구슬 (Light Ball) 5%
+34,라이츄 | (Raichu),
+35,라이츄 | (Raichu) | 알로라,
+36,모래두지 | (Sandshrew),끈기갈고리손톱 (Grip Claw) 5%
+37,모래두지 | (Sandshrew) | 알로라,끈기갈고리손톱 (Grip Claw) 5%
+38,고지 | (Sandslash),끈기갈고리손톱 (Grip Claw) 5%
+39,고지 | (Sandslash) | 알로라,끈기갈고리손톱 (Grip Claw) 5%
+40,니드런♀ | (Nidoranfemale),
+41,니드리나 | (Nidorina),
+42,니드퀸 | (Nidoqueen),
+43,니드런♂ | (Nidoranmale),
+44,니드리노 | (Nidorino),
+45,니드킹 | (Nidoking),
+46,삐삐 | (Clefairy),달의 돌 (Moon Stone) 5%
+47,픽시 | (Clefable),달의 돌 (Moon Stone) 5%
+48,식스테일 | (Vulpix),목탄 (Charcoal) 5%
+49,식스테일 | (Vulpix) | 알로라,눈덩이 (Snowball) 5%
+50,나인테일 | (Ninetales),목탄 (Charcoal) 5%
+51,나인테일 | (Ninetales) | 알로라,눈덩이 (Snowball) 5%
+52,푸린 | (Jigglypuff),달의 돌 (Moon Stone) 5%
+53,푸크린 | (Wigglytuff),달의 돌 (Moon Stone) 5%
+54,주뱃 | (Zubat),
+55,골뱃 | (Golbat),
+56,뚜벅쵸 | (Oddish),구근 (Absorb Bulb) 5%
+57,냄새꼬 | (Gloom),구근 (Absorb Bulb) 5%
+58,라플레시아 | (Vileplume),구근 (Absorb Bulb) 5%
+59,파라스 | (Paras),큰버섯 (Big Mushroom) 5% · 작은버섯 (Tiny Mushroom) 50%
+60,파라섹트 | (Parasect),큰버섯 (Big Mushroom) 5% · 작은버섯 (Tiny Mushroom) 50%
+61,콘팡 | (Venonat),
+62,도나리 | (Venomoth),아름다운 허물 (Shed Shell) 5%
+63,디그다 | (Diglett),고운모래 (Soft Sand) 5%
+64,디그다 | (Diglett) | 알로라,고운모래 (Soft Sand) 5%
+65,닥트리오 | (Dugtrio),고운모래 (Soft Sand) 5%
+66,닥트리오 | (Dugtrio) | 알로라,고운모래 (Soft Sand) 5%
+67,나옹 | (Meowth),선제공격손톱 (Quick Claw) 5%
+68,나옹 | (Meowth) | 알로라,선제공격손톱 (Quick Claw) 5%
+69,나옹 | (Meowth) | 가라르,선제공격손톱 (Quick Claw) 5%
+70,페르시온 | (Persian),선제공격손톱 (Quick Claw) 5%
+71,페르시온 | (Persian) | 알로라,선제공격손톱 (Quick Claw) 5%
+72,고라파덕 | (Psyduck),
+73,골덕 | (Golduck),
+74,망키 | (Mankey),
+75,성원숭 | (Primeape),
+76,가디 | (Growlithe),
+77,가디 | (Growlithe) | 히스이,
+78,윈디 | (Arcanine),
+79,윈디 | (Arcanine) | 히스이,
+80,발챙이 | (Poliwag),
+81,슈륙챙이 | (Poliwhirl),왕의징표석 (King's Rock) 5%
+82,강챙이 | (Poliwrath),왕의징표석 (King's Rock) 5%
+83,캐이시 | (Abra),휘어진스푼 (Twisted Spoon) 5%
+84,윤겔라 | (Kadabra),휘어진스푼 (Twisted Spoon) 5%
+85,후딘 | (Alakazam),휘어진스푼 (Twisted Spoon) 5%
+86,알통몬 | (Machop),기합의머리띠 (Focus Band) 5%
+87,근육몬 | (Machoke),기합의머리띠 (Focus Band) 5%
+88,괴력몬 | (Machamp),검은띠 (Black Belt) 5%
+89,모다피 | (Bellsprout),
+90,우츠동 | (Weepinbell),
+91,우츠보트 | (Victreebel),
+92,왕눈해 | (Tentacool),독바늘 (Poison Barb) 5%
+93,독파리 | (Tentacruel),독바늘 (Poison Barb) 5%
+94,꼬마돌 | (Geodude),변함없는돌 (Everstone) 5%
+95,꼬마돌 | (Geodude) | 알로라,충전지 (Cell Battery) 5%
+96,데구리 | (Graveler),"잔디 출현
+변함없는돌 (Everstone) 5%
+
+바위깨기 / 일반 스폰 · 지상, 바위깨기 / 일반 스폰 · 지상 / 일반 스폰 · 지하
+검은휘석 (Black Augurite) 5% · 변함없는돌 (Everstone) 5%"
+97,데구리 | (Graveler) | 알로라,충전지 (Cell Battery) 5%
+98,딱구리 | (Golem),검은휘석 (Black Augurite) 5% · 딱딱한돌 (Hard Stone) 5%
+99,딱구리 | (Golem) | 알로라,자석 (Magnet) 5%
+100,포니타 | (Ponyta),
+101,포니타 | (Ponyta) | 가라르,
+102,날쌩마 | (Rapidash),
+103,날쌩마 | (Rapidash) | 가라르,
+104,야돈 | (Slowpoke),느림보꼬리 (Lagging Tail) 5%
+105,야돈 | (Slowpoke) | 가라르,느림보꼬리 (Lagging Tail) 5%
+106,야도란 | (Slowbro),왕의징표석 (King's Rock) 5%
+107,야도란 | (Slowbro) | 가라르,왕의징표석 (King's Rock) 5%
+108,코일 | (Magnemite),금속코트 (Metal Coat) 5%
+109,레어코일 | (Magneton),금속코트 (Metal Coat) 5%
+110,파오리 | (Farfetchd),대파 (Leek) 5%
+111,파오리 | (Farfetchd) | 가라르,대파 (Leek) 5%
+112,두두 | (Doduo),예리한부리 (Sharp Beak) 5%
+113,두트리오 | (Dodrio),예리한부리 (Sharp Beak) 5%
+114,쥬쥬 | (Seel),
+115,쥬레곤 | (Dewgong),
+116,질퍽이 | (Grimer),검은진흙 (Black Sludge) 5%
+117,질퍽이 | (Grimer) | 알로라,검은진흙 (Black Sludge) 5%
+118,질뻐기 | (Muk),"대단한 낚싯대
+검은진흙 (Black Sludge) 5%
+
+잔디 출현 / 일반 스폰 · 지상
+검은진흙 (Black Sludge) 50%"
+119,질뻐기 | (Muk) | 알로라,"대단한 낚싯대
+검은진흙 (Black Sludge) 5%
+
+잔디 출현 / 일반 스폰 · 지상
+검은진흙 (Black Sludge) 50%"
+120,셀러 | (Shellder),"카레 요리 / 좋은 낚싯대 / 잔디 출현 / 일반 스폰 · 지상, 해저
+큰진주 (Big Pearl) 5% · 진주 (Pearl) 50%
+
+대단한 낚싯대
+큰진주 (Big Pearl) 5% · 진주 (Pearl) 10%"
+121,파르셀 | (Cloyster),큰진주 (Big Pearl) 5% · 진주 (Pearl) 50%
+122,고오스 | (Gastly),
+123,고우스트 | (Haunter),
+124,팬텀 | (Gengar),
+125,롱스톤 | (Onix),
+126,슬리프 | (Drowzee),
+127,슬리퍼 | (Hypno),
+128,크랩 | (Krabby),
+129,킹크랩 | (Kingler),
+130,찌리리공 | (Voltorb),
+131,찌리리공 | (Voltorb) | 히스이,
+132,붐볼 | (Electrode),
+133,붐볼 | (Electrode) | 히스이,
+134,아라리 | (Exeggcute),사이코시드 (Psychic Seed) 5%
+135,나시 | (Exeggutor),
+136,나시 | (Exeggutor) | 알로라,
+137,탕구리 | (Cubone),굵은뼈 (Thick Club) 5%
+138,텅구리 | (Marowak),굵은뼈 (Thick Club) 5%
+139,텅구리 | (Marowak) | 알로라,굵은뼈 (Thick Club) 5%
+140,시라소몬 | (Hitmonlee),
+141,홍수몬 | (Hitmonchan),
+142,내루미 | (Lickitung),느림보꼬리 (Lagging Tail) 5%
+143,또가스 | (Koffing),연막탄 (Smoke Ball) 5%
+144,또도가스 | (Weezing),연막탄 (Smoke Ball) 5%
+145,또도가스 | (Weezing) | 가라르,연막탄 (Smoke Ball) 5%
+146,뿔카노 | (Rhyhorn),
+147,코뿌리 | (Rhydon),프로텍터 (Protector) 5%
+148,럭키 | (Chansey),럭키펀치 (Lucky Punch) 50%
+149,덩쿠리 | (Tangela),
+150,캥카 | (Kangaskhan),
+151,쏘드라 | (Horsea),용의비늘 (Dragon Scale) 5%
+152,시드라 | (Seadra),용의비늘 (Dragon Scale) 5%
+153,콘치 | (Goldeen),신비의물방울 (Mystic Water) 5%
+154,왕콘치 | (Seaking),신비의물방울 (Mystic Water) 5%
+155,별가사리 | (Staryu),별의조각 (Star Piece) 5% · 별의모래 (Stardust) 50%
+156,아쿠스타 | (Starmie),별의조각 (Star Piece) 5% · 별의모래 (Stardust) 50%
+157,마임맨 | (MrMime),
+158,마임맨 | (MrMime) | 가라르,
+159,스라크 | (Scyther),
+160,루주라 | (Jynx),
+161,에레브 | (Electabuzz),에레키부스터 (Electirizer) 5%
+162,마그마 | (Magmar),마그마부스터 (Magmarizer) 5%
+163,쁘사이저 | (Pinsir),
+164,켄타로스 | (Tauros),
+165,켄타로스 | (Tauros) | 팔데아,
+166,켄타로스 | (Tauros) | 팔데아,
+167,켄타로스 | (Tauros) | 팔데아,
+168,잉어킹 | (Magikarp),
+169,갸라도스 | (Gyarados),
+170,라프라스 | (Lapras),신비의물방울 (Mystic Water) 100%
+171,메타몽 | (Ditto),딱딱한돌 (Hard Stone) 5%
+172,이브이 | (Eevee),
+173,샤미드 | (Vaporeon),큰금강옥 (Adamant Crystal) 5%
+174,쥬피썬더 | (Jolteon),
+175,부스터 | (Flareon),큰백옥 (Lustrous Globe) 5%
+176,폴리곤 | (Porygon),
+177,암나이트 | (Omanyte),
+178,암스타 | (Omastar),
+179,투구 | (Kabuto),
+180,투구푸스 | (Kabutops),
+181,프테라 | (Aerodactyl),
+182,잠만보 | (Snorlax),먹다남은음식 (Leftovers) 100%
+183,프리져 | (Articuno) | 전설,
+184,프리져 | (Articuno) | 전설 · 가라르,
+185,썬더 | (Zapdos) | 전설,
+186,썬더 | (Zapdos) | 전설 · 가라르,
+187,파이어 | (Moltres) | 전설,
+188,파이어 | (Moltres) | 전설 · 가라르,
+189,미뇽 | (Dratini),용의비늘 (Dragon Scale) 5%
+190,신뇽 | (Dragonair),용의비늘 (Dragon Scale) 5%
+191,망나뇽 | (Dragonite),용의비늘 (Dragon Scale) 5%
+192,망나뇽 | (Dragonite) | Creator,용의비늘 (Dragon Scale) 5%
+193,뮤츠 | (Mewtwo) | 전설,
+194,뮤 | (Mew) | 환상,리샘열매 (Lum Berry) 100%
+195,치코리타 | (Chikorita) | 스타팅,
+196,베이리프 | (Bayleef),
+197,메가니움 | (Meganium),
+198,브케인 | (Cyndaquil) | 스타팅,
+199,마그케인 | (Quilava),
+200,블레이범 | (Typhlosion),
+201,블레이범 | (Typhlosion) | 히스이,
+202,리아코 | (Totodile) | 스타팅,
+203,엘리게이 | (Croconaw),
+204,장크로다일 | (Feraligatr),
+205,꼬리선 | (Sentret),
+206,다꼬리 | (Furret),
+207,부우부 | (Hoothoot),
+208,야부엉 | (Noctowl),
+209,레디바 | (Ledyba),
+210,레디안 | (Ledian),
+211,페이검 | (Spinarak),
+212,아리아도스 | (Ariados),
+213,크로뱃 | (Crobat),
+214,초라기 | (Chinchou),심해의비늘 (Deep Sea Scale) 5%
+215,랜턴 | (Lanturn),심해의비늘 (Deep Sea Scale) 5%
+216,피츄 | (Pichu),전기구슬 (Light Ball) 5%
+217,피츄 | (Pichu) | Spiky,
+218,삐 | (Cleffa),달의 돌 (Moon Stone) 5%
+219,푸푸린 | (Igglybuff),달의 돌 (Moon Stone) 5%
+220,토게피 | (Togepi),
+221,토게틱 | (Togetic),
+222,네이티 | (Natu),
+223,네이티오 | (Xatu),
+224,메리프 | (Mareep),
+225,메리프 | (Mareep) | Shorn,
+226,보송송 | (Flaaffy),
+227,전룡 | (Ampharos),
+228,아르코 | (Bellossom),구근 (Absorb Bulb) 5%
+229,마릴 | (Marill),
+230,마릴리 | (Azumarill),
+231,꼬지모 | (Sudowoodo),
+232,왕구리 | (Politoed),왕의징표석 (King's Rock) 5%
+233,통통코 | (Hoppip),
+234,두코 | (Skiploom),
+235,솜솜코 | (Jumpluff),
+236,에이팜 | (Aipom),
+237,해너츠 | (Sunkern),
+238,해루미 | (Sunflora),
+239,왕자리 | (Yanma),광각렌즈 (Wide Lens) 5%
+240,우파 | (Wooper),
+241,우파 | (Wooper) | 팔데아,
+242,누오 | (Quagsire),
+243,에브이 | (Espeon),큰백옥 (Lustrous Globe) 5%
+244,블래키 | (Umbreon),큰금강옥 (Adamant Crystal) 5%
+245,니로우 | (Murkrow),
+246,야도킹 | (Slowking),
+247,야도킹 | (Slowking) | 가라르,
+248,무우마 | (Misdreavus),
+249,안농 | (Unown) | A,
+250,안농 | (Unown) | B,
+251,안농 | (Unown) | C,
+252,안농 | (Unown) | D,
+253,안농 | (Unown) | E,
+254,안농 | (Unown) | F,
+255,안농 | (Unown) | G,
+256,안농 | (Unown) | H,
+257,안농 | (Unown) | I,
+258,안농 | (Unown) | J,
+259,안농 | (Unown) | K,
+260,안농 | (Unown) | L,
+261,안농 | (Unown) | M,
+262,안농 | (Unown) | N,
+263,안농 | (Unown) | O,
+264,안농 | (Unown) | P,
+265,안농 | (Unown) | Q,
+266,안농 | (Unown) | R,
+267,안농 | (Unown) | S,
+268,안농 | (Unown) | T,
+269,안농 | (Unown) | U,
+270,안농 | (Unown) | V,
+271,안농 | (Unown) | W,
+272,안농 | (Unown) | X,
+273,안농 | (Unown) | Y,
+274,안농 | (Unown) | Z,
+275,안농 | (Unown) | Question,
+276,안농 | (Unown) | Exclamation,
+277,마자용 | (Wobbuffet),기합의띠 (Focus Sash) 5%
+278,키링키 | (Girafarig),
+279,피콘 | (Pineco),
+280,쏘콘 | (Forretress),
+281,노고치 | (Dunsparce),
+282,글라이거 | (Gligar),
+283,강철톤 | (Steelix),
+284,블루 | (Snubbull),
+285,그랑블루 | (Granbull),
+286,침바루 | (Qwilfish),독바늘 (Poison Barb) 5%
+287,침바루 | (Qwilfish) | 히스이,독바늘 (Poison Barb) 5%
+288,핫삼 | (Scizor),금속코트 (Metal Coat) 5%
+289,단단지 | (Shuckle),나무열매쥬스 (Berry Juice) 100%
+290,헤라크로스 | (Heracross),
+291,포푸니 | (Sneasel),선제공격손톱 (Quick Claw) 5%
+292,포푸니 | (Sneasel) | 히스이,선제공격손톱 (Quick Claw) 5%
+293,깜지곰 | (Teddiursa),
+294,링곰 | (Ursaring),피트블록 (Peat Block) 5%
+295,마그마그 | (Slugma),
+296,마그카르고 | (Magcargo),
+297,꾸꾸리 | (Swinub),
+298,메꾸리 | (Piloswine),
+299,코산호 | (Corsola),빛이끼 (Luminous Moss) 5%
+300,코산호 | (Corsola) | 가라르,"대단한 낚싯대 / 바위깨기
+가벼운돌 (Float Stone) 5%
+
+일반 스폰 · 해저, 바위깨기 / 일반 스폰 · 해저
+빛이끼 (Luminous Moss) 5%"
+301,총어 | (Remoraid),
+302,대포무노 | (Octillery),
+303,딜리버드 | (Delibird),
+304,만타인 | (Mantine),
+305,무장조 | (Skarmory),금속코트 (Metal Coat) 5%
+306,델빌 | (Houndour),
+307,헬가 | (Houndoom),
+308,킹드라 | (Kingdra),용의비늘 (Dragon Scale) 5%
+309,코코리 | (Phanpy),
+310,코리갑 | (Donphan),
+311,폴리곤2 | (Porygon2),
+312,노라키 | (Stantler),
+313,루브도 | (Smeargle),
+314,배루키 | (Tyrogue),
+315,카포에라 | (Hitmontop),
+316,뽀뽀라 | (Smoochum),
+317,에레키드 | (Elekid),에레키부스터 (Electirizer) 5%
+318,마그비 | (Magby),마그마부스터 (Magmarizer) 5%
+319,밀탱크 | (Miltank),튼튼밀크 (Moomoo Milk) 100%
+320,해피너스 | (Blissey),행복의 알 (Lucky Egg) 100%
+321,라이코 | (Raikou) | 전설,
+322,앤테이 | (Entei) | 전설,
+323,스이쿤 | (Suicune) | 전설,
+324,애버라스 | (Larvitar),
+325,데기라스 | (Pupitar),
+326,마기라스 | (Tyranitar),
+327,루기아 | (Lugia) | 전설,
+328,Ho-Oh | (Ho-Oh) | 전설,
+329,세레비 | (Celebi) | 환상,
+330,나무지기 | (Treecko) | 스타팅,
+331,나무돌이 | (Grovyle),
+332,나무킹 | (Sceptile),
+333,아차모 | (Torchic) | 스타팅,
+334,영치코 | (Combusken),
+335,번치코 | (Blaziken),
+336,물짱이 | (Mudkip) | 스타팅,
+337,늪짱이 | (Marshtomp),
+338,대짱이 | (Swampert),
+339,포챠나 | (Poochyena),
+340,그라에나 | (Mightyena),
+341,지그제구리 | (Zigzagoon),상처약 (Potion) 50% · 기력의조각 (Revive) 5%
+342,지그제구리 | (Zigzagoon) | 가라르,상처약 (Potion) 50% · 기력의조각 (Revive) 5%
+343,직구리 | (Linoone),기력의덩어리 (Max Revive) 5% · 상처약 (Potion) 50%
+344,직구리 | (Linoone) | 가라르,기력의덩어리 (Max Revive) 5% · 상처약 (Potion) 50%
+345,개무소 | (Wurmple),반짝가루 (Bright Powder) 5% · 복슝열매 (Pecha Berry) 50%
+346,실쿤 | (Silcoon),
+347,뷰티플라이 | (Beautifly),아름다운 허물 (Shed Shell) 5%
+348,카스쿤 | (Cascoon),
+349,독케일 | (Dustox),아름다운 허물 (Shed Shell) 5%
+350,연꽃몬 | (Lotad),멘탈허브 (Mental Herb) 5%
+351,로토스 | (Lombre),멘탈허브 (Mental Herb) 5%
+352,로파파 | (Ludicolo),멘탈허브 (Mental Herb) 5%
+353,도토링 | (Seedot),파워풀허브 (Power Herb) 5%
+354,잎새코 | (Nuzleaf),파워풀허브 (Power Herb) 5%
+355,다탱구 | (Shiftry),파워풀허브 (Power Herb) 5%
+356,테일로 | (Taillow),
+357,스왈로 | (Swellow),
+358,갈모매 | (Wingull),고운날개 (Pretty Feather) 50%
+359,패리퍼 | (Pelipper),고운날개 (Pretty Feather) 50%
+360,랄토스 | (Ralts),
+361,킬리아 | (Kirlia),
+362,가디안 | (Gardevoir),
+363,비구술 | (Surskit),
+364,비나방 | (Masquerain),은빛가루 (Silver Powder) 5%
+365,버섯꼬 | (Shroomish),큰버섯 (Big Mushroom) 5% · 작은버섯 (Tiny Mushroom) 50%
+366,버섯모 | (Breloom),큰버섯 (Big Mushroom) 5% · 작은버섯 (Tiny Mushroom) 50%
+367,게을로 | (Slakoth),
+368,발바로 | (Vigoroth),
+369,게을킹 | (Slaking),
+370,토중몬 | (Nincada),고운모래 (Soft Sand) 5%
+371,아이스크 | (Ninjask),
+372,껍질몬 | (Shedinja),
+373,소곤룡 | (Whismur),
+374,노공룡 | (Loudred),
+375,폭음룡 | (Exploud),
+376,마크탕 | (Makuhita),검은띠 (Black Belt) 5%
+377,하리뭉 | (Hariyama),왕의징표석 (King's Rock) 5%
+378,루리리 | (Azurill),
+379,코코파스 | (Nosepass),자석 (Magnet) 5%
+380,에나비 | (Skitty),
+381,델케티 | (Delcatty),
+382,깜까미 | (Sableye),광각렌즈 (Wide Lens) 5%
+383,입치트 | (Mawile),검은철구 (Iron Ball) 5%
+384,가보리 | (Aron),딱딱한돌 (Hard Stone) 5%
+385,갱도라 | (Lairon),딱딱한돌 (Hard Stone) 5%
+386,보스로라 | (Aggron),딱딱한돌 (Hard Stone) 5%
+387,요가랑 | (Meditite),
+388,요가램 | (Medicham),
+389,썬더라이 | (Electrike),
+390,썬더볼트 | (Manectric),
+391,플러시 | (Plusle),충전지 (Cell Battery) 5%
+392,마이농 | (Minun),충전지 (Cell Battery) 5%
+393,볼비트 | (Volbeat),반짝가루 (Bright Powder) 5%
+394,네오비트 | (Illumise),반짝가루 (Bright Powder) 5%
+395,로젤리아 | (Roselia),독바늘 (Poison Barb) 5%
+396,꼴깍몬 | (Gulpin),오랭열매 (Oran Berry) 50% · 자뭉열매 (Sitrus Berry) 5%
+397,꿀꺽몬 | (Swalot),오랭열매 (Oran Berry) 50% · 자뭉열매 (Sitrus Berry) 5%
+398,샤프니아 | (Carvanha),심해의이빨 (Deep Sea Tooth) 5%
+399,샤크니아 | (Sharpedo),심해의이빨 (Deep Sea Tooth) 5%
+400,고래왕자 | (Wailmer),
+401,고래왕 | (Wailord),
+402,둔타 | (Numel),
+403,폭타 | (Camerupt),
+404,코터스 | (Torkoal),목탄 (Charcoal) 5%
+405,피그점프 | (Spoink),
+406,피그킹 | (Grumpig),
+407,얼루기 | (Spinda),
+408,톱치 | (Trapinch),고운모래 (Soft Sand) 5%
+409,비브라바 | (Vibrava),
+410,플라이곤 | (Flygon),
+411,선인왕 | (Cacnea),끈적끈적바늘 (Sticky Barb) 5%
+412,밤선인 | (Cacturne),끈적끈적바늘 (Sticky Barb) 5%
+413,파비코 | (Swablu),
+414,파비코리 | (Altaria),
+415,쟝고 | (Zangoose),선제공격손톱 (Quick Claw) 5%
+416,세비퍼 | (Seviper),아름다운 허물 (Shed Shell) 5%
+417,루나톤 | (Lunatone) | Gibbous,달의 돌 (Moon Stone) 5% · 별의모래 (Stardust) 50%
+418,루나톤 | (Lunatone) | Quarter,달의 돌 (Moon Stone) 5% · 별의모래 (Stardust) 50%
+419,루나톤 | (Lunatone) | Full,달의 돌 (Moon Stone) 5% · 별의모래 (Stardust) 50%
+420,루나톤 | (Lunatone) | New Moon,달의 돌 (Moon Stone) 5% · 별의모래 (Stardust) 50%
+421,루나톤 | (Lunatone) | Crescent,달의 돌 (Moon Stone) 5% · 별의모래 (Stardust) 50%
+422,솔록 | (Solrock),별의모래 (Stardust) 50% · 태양의 돌 (Sun Stone) 5%
+423,미꾸리 | (Barboach),
+424,메깅 | (Whiscash),
+425,가재군 | (Corphish),
+426,가재장군 | (Crawdaunt),
+427,오뚝군 | (Baltoy),빛의점토 (Light Clay) 5%
+428,점토도리 | (Claydol),빛의점토 (Light Clay) 5%
+429,릴링 | (Lileep),
+430,릴리요 | (Cradily),
+431,아노딥스 | (Anorith),
+432,아말도 | (Armaldo),
+433,빈티나 | (Feebas),고운비늘 (Prism Scale) 1%
+434,밀로틱 | (Milotic),
+435,캐스퐁 | (Castform),"일반 (Normal) · 카레 요리 / 잔디 출현 / 일반 스폰 · 지상
+신비의물방울 (Mystic Water) 100%
+
+빗방울 (Rain) · 카레 요리 / 잔디 출현 / 일반 스폰 · 지상
+축축한바위 (Damp Rock) 100%
+
+설운 (Ice) · 카레 요리 / 잔디 출현 / 일반 스폰 · 지상
+차가운바위 (Icy Rock) 100%
+
+태양 (Sun) · 카레 요리 / 잔디 출현 / 일반 스폰 · 지상
+뜨거운바위 (Heat Rock) 100%"
+436,켈리몬 | (Kecleon),
+437,어둠대신 | (Shuppet),저주의부적 (Spell Tag) 5%
+438,다크펫 | (Banette),저주의부적 (Spell Tag) 5%
+439,해골몽 | (Duskull),저주의부적 (Spell Tag) 5%
+440,미라몽 | (Dusclops),수불열매 (Kasib Berry) 5%
+441,트로피우스 | (Tropius),
+442,치렁 | (Chimecho),저주의부적 (Spell Tag) 5%
+443,앱솔 | (Absol),
+444,마자 | (Wynaut),기합의띠 (Focus Sash) 5%
+445,눈꼬마 | (Snorunt),눈덩이 (Snowball) 5%
+446,얼음귀신 | (Glalie),
+447,대굴레오 | (Spheal),
+448,씨레오 | (Sealeo),
+449,씨카이저 | (Walrein),
+450,진주몽 | (Clamperl),"좋은 낚싯대 / 일반 스폰 · 해저
+큰진주 (Big Pearl) 5% · 진주 (Pearl) 50%
+
+대단한 낚싯대
+큰진주 (Big Pearl) 5% · 진주 (Pearl) 10%"
+451,헌테일 | (Huntail),심해의이빨 (Deep Sea Tooth) 5%
+452,분홍장이 | (Gorebyss),심해의비늘 (Deep Sea Scale) 5%
+453,시라칸 | (Relicanth),심해의비늘 (Deep Sea Scale) 5%
+454,사랑동이 | (Luvdisc),
+455,아공이 | (Bagon),용의이빨 (Dragon Fang) 5%
+456,쉘곤 | (Shelgon),용의이빨 (Dragon Fang) 5%
+457,보만다 | (Salamence),용의이빨 (Dragon Fang) 5%
+458,메탕 | (Beldum),금속코트 (Metal Coat) 5%
+459,메탕구 | (Metang),금속코트 (Metal Coat) 5%
+460,메타그로스 | (Metagross),금속코트 (Metal Coat) 5%
+461,레지락 | (Regirock) | 전설,
+462,레지아이스 | (Regice) | 전설,
+463,레지스틸 | (Registeel) | 전설,
+464,라티아스 | (Latias) | 전설,
+465,라티오스 | (Latios) | 전설,
+466,가이오가 | (Kyogre) | 전설,
+467,그란돈 | (Groudon) | 전설,
+468,레쿠쟈 | (Rayquaza) | 전설,
+469,지라치 | (Jirachi) | 환상,별의조각 (Star Piece) 100%
+470,테오키스 | (Deoxys) | 환상,운석 (Meteorite) 100%
+471,테오키스 | (Deoxys) | 환상 · Attack,
+472,테오키스 | (Deoxys) | 환상 · Defense,
+473,테오키스 | (Deoxys) | 환상 · Speed,
+474,테오키스 | (Deoxys) | 환상 · Sus,
+475,모부기 | (Turtwig) | 스타팅,
+476,수풀부기 | (Grotle),
+477,토대부기 | (Torterra),
+478,불꽃숭이 | (Chimchar) | 스타팅,
+479,파이숭이 | (Monferno),
+480,초염몽 | (Infernape),
+481,팽도리 | (Piplup) | 스타팅,
+482,팽태자 | (Prinplup),
+483,엠페르트 | (Empoleon),
+484,찌르꼬 | (Starly),
+485,찌르버드 | (Staravia),
+486,찌르호크 | (Staraptor),
+487,비버니 | (Bidoof),
+488,비버니 | (Bidoof) | Sirdoofusiii,
+489,비버통 | (Bibarel),
+490,귀뚤뚜기 | (Kricketot),메트로놈 (Metronome) 5%
+491,귀뚤톡크 | (Kricketune),메트로놈 (Metronome) 5%
+492,꼬링크 | (Shinx),
+493,럭시오 | (Luxio),
+494,렌트라 | (Luxray),
+495,꼬몽울 | (Budew),독바늘 (Poison Barb) 5%
+496,로즈레이드 | (Roserade),독바늘 (Poison Barb) 5%
+497,두개도스 | (Cranidos),
+498,램펄드 | (Rampardos),
+499,방패톱스 | (Shieldon),
+500,바리톱스 | (Bastiodon),
+501,도롱충이 | (Burmy) | Plant,
+502,도롱충이 | (Burmy) | Sandy,
+503,도롱충이 | (Burmy) | Trash,
+504,도롱마담 | (Wormadam) | Plant,은빛가루 (Silver Powder) 5%
+505,도롱마담 | (Wormadam) | Sandy,은빛가루 (Silver Powder) 5%
+506,도롱마담 | (Wormadam) | Trash,은빛가루 (Silver Powder) 5%
+507,나메일 | (Mothim),은빛가루 (Silver Powder) 5%
+508,세꿀버리 | (Combee),
+509,비퀸 | (Vespiquen),독바늘 (Poison Barb) 5%
+510,파치리스 | (Pachirisu),
+511,브이젤 | (Buizel),
+512,플로젤 | (Floatzel),
+513,체리버 | (Cherubi),
+514,체리꼬 | (Cherrim) | Overcast,기적의씨 (Miracle Seed) 5%
+515,체리꼬 | (Cherrim) | Sunshine,기적의씨 (Miracle Seed) 5%
+516,깝질무 | (Shellos) | East,
+517,깝질무 | (Shellos) | West,
+518,트리토돈 | (Gastrodon) | East,
+519,트리토돈 | (Gastrodon) | West,
+520,겟핸보숭 | (Ambipom),
+521,흔들풍손 | (Drifloon),
+522,둥실라이드 | (Drifblim),
+523,이어롤 | (Buneary),
+524,이어롭 | (Lopunny),
+525,무우마직 | (Mismagius),
+526,돈크로우 | (Honchkrow),
+527,나옹마 | (Glameow),평온의 방울 (Soothe Bell) 5%
+528,몬냥이 | (Purugly),평온의 방울 (Soothe Bell) 5%
+529,랑딸랑 | (Chingling),저주의부적 (Spell Tag) 5%
+530,스컹뿡 | (Stunky),
+531,스컹탱크 | (Skuntank),
+532,동미러 | (Bronzor),금속코트 (Metal Coat) 5%
+533,동탁군 | (Bronzong),금속코트 (Metal Coat) 5%
+534,꼬지지 | (Bonsly),
+535,흉내내 | (MimeJr),
+536,핑복 | (Happiny),동글동글돌 (Oval Stone) 50%
+537,페라페 | (Chatot),메트로놈 (Metronome) 5%
+538,화강돌 | (Spiritomb),
+539,딥상어동 | (Gible),
+540,한바이트 | (Gabite),
+541,한카리아스 | (Garchomp),
+542,먹고자 | (Munchlax),먹다남은음식 (Leftovers) 50%
+543,리오르 | (Riolu),
+544,루카리오 | (Lucario),
+545,히포포타스 | (Hippopotas),
+546,하마돈 | (Hippowdon),
+547,스콜피 | (Skorupi),독바늘 (Poison Barb) 5%
+548,드래피온 | (Drapion),독바늘 (Poison Barb) 5%
+549,삐딱구리 | (Croagunk),검은진흙 (Black Sludge) 5%
+550,독개굴 | (Toxicroak),검은진흙 (Black Sludge) 5%
+551,무스틈니 | (Carnivine),
+552,형광어 | (Finneon),
+553,네오라이트 | (Lumineon),
+554,타만타 | (Mantyke),
+555,눈쓰개 | (Snover),녹지않는얼음 (Never-Melt Ice) 5%
+556,눈설왕 | (Abomasnow),녹지않는얼음 (Never-Melt Ice) 5%
+557,포푸니라 | (Weavile),선제공격손톱 (Quick Claw) 5%
+558,자포코일 | (Magnezone),금속코트 (Metal Coat) 5%
+559,내룸벨트 | (Lickilicky),느림보꼬리 (Lagging Tail) 5%
+560,거대코뿌리 | (Rhyperior),
+561,덩쿠림보 | (Tangrowth),
+562,에레키블 | (Electivire),에레키부스터 (Electirizer) 5%
+563,마그마번 | (Magmortar),마그마부스터 (Magmarizer) 5%
+564,토게키스 | (Togekiss),
+565,메가자리 | (Yanmega),광각렌즈 (Wide Lens) 5%
+566,리피아 | (Leafeon),큰금강옥 (Adamant Crystal) 5%
+567,글레이시아 | (Glaceon),큰백옥 (Lustrous Globe) 5%
+568,글라이온 | (Gliscor),
+569,맘모꾸리 | (Mamoswine),
+570,폴리곤Z | (Porygon-Z),
+571,엘레이드 | (Gallade),
+572,대코파스 | (Probopass),자석 (Magnet) 5%
+573,야느와르몽 | (Dusknoir),영계의천 (Reaper Cloth) 5%
+574,눈여아 | (Froslass),
+575,로토무 | (Rotom),
+576,로토무 | (Rotom) | Heat,
+577,로토무 | (Rotom) | Wash,
+578,로토무 | (Rotom) | Frost,
+579,로토무 | (Rotom) | Fan,
+580,로토무 | (Rotom) | Mow,
+581,유크시 | (Uxie) | 전설,
+582,엠라이트 | (Mesprit) | 전설,
+583,아그놈 | (Azelf) | 전설,
+584,디아루가 | (Dialga) | 전설,
+585,디아루가 | (Dialga) | 전설 · Origin,
+586,펄기아 | (Palkia) | 전설,
+587,펄기아 | (Palkia) | 전설 · Origin,
+588,히드런 | (Heatran) | 전설,
+589,레지기가스 | (Regigigas) | 전설,
+590,기라티나 | (Giratina) | 전설 · Altered,
+591,기라티나 | (Giratina) | 전설 · Origin,
+592,크레세리아 | (Cresselia) | 전설,
+593,피오네 | (Phione) | 환상,
+594,마나피 | (Manaphy) | 환상,
+595,다크라이 | (Darkrai) | 환상,
+596,쉐이미 | (Shaymin) | 환상 · Land,리샘열매 (Lum Berry) 100%
+597,쉐이미 | (Shaymin) | 환상 · Sky,
+598,아르세우스 | (Arceus) | 환상,
+599,아르세우스 | (Arceus) | 환상 · Grass,
+600,아르세우스 | (Arceus) | 환상 · Fire,
+601,아르세우스 | (Arceus) | 환상 · Water,
+602,아르세우스 | (Arceus) | 환상 · Flying,
+603,아르세우스 | (Arceus) | 환상 · Bug,
+604,아르세우스 | (Arceus) | 환상 · Poison,
+605,아르세우스 | (Arceus) | 환상 · Electric,
+606,아르세우스 | (Arceus) | 환상 · Psychic,
+607,아르세우스 | (Arceus) | 환상 · Rock,
+608,아르세우스 | (Arceus) | 환상 · Ground,
+609,아르세우스 | (Arceus) | 환상 · Dark,
+610,아르세우스 | (Arceus) | 환상 · Ghost,
+611,아르세우스 | (Arceus) | 환상 · Steel,
+612,아르세우스 | (Arceus) | 환상 · Fighting,
+613,아르세우스 | (Arceus) | 환상 · 설원,
+614,아르세우스 | (Arceus) | 환상 · Dragon,
+615,아르세우스 | (Arceus) | 환상 · Fairy,
+616,비크티니 | (Victini) | 환상,
+617,주리비얀 | (Snivy) | 스타팅,
+618,샤비 | (Servine),
+619,샤로다 | (Serperior),
+620,뚜꾸리 | (Tepig) | 스타팅,
+621,차오꿀 | (Pignite),
+622,염무왕 | (Emboar),
+623,수댕이 | (Oshawott) | 스타팅,
+624,쌍검자비 | (Dewott),
+625,대검귀 | (Samurott),
+626,대검귀 | (Samurott) | 히스이,
+627,보르쥐 | (Patrat),
+628,보르그 | (Watchog),
+629,요테리 | (Lillipup),
+630,하데리어 | (Herdier),
+631,바랜드 | (Stoutland),
+632,쌔비냥 | (Purrloin),
+633,레파르다스 | (Liepard),
+634,야나프 | (Pansage),
+635,야나키 | (Simisage),
+636,바오프 | (Pansear),
+637,바오키 | (Simisear),
+638,앗차프 | (Panpour),
+639,앗차키 | (Simipour),
+640,몽나 | (Munna),
+641,몽얌나 | (Musharna),
+642,콩둘기 | (Pidove),
+643,유토브 | (Tranquill),
+644,켄호로우 | (Unfezant),
+645,줄뮤마 | (Blitzle),
+646,제브라이카 | (Zebstrika),
+647,단굴 | (Roggenrola),"동굴 암반 / 카레 요리 / 잔디 출현 / 일반 스폰 · 지상, 바위깨기 / 일반 스폰 · 지하
+변함없는돌 (Everstone) 5% · 딱딱한돌 (Hard Stone) 5%
+
+바위깨기
+변함없는돌 (Everstone) 50% · 딱딱한돌 (Hard Stone) 5%"
+648,암트르 | (Boldore),"동굴 암반 / 잔디 출현 / 일반 스폰 · 지상, 바위깨기 / 일반 스폰 · 지상 / 일반 스폰 · 지하
+변함없는돌 (Everstone) 5% · 딱딱한돌 (Hard Stone) 5%
+
+바위깨기
+변함없는돌 (Everstone) 50% · 딱딱한돌 (Hard Stone) 5%"
+649,기가이어스 | (Gigalith),"바위깨기
+변함없는돌 (Everstone) 50% · 딱딱한돌 (Hard Stone) 5%
+
+일반 스폰 · 지상
+변함없는돌 (Everstone) 5% · 딱딱한돌 (Hard Stone) 5%"
+650,또르박쥐 | (Woobat),
+651,맘박쥐 | (Swoobat),
+652,두더류 | (Drilbur),
+653,몰드류 | (Excadrill),
+654,다부니 | (Audino),오랭열매 (Oran Berry) 50% · 자뭉열매 (Sitrus Berry) 5%
+655,으랏차 | (Timburr),
+656,토쇠골 | (Gurdurr),
+657,노보청 | (Conkeldurr),
+658,동챙이 | (Tympole),
+659,두까비 | (Palpitoad),
+660,두빅굴 | (Seismitoad),
+661,던지미 | (Throh),검은띠 (Black Belt) 5%
+662,타격귀 | (Sawk),검은띠 (Black Belt) 5%
+663,두르보 | (Sewaddle),멘탈허브 (Mental Herb) 5%
+664,두르쿤 | (Swadloon),멘탈허브 (Mental Herb) 5%
+665,모아머 | (Leavanny),멘탈허브 (Mental Herb) 5%
+666,마디네 | (Venipede),독바늘 (Poison Barb) 5%
+667,휠구 | (Whirlipede),독바늘 (Poison Barb) 5%
+668,펜드라 | (Scolipede),독바늘 (Poison Barb) 5%
+669,소미안 | (Cottonee),구근 (Absorb Bulb) 5%
+670,엘풍 | (Whimsicott),구근 (Absorb Bulb) 5%
+671,치릴리 | (Petilil),구근 (Absorb Bulb) 5%
+672,드레디어 | (Lilligant),구근 (Absorb Bulb) 5%
+673,드레디어 | (Lilligant) | 히스이,구근 (Absorb Bulb) 5%
+674,배쓰나이 | (Basculin) | Red,심해의이빨 (Deep Sea Tooth) 5%
+675,배쓰나이 | (Basculin) | Blue,심해의비늘 (Deep Sea Scale) 5%
+676,배쓰나이 | (Basculin) | 히스이,
+677,깜눈크 | (Sandile),검은안경 (Black Glasses) 5%
+678,악비르 | (Krokorok),검은안경 (Black Glasses) 5%
+679,악비아르 | (Krookodile),검은안경 (Black Glasses) 50%
+680,달막화 | (Darumaka),
+681,달막화 | (Darumaka) | 가라르,
+682,불비달마 | (Darmanitan),
+683,불비달마 | (Darmanitan) | 가라르,
+684,마라카치 | (Maractus),기적의씨 (Miracle Seed) 5%
+685,돌살이 | (Dwebble),딱딱한돌 (Hard Stone) 5%
+686,암팰리스 | (Crustle),딱딱한돌 (Hard Stone) 5%
+687,곤율랭 | (Scraggy),아름다운 허물 (Shed Shell) 5%
+688,곤율거니 | (Scrafty),아름다운 허물 (Shed Shell) 5%
+689,심보러 | (Sigilyph),
+690,데스마스 | (Yamask),저주의부적 (Spell Tag) 5%
+691,데스마스 | (Yamask) | 가라르,저주의부적 (Spell Tag) 5%
+692,데스니칸 | (Cofagrigus),저주의부적 (Spell Tag) 5%
+693,프로토가 | (Tirtouga),
+694,늑골라 | (Carracosta),
+695,아켄 | (Archen),
+696,아케오스 | (Archeops),
+697,깨봉이 | (Trubbish),실크스카프 (Silk Scarf) 5%
+698,더스트나 | (Garbodor),검은진흙 (Black Sludge) 5% · 실크스카프 (Silk Scarf) 50%
+699,조로아 | (Zorua),
+700,조로아 | (Zorua) | 히스이,
+701,조로아크 | (Zoroark),
+702,조로아크 | (Zoroark) | 히스이,
+703,치라미 | (Minccino),
+704,치라치노 | (Cinccino),
+705,고디탱 | (Gothita),
+706,고디보미 | (Gothorita),
+707,고디모아젤 | (Gothitelle),
+708,유니란 | (Solosis),
+709,듀란 | (Duosion),
+710,란쿨루스 | (Reuniclus),
+711,꼬지보리 | (Ducklett),
+712,스완나 | (Swanna),
+713,바닐프티 | (Vanillite),녹지않는얼음 (Never-Melt Ice) 5%
+714,바닐리치 | (Vanillish),녹지않는얼음 (Never-Melt Ice) 5%
+715,배바닐라 | (Vanilluxe),녹지않는얼음 (Never-Melt Ice) 50%
+716,사철록 | (Deerling) | Spring,
+717,사철록 | (Deerling) | Summer,
+718,사철록 | (Deerling) | Autumn,
+719,사철록 | (Deerling) | Winter,
+720,바라철록 | (Sawsbuck) | Spring,
+721,바라철록 | (Sawsbuck) | Summer,
+722,바라철록 | (Sawsbuck) | Autumn,
+723,바라철록 | (Sawsbuck) | Winter,
+724,에몽가 | (Emolga),
+725,딱정곤 | (Karrablast),
+726,슈바르고 | (Escavalier),
+727,깜놀버슬 | (Foongus),큰버섯 (Big Mushroom) 5% · 작은버섯 (Tiny Mushroom) 50%
+728,뽀록나 | (Amoonguss),큰버섯 (Big Mushroom) 5% · 작은버섯 (Tiny Mushroom) 50%
+729,탱그릴 | (Frillish),
+730,탱탱겔 | (Jellicent),
+731,맘복치 | (Alomomola),
+732,파쪼옥 | (Joltik),
+733,전툴라 | (Galvantula),
+734,철시드 | (Ferroseed),끈적끈적바늘 (Sticky Barb) 5%
+735,너트령 | (Ferrothorn),끈적끈적바늘 (Sticky Barb) 5%
+736,기어르 | (Klink),
+737,기기어르 | (Klang),
+738,기기기어르 | (Klinklang),
+739,저리어 | (Tynamo),
+740,저리릴 | (Eelektrik),
+741,저리더프 | (Eelektross),
+742,리그레 | (Elgyem),
+743,벰크 | (Beheeyem),
+744,불켜미 | (Litwick),
+745,램프라 | (Lampent),
+746,샹델라 | (Chandelure),
+747,터검니 | (Axew),
+748,액슨도 | (Fraxure),
+749,액스라이즈 | (Haxorus),
+750,코고미 | (Cubchoo),
+751,툰베어 | (Beartic),
+752,프리지오 | (Cryogonal),녹지않는얼음 (Never-Melt Ice) 5%
+753,쪼마리 | (Shelmet),
+754,어지리더 | (Accelgor),
+755,메더 | (Stunfisk),고운모래 (Soft Sand) 5%
+756,메더 | (Stunfisk) | 가라르,고운모래 (Soft Sand) 5%
+757,비조푸 | (Mienfoo),
+758,비조도 | (Mienshao),
+759,크리만 | (Druddigon),용의이빨 (Dragon Fang) 5%
+760,골비람 | (Golett),빛의점토 (Light Clay) 5%
+761,골루그 | (Golurk),빛의점토 (Light Clay) 5%
+762,자망칼 | (Pawniard),
+763,절각참 | (Bisharp),대장의징표 (Leader's Crest) 5%
+764,버프론 | (Bouffalant),
+765,수리둥보 | (Rufflet),
+766,워글 | (Braviary),
+767,워글 | (Braviary) | 히스이,
+768,벌차이 | (Vullaby),
+769,버랜지나 | (Mandibuzz),
+770,앤티골 | (Heatmor),
+771,아이앤트 | (Durant),
+772,모노두 | (Deino),
+773,디헤드 | (Zweilous),
+774,삼삼드래 | (Hydreigon),
+775,활화르바 | (Larvesta),
+776,불카모스 | (Volcarona),은빛가루 (Silver Powder) 100%
+777,코바르온 | (Cobalion) | 전설,
+778,테라키온 | (Terrakion) | 전설,
+779,비리디온 | (Virizion) | 전설,
+780,토네로스 | (Tornadus) | 전설 · Incarnate,
+781,토네로스 | (Tornadus) | 전설 · Therian,
+782,볼트로스 | (Thundurus) | 전설 · Incarnate,
+783,볼트로스 | (Thundurus) | 전설 · Therian,
+784,레시라무 | (Reshiram) | 전설,
+785,제크로무 | (Zekrom) | 전설,
+786,랜드로스 | (Landorus) | 전설 · Incarnate,
+787,랜드로스 | (Landorus) | 전설 · Therian,
+788,큐레무 | (Kyurem) | 전설,유전자쐐기 (DNA Splicers) 100%
+789,큐레무 | (Kyurem) | 전설 · Black,
+790,큐레무 | (Kyurem) | 전설 · White,
+791,케르디오 | (Keldeo) | 환상,
+792,케르디오 | (Keldeo) | 환상 · Resolute,
+793,메로엣타 | (Meloetta) | 환상 · Aria,
+794,게노세크트 | (Genesect) | 환상,블레이즈카세트 (Burn Drive) 25% · 프리즈카세트 (Chill Drive) 25% · 아쿠아카세트 (Douse Drive) 25% · 번개카세트 (Shock Drive) 25%
+795,게노세크트 | (Genesect) | 환상 · Burn,
+796,게노세크트 | (Genesect) | 환상 · Chill,
+797,게노세크트 | (Genesect) | 환상 · Douse,
+798,게노세크트 | (Genesect) | 환상 · Shock,
+799,도치마론 | (Chespin) | 스타팅,
+800,도치보구 | (Quilladin),
+801,브리가론 | (Chesnaught),
+802,푸호꼬 | (Fennekin) | 스타팅,
+803,테르나 | (Braixen),
+804,마폭시 | (Delphox),
+805,개구마르 | (Froakie) | 스타팅,
+806,개굴반장 | (Frogadier),
+807,개굴닌자 | (Greninja),
+808,개굴닌자 | (Greninja) | Battle Bond,
+809,파르빗 | (Bunnelby),
+810,파르토 | (Diggersby),
+811,화살꼬빈 | (Fletchling),
+812,불화살빈 | (Fletchinder),
+813,파이어로 | (Talonflame),
+814,분이벌레 | (Scatterbug),
+815,분떠도리 | (Spewpa),
+816,비비용 | (Vivillon),
+817,레오꼬 | (Litleo),
+818,화염레오 | (Pyroar),
+819,플라베베 | (Flabebe),
+820,플라엣테 | (Floette),
+821,플라엣테 | (Floette) | Az,
+822,플라제스 | (Florges),
+823,메이클 | (Skiddo),
+824,고고트 | (Gogoat),
+825,판짱 | (Pancham),멘탈허브 (Mental Herb) 5%
+826,부란다 | (Pangoro),멘탈허브 (Mental Herb) 5%
+827,트리미앙 | (Furfrou) | Natural,
+828,트리미앙 | (Furfrou) | Dandy,
+829,트리미앙 | (Furfrou) | Debutante,
+830,트리미앙 | (Furfrou) | Heart,
+831,트리미앙 | (Furfrou) | Matron,
+832,트리미앙 | (Furfrou) | Star,
+833,냐스퍼 | (Espurr),
+834,냐오닉스 | (Meowstic),
+835,단칼빙 | (Honedge),
+836,쌍검킬 | (Doublade),
+837,킬가르도 | (Aegislash) | Shield,
+838,슈쁘 | (Spritzee),향기주머니 (Sachet) 5%
+839,프레프티르 | (Aromatisse),
+840,나룸퍼프 | (Swirlix),휘핑팝 (Whipped Dream) 5%
+841,나루림 | (Slurpuff),
+842,오케이징 | (Inkay),
+843,칼라마네로 | (Malamar),
+844,거북손손 | (Binacle),
+845,거북손데스 | (Barbaracle),
+846,수레기 | (Skrelp),
+847,드래캄 | (Dragalge),
+848,완철포 | (Clauncher),
+849,블로스터 | (Clawitzer),
+850,목도리키텔 | (Helioptile),
+851,일레도리자드 | (Heliolisk),
+852,티고라스 | (Tyrunt),
+853,견고라스 | (Tyrantrum),
+854,아마루스 | (Amaura),
+855,아마루르가 | (Aurorus),
+856,님피아 | (Sylveon),
+857,루차불 | (Hawlucha),왕의징표석 (King's Rock) 5%
+858,데덴네 | (Dedenne),
+859,멜리시 | (Carbink),
+860,미끄메라 | (Goomy),아름다운 허물 (Shed Shell) 5%
+861,미끄네일 | (Sliggoo),아름다운 허물 (Shed Shell) 5%
+862,미끄네일 | (Sliggoo) | 히스이,아름다운 허물 (Shed Shell) 5%
+863,미끄래곤 | (Goodra),
+864,미끄래곤 | (Goodra) | 히스이,
+865,클레피 | (Klefki),
+866,나목령 | (Phantump),
+867,대로트 | (Trevenant),큰뿌리 (Big Root) 100%
+868,호바귀 | (Pumpkaboo),기적의씨 (Miracle Seed) 100%
+869,펌킨인 | (Gourgeist),기적의씨 (Miracle Seed) 100%
+870,꽁어름 | (Bergmite),
+871,크레베이스 | (Avalugg),
+872,크레베이스 | (Avalugg) | 히스이,
+873,음뱃 | (Noibat),
+874,음번 | (Noivern),
+875,제르네아스 | (Xerneas) | 전설 · Neutral,
+876,제르네아스 | (Xerneas) | 전설 · Active,
+877,이벨타르 | (Yveltal) | 전설,
+878,지가르데 | (Zygarde) | 전설 · Fifty Percent,
+879,지가르데 | (Zygarde) | 전설 · Ten Percent,
+880,디안시 | (Diancie) | 환상,
+881,후파 | (Hoopa) | 환상 · Confined,굴레의항아리 (Prison Bottle) 100%
+882,후파 | (Hoopa) | 환상 · Unbound,
+883,볼케니온 | (Volcanion) | 환상,
+884,나몰빼미 | (Rowlet) | 스타팅,
+885,빼미스로우 | (Dartrix),
+886,모크나이퍼 | (Decidueye),
+887,모크나이퍼 | (Decidueye) | 히스이,
+888,냐오불 | (Litten) | 스타팅,
+889,냐오히트 | (Torracat),
+890,어흥염 | (Incineroar),
+891,누리공 | (Popplio) | 스타팅,
+892,키요공 | (Brionne),
+893,누리레느 | (Primarina),
+894,콕코구리 | (Pikipek),오랭열매 (Oran Berry) 5%
+895,크라파 | (Trumbeak),자뭉열매 (Sitrus Berry) 5%
+896,왕큰부리 | (Toucannon),복분열매 (Rawst Berry) 5%
+897,영구스 | (Yungoos),복슝열매 (Pecha Berry) 5%
+898,형사구스 | (Gumshoos),복슝열매 (Pecha Berry) 5%
+899,턱지충이 | (Grubbin),
+900,전지충이 | (Charjabug),충전지 (Cell Battery) 5%
+901,투구뿌논 | (Vikavolt),
+902,오기지게 | (Crabrawler),배리열매 (Aspear Berry) 5%
+903,모단단게 | (Crabominable),버치열매 (Cheri Berry) 5%
+904,춤추새 | (Oricorio) | Baile,
+905,춤추새 | (Oricorio) | Pompom,
+906,춤추새 | (Oricorio) | Pau,
+907,춤추새 | (Oricorio) | Sensu,
+908,에블리 | (Cutiefly),
+909,에리본 | (Ribombee),
+910,암멍이 | (Rockruff),
+911,루가루암 | (Lycanroc) | Midday,
+912,루가루암 | (Lycanroc) | Midnight,
+913,루가루암 | (Lycanroc) | Dusk,
+914,약어리 | (Wishiwashi) | 단독,
+915,약어리 | (Wishiwashi) | 군집,
+916,시마사리 | (Mareanie),독바늘 (Poison Barb) 5%
+917,더시마사리 | (Toxapex),독바늘 (Poison Barb) 5%
+918,머드나기 | (Mudbray),빛의점토 (Light Clay) 5%
+919,만마드 | (Mudsdale),빛의점토 (Light Clay) 5%
+920,물거미 | (Dewpider),신비의물방울 (Mystic Water) 5%
+921,깨비물거미 | (Araquanid),신비의물방울 (Mystic Water) 5%
+922,짜랑랑 | (Fomantis),기적의씨 (Miracle Seed) 5%
+923,라란티스 | (Lurantis),기적의씨 (Miracle Seed) 5%
+924,자마슈 | (Morelull),큰버섯 (Big Mushroom) 5% · 작은버섯 (Tiny Mushroom) 50%
+925,마셰이드 | (Shiinotic),큰버섯 (Big Mushroom) 5% · 작은버섯 (Tiny Mushroom) 50%
+926,야도뇽 | (Salandit),연막탄 (Smoke Ball) 5%
+927,염뉴트 | (Salazzle),연막탄 (Smoke Ball) 5%
+928,포곰곰 | (Stufful),
+929,이븐곰 | (Bewear),
+930,달콤아 | (Bounsweet),그래스시드 (Grassy Seed) 5%
+931,달무리나 | (Steenee),그래스시드 (Grassy Seed) 5%
+932,달코퀸 | (Tsareena),그래스시드 (Grassy Seed) 50%
+933,큐아링 | (Comfey),미스트시드 (Misty Seed) 5%
+934,하랑우탄 | (Oranguru),
+935,내던숭이 | (Passimian),
+936,꼬시레 | (Wimpod),
+937,갑주무사 | (Golisopod),
+938,모래꿍 | (Sandygast),저주의부적 (Spell Tag) 5%
+939,모래성이당 | (Palossand),저주의부적 (Spell Tag) 5%
+940,해무기 | (Pyukumuku),
+941,타입:널 | (TypeNull) | 전설,
+942,실버디 | (Silvally) | 전설,
+943,실버디 | (Silvally) | 전설 · Grass,
+944,실버디 | (Silvally) | 전설 · Fire,
+945,실버디 | (Silvally) | 전설 · Water,
+946,실버디 | (Silvally) | 전설 · Flying,
+947,실버디 | (Silvally) | 전설 · Bug,
+948,실버디 | (Silvally) | 전설 · Poison,
+949,실버디 | (Silvally) | 전설 · Electric,
+950,실버디 | (Silvally) | 전설 · Psychic,
+951,실버디 | (Silvally) | 전설 · Rock,
+952,실버디 | (Silvally) | 전설 · Ground,
+953,실버디 | (Silvally) | 전설 · Dark,
+954,실버디 | (Silvally) | 전설 · Ghost,
+955,실버디 | (Silvally) | 전설 · Steel,
+956,실버디 | (Silvally) | 전설 · Fighting,
+957,실버디 | (Silvally) | 전설 · 설원,
+958,실버디 | (Silvally) | 전설 · Dragon,
+959,실버디 | (Silvally) | 전설 · Fairy,
+960,메테노 | (Minior) | Meteor,별의조각 (Star Piece) 5%
+961,메테노 | (Minior) | Core,
+962,자말라 | (Komala),
+963,폭거북스 | (Turtonator),목탄 (Charcoal) 5%
+964,토게데마루 | (Togedemaru),일렉트릭시드 (Electric Seed) 5%
+965,따라큐 | (Mimikyu) | Disguised,유루열매 (Chesto Berry) 5%
+966,치갈기 | (Bruxish),예리한이빨 (Razor Fang) 5%
+967,할비롱 | (Drampa),시몬열매 (Persim Berry) 5%
+968,타타륜 | (Dhelmise),
+969,짜랑꼬 | (Jangmo-o),예리한 손톱 (Razor Claw) 5%
+970,짜랑고우 | (Hakamo-o),예리한 손톱 (Razor Claw) 5%
+971,짜랑고우거 | (Kommo-o),예리한 손톱 (Razor Claw) 50%
+972,카푸꼬꼬꼭 | (TapuKoko) | 전설,
+973,카푸나비나 | (TapuLele) | 전설,
+974,카푸브루루 | (TapuBulu) | 전설,
+975,카푸느지느 | (TapuFini) | 전설,
+976,코스모그 | (Cosmog) | 전설,
+977,코스모움 | (Cosmoem) | 전설,
+978,솔가레오 | (Solgaleo) | 전설,
+979,솔가레오 | (Solgaleo) | 전설 · Radiantsun,
+980,루나아라 | (Lunala) | 전설,
+981,루나아라 | (Lunala) | 전설 · Fullmoon,
+982,텅비드 | (Nihilego) | 울트라비스트,
+983,매시붕 | (Buzzwole) | 울트라비스트,
+984,페로코체 | (Pheromosa) | 울트라비스트,
+985,전수목 | (Xurkitree) | 울트라비스트,
+986,철화구야 | (Celesteela) | 울트라비스트,
+987,종이신도 | (Kartana) | 울트라비스트,
+988,악식킹 | (Guzzlord) | 울트라비스트,
+989,네크로즈마 | (Necrozma) | 전설,N-루나라이저 (N-Lunarizer) 50% · N-솔라라이저 (N-Solarizer) 50%
+990,네크로즈마 | (Necrozma) | 전설 · Dusk,
+991,네크로즈마 | (Necrozma) | 전설 · Dawn,
+992,마기아나 | (Magearna) | 환상,
+993,마기아나 | (Magearna) | 환상 · Original Color,
+994,마샤도 | (Marshadow) | 환상,
+995,마샤도 | (Marshadow) | 환상 · Zenith,
+996,베베놈 | (Poipole) | 울트라비스트,
+997,아고용 | (Naganadel) | 울트라비스트,
+998,차곡차곡 | (Stakataka) | 울트라비스트,
+999,두파팡 | (Blacephalon) | 울트라비스트,
+1000,제라오라 | (Zeraora) | 환상,
+1001,멜탄 | (Meltan) | 환상,
+1002,멜메탈 | (Melmetal) | 환상,
+1003,흥나숭 | (Grookey) | 스타팅,
+1004,채키몽 | (Thwackey),
+1005,고릴타 | (Rillaboom),
+1006,염버니 | (Scorbunny) | 스타팅,
+1007,래비풋 | (Raboot),
+1008,에이스번 | (Cinderace),
+1009,울머기 | (Sobble) | 스타팅,
+1010,누겔레온 | (Drizzile),
+1011,인텔리레온 | (Inteleon),
+1012,탐리스 | (Skwovet),오랭열매 (Oran Berry) 5%
+1013,요씽리스 | (Greedent),자뭉열매 (Sitrus Berry) 5%
+1014,파라꼬 | (Rookidee),
+1015,파크로우 | (Corvisquire),
+1016,아머까오 | (Corviknight),금속코트 (Metal Coat) 5%
+1017,두루지벌레 | (Blipbug),
+1018,레돔벌레 | (Dottler),사이코시드 (Psychic Seed) 5%
+1019,이올브 | (Orbeetle),사이코시드 (Psychic Seed) 5%
+1020,훔처우 | (Nickit),
+1021,폭슬라이 | (Thievul),
+1022,꼬모카 | (Gossifleur),
+1023,백솜모카 | (Eldegoss),
+1024,우르 | (Wooloo),
+1025,우르 | (Wooloo) | Shorn,
+1026,배우르 | (Dubwool),
+1027,배우르 | (Dubwool) | Shorn,
+1028,깨물부기 | (Chewtle),
+1029,갈가부기 | (Drednaw),
+1030,멍파치 | (Yamper),
+1031,펄스멍 | (Boltund),
+1032,탄동 | (Rolycoly),딱딱한돌 (Hard Stone) 5%
+1033,탄차곤 | (Carkol),"동굴 암반 / 잔디 출현
+목탄 (Charcoal) 5% · 딱딱한돌 (Hard Stone) 5%
+
+바위깨기 / 일반 스폰 · 지상, 바위깨기 / 일반 스폰 · 지하
+목탄 (Charcoal) 5%"
+1034,석탄산 | (Coalossal),"잔디 출현 · 동굴 암반
+목탄 (Charcoal) 50% · 딱딱한돌 (Hard Stone) 50%
+
+일반 스폰 · 지상
+목탄 (Charcoal) 5%"
+1035,과사삭벌레 | (Applin),"카레 요리 / 잔디 출현 / 일반 스폰 · 나무 위
+달콤한사과 (Sweet Apple) 5% · 새콤한사과 (Tart Apple) 5%
+
+나무에 박치기 / 일반 스폰 · 나무 위, 박치기, 달콤한향기 / 달콤한향기
+달콤한사과 (Sweet Apple) 5% · 꿀맛사과 (Syrupy Apple) 5% · 새콤한사과 (Tart Apple) 5%"
+1036,애프룡 | (Flapple),
+1037,단지래플 | (Appletun),
+1038,모래뱀 | (Silicobra),
+1039,사다이사 | (Sandaconda),
+1040,윽우지 | (Cramorant),
+1041,찌로꼬치 | (Arrokuda),
+1042,꼬치조 | (Barraskewda),
+1043,일레즌 | (Toxel),
+1044,스트린더 | (Toxtricity) | Amped,
+1045,스트린더 | (Toxtricity) | Lowkey,
+1046,태우지네 | (Sizzlipede),
+1047,다태우지네 | (Centiskorch),
+1048,때때무노 | (Clobbopus),럭키펀치 (Lucky Punch) 5%
+1049,케오퍼스 | (Grapploct),검은띠 (Black Belt) 5%
+1050,데인차 | (Sinistea) | Phony,깨진포트 (Cracked Pot) 5%
+1051,데인차 | (Sinistea) | Antique,이빠진포트 (Chipped Pot) 5%
+1052,포트데스 | (Polteageist) | Phony,
+1053,포트데스 | (Polteageist) | Antique,
+1054,몸지브림 | (Hatenna),
+1055,손지브림 | (Hattrem),
+1056,브리무음 | (Hatterene),
+1057,메롱꿍 | (Impidimp),
+1058,쏘겨모 | (Morgrem),
+1059,오롱털 | (Grimmsnarl),
+1060,가로막구리 | (Obstagoon) | 표준,
+1061,나이킹 | (Perrserker) | 표준,선제공격손톱 (Quick Claw) 5%
+1062,산호르곤 | (Cursola) | 표준,가벼운돌 (Float Stone) 5%
+1063,창파나이트 | (Sirfetchd) | 표준,대파 (Leek) 5%
+1064,마임꽁꽁 | (MrRime) | 표준,
+1065,데스판 | (Runerigus) | 표준,저주의부적 (Spell Tag) 5%
+1066,마빌크 | (Milcery),베리사탕공예 (Berry Sweet) 5% · 네잎사탕공예 (Clover Sweet) 5% · 꽃사탕공예 (Flower Sweet) 5% · 하트사탕공예 (Love Sweet) 5% · 리본사탕공예 (Ribbon Sweet) 5% · 스타사탕공예 (Star Sweet) 5% · 딸기사탕공예 (Strawberry Sweet) 5%
+1067,마휘핑 | (Alcremie),
+1068,대여르 | (Falinks),
+1069,찌르성게 | (Pincurchin),
+1070,누니머기 | (Snom),"카레 요리 / 잔디 출현
+은빛가루 (Silver Powder) 5%
+
+나무에 박치기 / 일반 스폰 · 지상, 나무 위, 박치기, 달콤한향기, 탐색/채집 / 달콤한향기
+눈덩이 (Snowball) 5%"
+1071,모스노우 | (Frosmoth),은빛가루 (Silver Powder) 5%
+1072,돌헨진 | (Stonjourner),
+1073,빙큐보 | (Eiscue) | Ice Face,
+1074,에써르 | (Indeedee) | 수컷,오랭열매 (Oran Berry) 50% · 자뭉열매 (Sitrus Berry) 5%
+1075,에써르 | (Indeedee) | 암컷,오랭열매 (Oran Berry) 50% · 자뭉열매 (Sitrus Berry) 5%
+1076,모르페코 | (Morpeko) | Fullbelly,
+1077,모르페코 | (Morpeko) | Hangry,
+1078,끼리동 | (Cufant),느림보꼬리 (Lagging Tail) 5%
+1079,대왕끼리동 | (Copperajah),프로텍터 (Protector) 5%
+1080,파치래곤 | (Dracozolt),
+1081,파치르돈 | (Arctozolt),
+1082,어래곤 | (Dracovish),
+1083,어치르돈 | (Arctovish),
+1084,두랄루돈 | (Duraludon),
+1085,드라꼰 | (Dreepy),
+1086,드래런치 | (Drakloak),
+1087,드래펄트 | (Dragapult),
+1088,자시안 | (Zacian) | 전설 · Hero,녹슨검 (Rusted Sword) 100%
+1089,자마젠타 | (Zamazenta) | 전설 · Hero,녹슨방패 (Rusted Shield) 100%
+1090,무한다이노 | (Eternatus) | 전설,
+1091,치고마 | (Kubfu) | 전설,
+1092,우라오스 | (Urshifu) | 전설 · Singlestrike,
+1093,우라오스 | (Urshifu) | 전설 · Rapidstrike,
+1094,자루도 | (Zarude) | 환상,
+1095,레지에레키 | (Regieleki) | 전설,
+1096,레지드래고 | (Regidrago) | 전설,
+1097,블리자포스 | (Glastrier) | 전설,
+1098,레이스포스 | (Spectrier) | 전설,
+1099,버드렉스 | (Calyrex) | 전설,유대의고삐 (Reins of Unity) 100%
+1100,버드렉스 | (Calyrex) | 전설 · Icerider,
+1101,버드렉스 | (Calyrex) | 전설 · Shadowrider,
+1102,신비록 | (Wyrdeer),
+1103,사마자르 | (Kleavor),검은휘석 (Black Augurite) 5%
+1104,다투곰 | (Ursaluna),피트블록 (Peat Block) 5%
+1105,다투곰 | (Ursaluna) | Bloodmoon,
+1106,대쓰여너 | (Basculegion) | 히스이,
+1107,대쓰여너 | (Basculegion) | 히스이,
+1108,포푸니크 | (Sneasler) | 표준,선제공격손톱 (Quick Claw) 5%
+1109,장침바루 | (Overqwil) | 표준,독바늘 (Poison Barb) 5%
+1110,러브로스 | (Enamorus) | 전설 · Incarnate,
+1111,러브로스 | (Enamorus) | 전설 · Therian,
+1112,냐오하 | (Sprigatito) | 스타팅,
+1113,나로테 | (Floragato),
+1114,마스카나 | (Meowscarada),
+1115,뜨아거 | (Fuecoco) | 스타팅,
+1116,악뜨거 | (Crocalor),
+1117,라우드본 | (Skeledirge),
+1118,꾸왁스 | (Quaxly) | 스타팅,
+1119,아꾸왁 | (Quaxwell),
+1120,웨이니발 | (Quaquaval),
+1121,맛보돈 | (Lechonk),
+1122,퍼퓨돈 | (Oinkologne) | 수컷,
+1123,퍼퓨돈 | (Oinkologne) | 암컷,
+1124,타랜툴라 | (Tarountula),
+1125,트래피더 | (Spidops),
+1126,콩알뚜기 | (Nymble),
+1127,엑스레그 | (Lokix),
+1128,빠모 | (Pawmi),
+1129,빠모트 | (Pawmo),
+1130,빠르모트 | (Pawmot),
+1131,두리쥐 | (Tandemaus),
+1132,파밀리쥐 | (Maushold) | Family Four,
+1133,파밀리쥐 | (Maushold) | Family Three,
+1134,쫀도기 | (Fidough),
+1135,바우첼 | (Dachsbun),
+1136,미니브 | (Smoliv),
+1137,올리뇨 | (Dolliv),
+1138,올리르바 | (Arboliva),
+1139,시비꼬 | (Squawkabilly) | Green,
+1140,시비꼬 | (Squawkabilly) | Blue,
+1141,시비꼬 | (Squawkabilly) | Yellow,
+1142,시비꼬 | (Squawkabilly) | White,
+1143,베베솔트 | (Nacli),
+1144,스태솔트 | (Naclstack),
+1145,콜로솔트 | (Garganacl),
+1146,카르본 | (Charcadet),
+1147,카디나르마 | (Armarouge),
+1148,파라블레이즈 | (Ceruledge),
+1149,빈나두 | (Tadbulb),
+1150,찌리배리 | (Bellibolt),
+1151,찌리비 | (Wattrel),
+1152,찌리비크 | (Kilowattrel),
+1153,오라티프 | (Maschiff),
+1154,마피티프 | (Mabosstiff),
+1155,땃쭈르 | (Shroodle),
+1156,태깅구르 | (Grafaiai),
+1157,그푸리 | (Bramblin),
+1158,공푸리 | (Brambleghast),
+1159,들눈해 | (Toedscool),
+1160,육파리 | (Toedscruel),
+1161,절벼게 | (Klawf),
+1162,캡싸이 | (Capsakid),
+1163,스코빌런 | (Scovillain),
+1164,구르데 | (Rellor),
+1165,베라카스 | (Rabsca),
+1166,하느라기 | (Flittle),
+1167,클레스퍼트라 | (Espathra),
+1168,어리짱 | (Tinkatink),
+1169,벼리짱 | (Tinkatuff),
+1170,두드리짱 | (Tinkaton),
+1171,바다그다 | (Wiglett),
+1172,바닥트리오 | (Wugtrio),
+1173,떨구새 | (Bombirdier),
+1174,맨돌핀 | (Finizen),
+1175,돌핀맨 | (Palafin),
+1176,부르롱 | (Varoom),
+1177,부르르룸 | (Revavroom),
+1178,모토마 | (Cyclizar),
+1179,꿈트렁 | (Orthworm),
+1180,초롱순 | (Glimmet),
+1181,킬라플로르 | (Glimmora),
+1182,망망이 | (Greavard),
+1183,묘두기 | (Houndstone),
+1184,꼬이밍고 | (Flamigo),
+1185,터벅고래 | (Cetoddle),
+1186,우락고래 | (Cetitan),
+1187,가비루사 | (Veluza),
+1188,어써러셔 | (Dondozo),
+1189,싸리용 | (Tatsugiri) | 늘어진 모습,
+1190,싸리용 | (Tatsugiri) | 처진 모습,
+1191,싸리용 | (Tatsugiri) | 뻗은 모습,
+1192,저승갓숭 | (Annihilape),
+1193,토오 | (Clodsire) | 표준,
+1194,키키링 | (Farigiraf),
+1195,노고고치 | (Dudunsparce) | 두 마디,
+1196,노고고치 | (Dudunsparce) | 세 마디,
+1197,대도각참 | (Kingambit),
+1198,위대한엄니 | (GreatTusk),부스트에너지 (Booster Energy) 5%
+1199,우렁찬꼬리 | (ScreamTail),부스트에너지 (Booster Energy) 5%
+1200,사나운버섯 | (BruteBonnet),부스트에너지 (Booster Energy) 5%
+1201,날개치는머리 | (FlutterMane),부스트에너지 (Booster Energy) 5%
+1202,땅을기는날개 | (SlitherWing),부스트에너지 (Booster Energy) 5%
+1203,모래털가죽 | (SandyShocks),부스트에너지 (Booster Energy) 5%
+1204,무쇠바퀴 | (IronTreads),부스트에너지 (Booster Energy) 5%
+1205,무쇠보따리 | (IronBundle),부스트에너지 (Booster Energy) 5%
+1206,무쇠손 | (IronHands),부스트에너지 (Booster Energy) 5%
+1207,무쇠머리 | (IronJugulis),부스트에너지 (Booster Energy) 5%
+1208,무쇠독나방 | (IronMoth),부스트에너지 (Booster Energy) 5%
+1209,무쇠가시 | (IronThorns),부스트에너지 (Booster Energy) 5%
+1210,드니차 | (Frigibax),
+1211,드니꽁 | (Arctibax),
+1212,드닐레이브 | (Baxcalibur),
+1213,모으령 | (Gimmighoul),
+1214,모으령 | (Gimmighoul) | 도보,
+1215,타부자고 | (Gholdengo),
+1216,총지엔 | (Wo-Chien) | 전설,
+1217,파오젠 | (Chien-Pao) | 전설,
+1218,딩루 | (Ting-Lu) | 전설,
+1219,위유이 | (Chi-Yu) | 전설,
+1220,고동치는달 | (RoaringMoon),부스트에너지 (Booster Energy) 5%
+1221,무쇠무인 | (IronValiant),부스트에너지 (Booster Energy) 5%
+1222,코라이돈 | (Koraidon) | 전설,
+1223,미라이돈 | (Miraidon) | 전설,
+1224,굽이치는물결 | (WalkingWake),
+1225,무쇠잎새 | (IronLeaves),부스트에너지 (Booster Energy) 5%
+1226,과미르 | (Dipplin),
+1227,차데스 | (Poltchageist) | Counterfeit,범작찻잔 (Unremarkable Teacup) 5%
+1228,차데스 | (Poltchageist) | Artisan,걸작찻잔 (Masterpiece Teacup) 5%
+1229,그우린차 | (Sinistcha) | Unremarkable,
+1230,그우린차 | (Sinistcha) | Masterpiece,
+1231,조타구 | (Okidogi) | 전설,
+1232,이야후 | (Munkidori) | 전설,
+1233,기로치 | (Fezandipiti) | 전설,
+1234,오거폰 | (Ogerpon) | 전설 · Teal,주춧돌의가면 (Cornerstone Mask) 25% · 화덕의가면 (Hearthflame Mask) 25% · 우물의가면 (Wellspring Mask) 25%
+1235,오거폰 | (Ogerpon) | 전설 · Wellspring,
+1236,오거폰 | (Ogerpon) | 전설 · Hearthflame,
+1237,오거폰 | (Ogerpon) | 전설 · Cornerstone,
+1238,브리두라스 | (Archaludon),
+1239,과미드라 | (Hydrapple),
+1240,꿰뚫는화염 | (GougingFire),
+1241,날뛰는우레 | (RagingBolt),
+1242,무쇠암석 | (IronBoulder),
+1243,무쇠감투 | (IronCrown),
+1244,테라파고스 | (Terapagos) | 전설,
+1245,복숭악동 | (Pecharunt) | 환상,
+1246,초로삐 | (Browt),
+1247,포뭉이 | (Pombon),
+1248,미초리 | (Gecqua),

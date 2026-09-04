@@ -1,4 +1,3 @@
-const SHEET_ID="1KO-SaCxuEKRZCPn8zLfy72le1WJa-os3nj60G-QiDZY";
 const POKE_SPRITES="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites";
 const SHOWDOWN="https://play.pokemonshowdown.com/sprites/gen5";
 const SHOWDOWN_HOME="https://play.pokemonshowdown.com/sprites/home";
@@ -6,13 +5,13 @@ const PIXELMON_FILE="https://pixelmonmod.com/wiki/Special:Redirect/file/";
 
 const ROUTES={
  latest:{title:"Pixelmon 9.4.0 신규 포켓몬",subtitle:"2026년 8월 17일 공개된 Pixelmon 9.4.0에서 추가된 포켓몬과 폼입니다.",renderer:"latest"},
- dex:{title:"픽셀몬 도감",subtitle:"이름·타입·종족값·바이옴·시간·아이템으로 검색합니다.",sheet:"🐴픽셀몬 도감",range:"A6:M1132",headers:1,renderer:"dex"},
- mega:{title:"메가진화",subtitle:"메가진화 포켓몬을 인터넷 공식 아트워크와 함께 확인합니다.",sheet:"🧬픽셀몬 메가 진화",range:"A4:F134",headers:1,renderer:"forms"},
- gmax:{title:"거다이맥스 / 무한다이맥스",subtitle:"거다이맥스 33폼과 무한다이맥스 1폼을 인터넷 이미지로 확인합니다.",sheet:"⏫거다이맥스",range:"A5:F40",headers:1,renderer:"forms"},
- mining:{title:"포켓볼 제작 및 광질 팁",subtitle:"포켓볼 사진·포획률·효과와 광물 추천 좌표를 함께 검색합니다.",sheet:"🔴포켓볼 제작 및 ⛏광질 팁",range:"A1:I109",headers:0,renderer:"mining"},
- items:{title:"편의성 및 특수 아이템",subtitle:"아이템 이미지·제작법·사용법을 검색합니다.",sheet:"✨편의성 및 특수 아이템",range:"A3:H105",headers:1,renderer:"items"},
+ dex:{title:"픽셀몬 도감",subtitle:"이름·타입·종족값·바이옴·시간·아이템으로 검색합니다.",staticKey:"dex",renderer:"dex"},
+ mega:{title:"메가진화",subtitle:"메가진화 포켓몬을 인터넷 공식 아트워크와 함께 확인합니다.",staticKey:"mega",renderer:"forms"},
+ gmax:{title:"거다이맥스 / 무한다이맥스",subtitle:"거다이맥스 33폼과 무한다이맥스 1폼을 인터넷 이미지로 확인합니다.",staticKey:"gmax",renderer:"forms"},
+ mining:{title:"포켓볼 제작 및 광질 팁",subtitle:"포켓볼 사진·포획률·효과와 광물 추천 좌표를 함께 검색합니다.",staticKey:"mining",renderer:"mining"},
+ items:{title:"편의성 및 특수 아이템",subtitle:"아이템 이미지·제작법·사용법을 검색합니다.",staticKey:"items",renderer:"items"},
  recipes:{title:"마인크래프트·픽셀몬 전체 조합법",subtitle:"Minecraft 1.21.1과 Pixelmon 9.4.0의 실제 게임 파일에서 추출한 조합법입니다.",renderer:"recipes"},
- guide:{title:"도감 안내",subtitle:"원본 시트처럼 스폰 시간·확률·조건·바이옴 정보를 보기 좋게 정리했습니다.",sheet:"📌도감 안내(추가 설명)",range:"A1:M80",headers:0,renderer:"guide"}
+ guide:{title:"도감 안내",subtitle:"Pixelmon 9.4.0 스폰 시간·조건·바이옴 정보를 보기 좋게 정리했습니다.",staticKey:"guide",renderer:"guide"}
 };
 
 const BALL_SLUGS={
@@ -207,6 +206,13 @@ function pokemonImageCandidates(raw,no){
  const n=dexNum(no);
  return [...(SPECIAL_DEX_IMAGES[n]||[]),pokemonHomeByName(raw), pokemonOfficial(no), pokemonOfficialFallback(no), baseShowdownFromName(raw)].filter(Boolean);
 }
+function dexExactImageCandidates(p){
+ // For the 1:1 audited dex rows, only use the exact high-res form and then the exact local JAR sprite.
+ // Never fall through to a base-species image for a different form.
+ const exact=[p?.highresImage,p?.image].filter(Boolean);
+ if(exact.length)return [...new Set(exact)];
+ return pokemonImageCandidates(p?.name||"",p?.no||p?.dexId||"");
+}
 function formImageCandidates(raw,no,route){
  return [formImage(raw,no,route), pokemonHomeByName(raw), pokemonOfficial(no), pokemonOfficialFallback(no), baseShowdownFromName(raw)].filter(Boolean);
 }
@@ -254,6 +260,10 @@ function localItemCandidates(name=""){
 
 
 const ITEM_LOCAL_IMAGES=[
+ ["N-루나라이저","images/items/n_lunarizer.png"],
+ ["N-솔라라이저","images/items/n_solarizer.png"],
+ ["Oa10712의 낚시 낚싯대","images/items/oasrod.png"],
+ ["PP 맥스","images/items/pp_max.png"],
  ["오래된 러닝슈즈","images/items/oldrunningboots.png"],
  ["고래왕자물뿌리개","images/items/wailmerpail.png"],
  ["치료기","images/items/healer.png"],
@@ -319,9 +329,9 @@ function manualItemImage(name=""){
  }
  return "";
 }
-function itemImageCandidates(name=""){
+function itemImageCandidates(name="",exactPath=""){
  const clean=normalizeText(name).split("\n")[0].replace(/\*.*$/,"").trim();
- const list=[manualItemImage(name),...localItemCandidates(name)].filter(Boolean);
+ const list=[exactPath,manualItemImage(name),...localItemCandidates(name)].filter(Boolean);
  const ballKey=Object.keys(BALL_SLUGS).find(k=>clean===k||clean.includes(k));
  if(ballKey){
    list.push(itemPokeUrl(BALL_SLUGS[ballKey]));
@@ -335,40 +345,68 @@ function itemImageCandidates(name=""){
  return list.length?list:[wikiFile(`Grid_${clean.replace(/[()/*~]/g,"").trim().replace(/\s+/g,"_")}.png`)];
 }
 
-function rowsFromGviz(res){const cols=(res.table?.cols||[]).map((c,i)=>normalizeText(c.label||c.id||`열 ${i+1}`));const rows=(res.table?.rows||[]).map(r=>(res.table.cols||[]).map((_,i)=>{const c=r.c?.[i];return c?normalizeText(c.f??c.v??""):""}));return{cols,rows}}
-function loadGviz(config){
- const key=`${config.sheet}|${config.range}|${config.headers}`;if(state.cache.has(key))return Promise.resolve(state.cache.get(key));
- return new Promise((resolve,reject)=>{const cb="__gviz_"+Math.random().toString(36).slice(2),s=document.createElement("script");
- const timer=setTimeout(()=>{cleanup();reject(new Error("Google Sheets 응답 시간 초과"))},15000);
- function cleanup(){clearTimeout(timer);try{delete window[cb]}catch{}s.remove()}
- window[cb]=(res)=>{try{if(res?.status==="error")throw new Error(res.errors?.[0]?.detailed_message||"시트 읽기 실패");const p=rowsFromGviz(res);state.cache.set(key,p);cleanup();resolve(p)}catch(e){cleanup();reject(e)}};
- const tqx=`out:json;responseHandler:${cb}`;s.src=`https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?sheet=${encodeURIComponent(config.sheet)}&range=${encodeURIComponent(config.range)}&headers=${config.headers}&tqx=${encodeURIComponent(tqx)}`;
- s.onerror=()=>{cleanup();reject(new Error("Google Sheets에 연결할 수 없습니다."))};document.head.appendChild(s)})
+function loadStaticData(config){
+ const key=config.staticKey||config.renderer;
+ const cacheKey=`static:${key}`;
+ if(state.cache.has(cacheKey))return Promise.resolve(state.cache.get(cacheKey));
+ const source=window.GONGKETMON_STATIC_DATA;
+ const payload=source?.[key];
+ if(!payload)return Promise.reject(new Error(`내장 데이터 "${key}"를 찾을 수 없습니다.`));
+ state.cache.set(cacheKey,payload);
+ return Promise.resolve(payload);
 }
 function setSync(t,type=""){const e=$("#syncStatus");if(!e)return;e.textContent=t;e.className=`sync-status ${type}`.trim()}
 function typeChips(t=""){return normalizeText(t).split("/").filter(Boolean).map(x=>`<span class="type-chip type-${esc(x)}">${esc(x)}</span>`).join("")}
 function headHtml(c,count="",countId=""){return`<div class="section-head"><div><h2>${esc(c.title)}</h2></div>${count?`<div class="result-count"${countId?` id="${esc(countId)}"`:""}>${esc(count)}</div>`:""}</div>`}
 function renderError(c,e){
  const msg=String(e?.message||"알 수 없는 오류");
- const sheetLike=/gviz|sheet|시트|google|network|fetch|load/i.test(msg);
  $("#view").innerHTML=`${headHtml(c)}<div class="error-box">
-   <strong>${sheetLike?"구글 시트 데이터를 불러오지 못했습니다.":"화면을 표시하는 중 오류가 발생했습니다."}</strong>
+   <strong>내장 데이터를 불러오지 못했습니다.</strong>
    <div>${esc(msg)}</div>
-   <div style="margin-top:10px">${sheetLike?"원본 시트가 웹에서 읽기 가능한 상태인지 확인해 주세요.":"새로고침 후에도 반복되면 최신 파일로 교체해 주세요."}</div>
+   <div style="margin-top:10px">site-data.js와 현재 파일들이 모두 함께 업로드되어 있는지 확인해 주세요.</div>
  </div>`;
- setSync(sheetLike?"시트 연결 실패":"화면 오류","error");
+ setSync("데이터 오류","error");
 }
 
 function mapDexRows(rows){
  const base=[];let lastDexId=0;
- for(const r of rows){
+ for(let rowIndex=0;rowIndex<rows.length;rowIndex++){
+  const r=rows[rowIndex];
   const rawNo=rowValue(r,0),name=rowValue(r,2),n=dexNum(rawNo);
   if(n)lastDexId=n;
   if(!name)continue;
-  base.push({no:rawNo,dexId:n||lastDexId,name,type:rowValue(r,3),stat:rowValue(r,4),biome:rowValue(r,5),time:rowValue(r,6),condition:rowValue(r,7),other:rowValue(r,8),evo:rowValue(r,9),drop:rowValue(r,10),held:rowValue(r,11),mount:rowValue(r,12)});
+  const parsedSpawn=parseSpawnCondition(rowValue(r,7));
+  base.push({
+   no:rawNo,
+   dexId:n||lastDexId,
+   name,
+   type:rowValue(r,3),
+   stat:rowValue(r,4),
+   biome:(window.GONGKETMON_STATIC_DATA?.naturalBiomeSummaryExact?.[rowIndex]??rowValue(r,5)),
+   time:(window.GONGKETMON_STATIC_DATA?.naturalTimeSummaryExact?.[rowIndex]??rowValue(r,6)),
+   condition:rowValue(r,7),
+   naturalSpawn:(window.GONGKETMON_STATIC_DATA?.naturalSpawnExact?.[rowIndex]||parsedSpawn.natural),
+   specialSpawn:parsedSpawn.special,
+   specialSpawnHelp:parsedSpawn.help,
+   other:rowValue(r,8),
+   evo:rowValue(r,9),
+   drop:(window.GONGKETMON_STATIC_DATA?.killDropsExact?.[rowIndex]||rowValue(r,10)||"없음"),
+   held:(window.GONGKETMON_STATIC_DATA?.caughtHeldItemsExact?.[rowIndex]||rowValue(r,11)||"없음"),
+   mount:rowValue(r,12),
+   image:(window.GONGKETMON_STATIC_DATA?.dexImageExact?.[rowIndex]||""),
+   highresImage:(window.GONGKETMON_STATIC_DATA?.dexHighresExact?.[rowIndex]||""),
+   exactForm:(window.GONGKETMON_STATIC_DATA?.dexFormExact?.[rowIndex]||"")
+  });
  }
  const nums=new Set(base.map(x=>x.dexId).filter(Boolean));
- for(const p of LATEST_940_SPECIES){const n=dexNum(p.no);if(!nums.has(n)){base.push({...p,dexId:n,drop:p.drop||"",held:p.held||"",mount:p.mount||""});nums.add(n)}}
+ for(const p of LATEST_940_SPECIES){
+  const n=dexNum(p.no);
+  if(!nums.has(n)){
+   const parsedSpawn=parseSpawnCondition(p.condition||"");
+   base.push({...p,dexId:n,drop:p.drop||"",held:p.held||"",mount:p.mount||"",naturalSpawn:parsedSpawn.natural,specialSpawn:parsedSpawn.special,specialSpawnHelp:parsedSpawn.help});
+   nums.add(n)
+  }
+ }
  return base;
 }
 function dexSpeciesCount(rows){return new Set(rows.map(x=>x.dexId||dexNum(x.no)).filter(Boolean)).size}
@@ -380,11 +418,11 @@ function setHeroCounts(){
  if(e)e.textContent=Number(state.counts.eternamax||0).toLocaleString("ko-KR");
 }
 async function updateHeroCounts(){
- state.counts.dex=1028;
- // 메가/거다이 수는 업로드된 Pixelmon 실제 리소스 폼을 기준으로 고정한다.
- state.counts.mega=ARCHIVE_FORM_COUNTS.mega;
- state.counts.gmax=ARCHIVE_FORM_COUNTS.gmax;
- state.counts.eternamax=ARCHIVE_FORM_COUNTS.eternamax;
+ const counts=window.GONGKETMON_STATIC_DATA?.counts||{};
+ state.counts.dex=Number(counts.dexSpecies||1028);
+ state.counts.mega=Number(counts.mega||ARCHIVE_FORM_COUNTS.mega);
+ state.counts.gmax=Number(counts.gmax||ARCHIVE_FORM_COUNTS.gmax);
+ state.counts.eternamax=Number(counts.eternamax||ARCHIVE_FORM_COUNTS.eternamax);
  setHeroCounts();
 }
 function renderDexFilters(){return`<div class="filters panel">
@@ -394,7 +432,7 @@ function renderDexFilters(){return`<div class="filters panel">
  <select id="timeFilter" class="select"><option value="">모든 시간</option><option>낮</option><option>밤</option><option>아침</option><option>오후</option><option>일출</option><option>일몰</option><option>자정</option><option>언제든</option></select>
  <select id="mountFilter" class="select"><option value="">모든 탈것</option><option>지상</option><option>공중</option><option>수중</option></select></div>
  <div class="quick-filters"><button class="chip-btn active" data-quick="">전체</button><button class="chip-btn" data-quick="스타팅">스타팅</button><button class="chip-btn" data-quick="전설">전설</button><button class="chip-btn" data-quick="환상">환상</button><button class="chip-btn" data-quick="9.4.0 신규">🆕 9.4.0 신규</button></div>`}
-function dexCard(p,index){const n=splitPokemonName(p.name);return`<article class="pokemon-card" data-index="${index}" tabindex="0"><div class="card-top"><span class="dex-no">#${esc(p.dexId||p.no||"—")}</span><span class="stat-pill">BST ${esc(p.stat||"—")}</span></div><div class="art-wrap">${imgTag(pokemonImageCandidates(p.name,p.no),n.ko,"pixel-img")}</div><div class="card-body"><h3>${esc(n.ko)}</h3><div class="en-name">${esc(n.en)}</div>${n.tags?`<div class="tagline">${esc(n.tags)}</div>`:""}<div class="type-row">${typeChips(p.type)}</div></div></article>`}
+function dexCard(p,index){const n=splitPokemonName(p.name);return`<article class="pokemon-card" data-index="${index}" tabindex="0"><div class="card-top"><span class="dex-no">#${esc(p.dexId||p.no||"—")}</span><span class="stat-pill">BST ${esc(p.stat||"—")}</span></div><div class="art-wrap">${imgTag(dexExactImageCandidates(p),n.ko,"pixel-img")}</div><div class="card-body"><h3>${esc(n.ko)}</h3><div class="en-name">${esc(n.en)}</div>${n.tags?`<div class="tagline">${esc(n.tags)}</div>`:""}<div class="type-row">${typeChips(p.type)}</div></div></article>`}
 function filterDex(){
  const q=normalizeText($("#q")?.value).toLowerCase(),type=rowValue([$("#typeFilter")?.value],0),min=Number($("#minStat")?.value||0),time=normalizeText($("#timeFilter")?.value),mount=normalizeText($("#mountFilter")?.value),quick=state.quick;
  const f=state.dexRows.filter(p=>{
@@ -406,8 +444,116 @@ function filterDex(){
  const rc=$("#resultCount");if(rc){const species=dexSpeciesCount(f);rc.textContent=`${species.toLocaleString("ko-KR")}마리 · 폼 포함 ${f.length.toLocaleString("ko-KR")}개 항목`}$("#dexGrid").innerHTML=f.length?f.map(p=>dexCard(p,state.dexRows.indexOf(p))).join(""):`<div class="empty" style="grid-column:1/-1">조건에 맞는 포켓몬이 없습니다.</div>`;bindDexCards()
 }
 function bindDexCards(){$$(".pokemon-card").forEach(c=>{const o=()=>openPokemonDetail(state.dexRows[+c.dataset.index]);c.addEventListener("click",o);c.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();o()}})})}
-function openPokemonDetail(p){if(!p)return;const n=splitPokemonName(p.name);const fields=[["타입",p.type],["종족값",p.stat],["스폰 바이옴",p.biome],["스폰 시간",p.time],["스폰 조건",p.condition],["그 외 / 특수 스폰",p.other],["진화 정보",p.evo],["드랍 아이템",p.drop],["지닌 아이템",p.held],["탈것",p.mount]];
- $("#dialogBody").innerHTML=`<div class="detail-head"><div>${imgTag(pokemonImageCandidates(p.name,p.no),n.ko,"pixel-img")}</div><div><div class="number">NO. ${esc(p.dexId||p.no||"—")}</div><h2>${esc(n.ko)}</h2><div class="en-name">${esc(n.en)}</div>${n.tags?`<div class="tagline">${esc(n.tags)}</div>`:""}<div class="type-row">${typeChips(p.type)}</div></div></div><div class="detail-content"><div class="detail-grid">${fields.filter(([,v])=>v).map(([k,v])=>`<div class="detail-item ${["스폰 바이옴","그 외 / 특수 스폰","진화 정보"].includes(k)?"wide":""}"><strong>${esc(k)}</strong><div>${esc(v)}</div></div>`).join("")}</div></div>`;openPokemonDialog()}
+
+const NATURAL_SPAWN_TOKENS={
+ "지상":"지상","잔디":"잔디","공중":"공중","지하":"지하","수중":"수중","해저":"해저","Tree Top":"나무 위","Indoors":"실내","Manmade":"인공 구조물 주변","Cave Rock":"동굴 암반","Underground Water":"지하 물속","Surface Water":"수면","Lava Floor":"용암 바닥","Underground Lava":"지하 용암","Surface Lava":"용암 표면","Liquid Floor":"액체 바닥"
+};
+const SPECIAL_SPAWN_TOKENS={
+ "카레":{label:"🍛 카레 요리",helpKey:"curry"},"Curry":{label:"🍛 카레 요리",helpKey:"curry"},"Curry Sweet":{label:"🍛 카레 요리(달콤)",helpKey:"curry"},"Curry Bitter":{label:"🍛 카레 요리(쓴맛)",helpKey:"curry"},"Curry Dry":{label:"🍛 카레 요리(드라이)",helpKey:"curry"},"Curry Sour":{label:"🍛 카레 요리(신맛)",helpKey:"curry"},"Curry Spicy":{label:"🍛 카레 요리(매운맛)",helpKey:"curry"},
+ "박치기":{label:"🌳 나무에 박치기",helpKey:"headbutt"},"Headbutt":{label:"🌳 나무에 박치기",helpKey:"headbutt"},"Sweet Scent":{label:"🌸 달콤한향기",helpKey:"sweetscent"},"Forage":{label:"🔍 탐색/채집",helpKey:"forage"},"Rock Smash":{label:"⛏ 바위깨기",helpKey:"rocksmash"},
+ "Old Rod":{label:"🎣 낡은 낚싯대",helpKey:"oldrod"},"Good Rod":{label:"🎣 좋은 낚싯대",helpKey:"goodrod"},"Super Rod":{label:"🎣 대단한 낚싯대",helpKey:"superrod"},"Oas Rod":{label:"🎣 OA 낚싯대",helpKey:"oasrod"},"Old Rod Lava":{label:"🎣 용암 낚시(낡은 낚싯대)",helpKey:"lavafishing"},"Good Rod Lava":{label:"🎣 용암 낚시(좋은 낚싯대)",helpKey:"lavafishing"},"Super Rod Lava":{label:"🎣 용암 낚시(대단한 낚싯대)",helpKey:"lavafishing"}
+};
+const SPECIAL_SPAWN_HELP={
+ curry:"🍛 카레 요리: 카레를 만들었을 때 냄새에 이끌려 나타나는 스폰입니다.",
+ headbutt:"🌳 나무에 박치기: 박치기(Headbutt) 외부기술을 나무에 사용했을 때 출현합니다.",
+ sweetscent:"🌸 달콤한향기: Sweet Scent 외부기술을 사용했을 때 출현합니다.",
+ forage:"🔍 탐색/채집: 포켓몬의 탐색(Forage) 기능 사용 시 출현합니다.",
+ rocksmash:"⛏ 바위깨기: Rock Smash 외부기술로 바위를 깼을 때 출현합니다.",
+ oldrod:"🎣 낡은 낚싯대: Old Rod로 낚시할 때 출현합니다.",
+ goodrod:"🎣 좋은 낚싯대: Good Rod로 낚시할 때 출현합니다.",
+ superrod:"🎣 대단한 낚싯대: Super Rod로 낚시할 때 출현합니다.",
+ oasrod:"🎣 OA 낚싯대: OA 전용 낚싯대로 낚시할 때 출현합니다.",
+ lavafishing:"🔥 용암 낚시: 용암에서 전용 낚시 방식으로 출현합니다."
+};
+function classifySpawnToken(token=""){
+ const t=normalizeText(token);
+ if(SPECIAL_SPAWN_TOKENS[t])return{kind:"special",label:SPECIAL_SPAWN_TOKENS[t].label,helpKey:SPECIAL_SPAWN_TOKENS[t].helpKey};
+ if(NATURAL_SPAWN_TOKENS[t])return{kind:"natural",label:NATURAL_SPAWN_TOKENS[t]};
+ return{kind:"natural",label:t};
+}
+function formatSpawnLine(labels,rest=""){return`${labels.join(", ")}${rest?` · ${rest}`:""}`}
+function parseSpawnCondition(raw=""){
+ const natural=[],special=[];const helpKeys=[];
+ normalizeText(raw).split("\n").map(x=>x.trim()).filter(Boolean).forEach(line=>{
+  if(!line.startsWith("위치:")){natural.push(line);return;}
+  const content=line.replace(/^위치:\s*/,"");
+  const parts=content.split("·").map(x=>x.trim()).filter(Boolean);
+  const tokenPart=parts.shift()||"";
+  const rest=parts.join(" · ");
+  const naturalTokens=[],specialTokens=[];
+  tokenPart.split(",").map(x=>x.trim()).filter(Boolean).forEach(token=>{
+   const info=classifySpawnToken(token);
+   if(info.kind==="special"){
+    specialTokens.push(info.label);
+    if(info.helpKey&&!helpKeys.includes(info.helpKey))helpKeys.push(info.helpKey);
+   }else naturalTokens.push(info.label);
+  });
+  if(naturalTokens.length)natural.push(formatSpawnLine(naturalTokens,rest));
+  if(specialTokens.length)special.push(formatSpawnLine(specialTokens,rest));
+ });
+ return{natural:uniqTexts(natural).join("\n"),special:uniqTexts(special).join("\n"),help:helpKeys.map(k=>SPECIAL_SPAWN_HELP[k]).filter(Boolean).join("\n")};
+}
+function renderBiomeSummary(raw=""){
+ const biomes=normalizeText(raw).split("·").map(x=>x.trim()).filter(Boolean);
+ if(!biomes.length)return esc(raw||"-");
+ return `<div class="biome-chip-list">${biomes.map(b=>`<span class="biome-chip">${esc(b)}</span>`).join("")}</div>`;
+}
+function naturalSpawnIcon(label=""){
+ const k=label.trim();
+ if(k.includes("시간"))return"🕒";
+ if(k.includes("날씨"))return"☀️";
+ if(k.includes("바이옴"))return"🌍";
+ if(k.includes("구조물"))return"🏛️";
+ if(k.includes("Y"))return"↕️";
+ if(k.includes("빛"))return"💡";
+ if(k.includes("블록"))return"🧱";
+ if(k.includes("달"))return"🌙";
+ if(k.includes("현실 시간"))return"🗓️";
+ return"•";
+}
+function renderNaturalSpawn(raw=""){
+ const lines=normalizeText(raw).split("\n").map(x=>x.trim()).filter(Boolean);
+ if(!lines.length)return `<div class="spawn-empty">자연 스폰 정보 없음</div>`;
+ if(lines.length===1&&lines[0].includes("스폰 없음"))return `<div class="spawn-empty">${esc(lines[0])}</div>`;
+ const first=lines.shift()||"";
+ const m=first.match(/^(.*?)(?:\s*·\s*레벨\s*(.+))?$/);
+ const location=(m?.[1]||first).trim();
+ const level=(m?.[2]||"").trim();
+ const conds=lines.map(line=>line.replace(/^•\s*/,"")).filter(Boolean).map(line=>{
+   const fields=[];
+   const parts=line.split(" · ").map(x=>x.trim()).filter(Boolean);
+   for(const part of parts){
+     const pos=part.indexOf(":");
+     if(pos>0)fields.push({label:part.slice(0,pos).trim(),value:part.slice(pos+1).trim()});
+     else fields.push({label:"조건",value:part});
+   }
+   return fields;
+ });
+ return `<div class="natural-spawn-box">
+   <div class="spawn-overview">
+     <span class="spawn-location">📍 ${esc(location||"위치 정보 없음")}</span>
+     ${level?`<span class="spawn-level">Lv. ${esc(level)}</span>`:""}
+   </div>
+   ${conds.length?`<div class="spawn-condition-list">${conds.map((fields,i)=>{
+      const biomeField=fields.find(f=>f.label.includes("바이옴"));
+      const otherFields=fields.filter(f=>f!==biomeField);
+      return `<article class="spawn-condition-card">
+        <div class="spawn-condition-head"><span>조건 ${i+1}</span></div>
+        ${otherFields.length?`<div class="spawn-meta-list">${otherFields.map(f=>`<div class="spawn-meta-row"><span class="spawn-meta-label">${naturalSpawnIcon(f.label)} ${esc(f.label)}</span><b>${esc(f.value)}</b></div>`).join("")}</div>`:""}
+        ${biomeField?`<div class="spawn-biome-block"><div class="spawn-meta-label">🌍 ${esc(biomeField.label)}</div><div class="spawn-biome-chips">${biomeField.value.split(",").map(x=>x.trim()).filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join("")}</div></div>`:""}
+      </article>`;
+   }).join("")}</div>`:""}
+ </div>`;
+}
+function renderDetailField(k,v){
+ const wide=["자연 스폰 바이옴","자연 스폰","특수 출현","특수 출현 설명","그 외 / 희귀도","진화 정보"].includes(k);
+ let body=esc(v);
+ if(k==="자연 스폰 바이옴")body=renderBiomeSummary(v);
+ if(k==="자연 스폰")body=renderNaturalSpawn(v);
+ return `<div class="detail-item ${wide?"wide":""} ${k==="자연 스폰"?"spawn-detail-item":""}"><strong>${esc(k)}</strong><div>${body}</div></div>`;
+}
+function openPokemonDetail(p){if(!p)return;const n=splitPokemonName(p.name);const fields=[["타입",p.type],["종족값",p.stat],["자연 스폰 바이옴",p.biome],["자연 스폰 시간",p.time],["자연 스폰",p.naturalSpawn||p.condition],["특수 출현",p.specialSpawn],["특수 출현 설명",p.specialSpawnHelp],["그 외 / 희귀도",p.other],["진화 정보",p.evo],["처치 시 드랍 아이템",p.drop],["포획 시 지닌 아이템",p.held],["탈것",p.mount]];
+ $("#dialogBody").innerHTML=`<div class="detail-head"><div>${imgTag(dexExactImageCandidates(p),n.ko,"pixel-img")}</div><div><div class="number">NO. ${esc(p.dexId||p.no||"—")}</div><h2>${esc(n.ko)}</h2><div class="en-name">${esc(n.en)}</div>${n.tags?`<div class="tagline">${esc(n.tags)}</div>`:""}<div class="type-row">${typeChips(p.type)}</div></div></div><div class="detail-content"><div class="detail-grid">${fields.filter(([,v])=>v).map(([k,v])=>renderDetailField(k,v)).join("")}</div></div>`;openPokemonDialog()}
 
 function openPokemonDialog(){
  const dlg=$("#detailDialog"),back=$("#detailBackdrop");
@@ -516,11 +662,11 @@ function miningBallRows(rows,startText,endText){
  return out;
 }
 function miningMineralCard(x){return `<article class="mining-mineral-card"><div class="mining-mineral-head"><span class="mining-ore-dot"></span><h3>${esc(x.name)}</h3></div><div class="mining-mineral-stats"><div><strong>분포 범위 (Y)</strong><span>${esc(x.range||"-")}</span></div><div><strong>추천 좌표 (Y)</strong><span>${esc(x.recommended||"-")}</span></div></div>${x.note?`<div class="mining-mineral-note"><strong>비고</strong><span>${esc(x.note)}</span></div>`:""}${x.extra?`<div class="mining-mineral-tip">${esc(x.extra)}</div>`:""}</article>`}
-function miningBallCard(x,kind="craft"){const candidates=itemImageCandidates(x.name);return `<article class="mining-ball-card ${kind}"><div class="mining-ball-art">${imgTag(candidates,x.name,"pixel-item")}</div><div class="mining-ball-main"><div class="mining-ball-title"><h3>${esc(x.name)}</h3><span>${kind==="craft"?"제작 가능":"제작 불가"}</span></div><div class="mining-ball-meta">${x.base?`<div><strong>베이스</strong><span>${esc(x.base)}</span></div>`:""}${x.rate?`<div><strong>포획률</strong><span>${esc(x.rate)}</span></div>`:""}</div>${x.desc?`<p>${esc(x.desc)}</p>`:""}</div></article>`}
+function miningBallCard(x,kind="craft"){const candidates=itemImageCandidates(x.name);return `<article class="mining-ball-card ${kind}"><div class="mining-ball-art">${imgTag(candidates,x.name,"pixel-item")}</div><div class="mining-ball-main"><div class="mining-ball-title"><h3>${esc(x.name)}</h3><span>${kind==="craft"?"제작 가능":"제작 불가"}</span></div><div class="mining-ball-meta">${x.base?`<div><strong>몬스터볼 대비</strong><span>${esc(x.base)}</span></div>`:""}${x.rate?`<div><strong>적용 조건</strong><span>${esc(x.rate)}</span></div>`:""}</div>${x.desc?`<p>${esc(x.desc)}</p>`:""}</div></article>`}
 function renderMining(c,p){
  const all=miningCleanRows(p.rows),summary=miningSummary(all),minerals=miningMinerals(all),recipe=miningRecipeInfo(all),craft=miningBallRows(all,"▼ 제작 가능한 뚜껑 조합법","▼ 제작 불가능한 볼"),unavailable=miningBallRows(all,"▼ 제작 불가능한 볼","");
  const totalBalls=craft.length+unavailable.length;
- $("#view").innerHTML=`${headHtml(c,totalBalls+"종 볼")}<div class="filters panel mining-search"><input id="miningQ" class="input" placeholder="광물·Y좌표·포켓볼 이름·포획률 검색…"></div><div id="miningContent" class="mining-modern"></div>`;
+ $("#view").innerHTML=`${headHtml(c,totalBalls+"종 볼")}<div class="filters panel mining-search"><input id="miningQ" class="input" placeholder="광물·Y좌표·포켓볼 이름·포획 보정 검색…"></div><div id="miningContent" class="mining-modern"></div>`;
  const draw=()=>{
   const q=normalizeText($("#miningQ").value).toLowerCase();
   const match=x=>!q||Object.values(x).join(" ").toLowerCase().includes(q);
@@ -599,8 +745,8 @@ function renderRecipes(c){
  applyPending("#recipeQ",filter);filter();
 }
 
-function renderItems(c,p){const rows=p.rows.filter(r=>r.some(Boolean));$("#view").innerHTML=`${headHtml(c)}<div class="filters panel" style="grid-template-columns:1fr"><input id="itemQ" class="input" placeholder="아이템 이름·재료·설명 검색…"></div><div id="itemList" class="info-list"></div>`;
- const draw=()=>{const q=normalizeText($("#itemQ").value).toLowerCase();const a=rows.map(r=>({name:rowValue(r,0),recipe:[1,2,3,4,5,6].map(i=>rowValue(r,i)).filter(Boolean).join("\n"),desc:rowValue(r,7)})).filter(x=>x.name&&(!q||Object.values(x).join(" ").toLowerCase().includes(q)));$("#itemList").innerHTML=a.map(x=>`<article class="info-row"><div class="item-art">${imgTag(itemImageCandidates(x.name),x.name,"pixel-item")}</div><h3>${esc(x.name)}</h3><div class="info-values">${x.recipe?`<div class="info-cell"><strong>제작 / 획득</strong><span>${esc(x.recipe)}</span></div>`:""}${x.desc?`<div class="info-cell"><strong>설명</strong><span>${esc(x.desc)}</span></div>`:""}</div></article>`).join("")||`<div class="empty">검색 결과가 없습니다.</div>`};
+function renderItems(c,p){const imageMap=window.GONGKETMON_ITEM_IMAGE_MAP||[];const rows=p.rows.map((r,sourceIndex)=>({r,sourceIndex})).filter(x=>x.r.some(Boolean));$("#view").innerHTML=`${headHtml(c,rows.length.toLocaleString("ko-KR")+"개 아이템")}<div class="filters panel" style="grid-template-columns:1fr"><input id="itemQ" class="input" placeholder="아이템 이름·재료·설명 검색…"></div><div id="itemList" class="info-list"></div>`;
+ const draw=()=>{const q=normalizeText($("#itemQ").value).toLowerCase();const a=rows.map(({r,sourceIndex})=>({sourceIndex,name:rowValue(r,0),recipe:[1,2,3,4,5,6].map(i=>rowValue(r,i)).filter(Boolean).join("\n"),desc:rowValue(r,7),image:imageMap[sourceIndex]?.path||""})).filter(x=>x.name&&(!q||Object.values(x).join(" ").toLowerCase().includes(q)));$("#itemList").innerHTML=a.map(x=>`<article class="info-row"><div class="item-art">${imgTag(itemImageCandidates(x.name,x.image),x.name,"pixel-item")}</div><h3>${esc(x.name)}</h3><div class="info-values">${x.recipe?`<div class="info-cell"><strong>제작 / 획득</strong><span>${esc(x.recipe)}</span></div>`:""}${x.desc?`<div class="info-cell"><strong>설명</strong><span>${esc(x.desc)}</span></div>`:""}</div></article>`).join("")||`<div class="empty">검색 결과가 없습니다.</div>`};
  $("#itemQ").addEventListener("input",draw);applyPending("#itemQ",draw);draw()}
 
 function docRows(rows){
@@ -740,8 +886,8 @@ async function renderRoute(route){
  $$("#mainNav a").forEach(a=>a.classList.toggle("active",a.dataset.route===state.route));
  if(c.renderer==="latest"){setSync("Pixelmon 9.4.0 데이터","ok");renderLatest(c);return}
  if(c.renderer==="recipes"){const total=window.GONGKETMON_RECIPES?.count||0;setSync(`${total.toLocaleString()}개 조합 데이터`,"ok");renderRecipes(c);return}
- $("#view").innerHTML=`${headHtml(c)}<div class="loading">구글 시트에서 최신 데이터를 불러오는 중입니다.</div>`;setSync("시트 동기화 중…");
- try{const p=await loadGviz(c);setSync("시트 실시간 연동","ok");if(c.renderer==="dex")renderDex(c,p);else if(c.renderer==="forms")renderForms(c,p);else if(c.renderer==="mining")renderMining(c,p);else if(c.renderer==="items")renderItems(c,p);else if(c.renderer==="guide")renderGuide(c,p);else renderDocument(c,p)}catch(e){console.error(e);renderError(c,e)}
+ $("#view").innerHTML=`${headHtml(c)}<div class="loading">사이트 내장 데이터를 불러오는 중입니다.</div>`;setSync("내장 데이터 로딩…");
+ try{const p=await loadStaticData(c);setSync("내장 데이터","ok");if(c.renderer==="dex")renderDex(c,p);else if(c.renderer==="forms")renderForms(c,p);else if(c.renderer==="mining")renderMining(c,p);else if(c.renderer==="items")renderItems(c,p);else if(c.renderer==="guide")renderGuide(c,p);else renderDocument(c,p)}catch(e){console.error(e);renderError(c,e)}
 }
 const getRoute=()=>location.hash.replace(/^#/,"")||"dex";
 
@@ -757,11 +903,11 @@ async function buildGlobalIndex(){
     (window.GONGKETMON_RECIPES?.recipes||[]).forEach(x=>entries.push({route,title:x.output.name,sub:[x.method,x.group,x.source==="minecraft"?"마인크래프트":"픽셀몬"].join(" · "),query:x.output.name,img:x.output.icon?[x.output.icon]:[],text:x.search}));
     continue;
    }
-   const p=await loadGviz(c);
-   if(route==="dex")mapDexRows(p.rows).forEach(x=>{const n=splitPokemonName(x.name);entries.push({route,title:n.ko,sub:[n.en,x.type,x.biome,x.drop].filter(Boolean).join(" · "),query:n.ko,img:pokemonImageCandidates(x.name,x.no),text:Object.values(x).join(" ")})});
+   const p=await loadStaticData(c);
+   if(route==="dex")mapDexRows(p.rows).forEach(x=>{const n=splitPokemonName(x.name);entries.push({route,title:n.ko,sub:[n.en,x.type,x.biome,x.drop].filter(Boolean).join(" · "),query:n.ko,img:dexExactImageCandidates(x),text:Object.values(x).join(" ")})});
    else if(["mega","gmax"].includes(route)){let no="";p.rows.filter(r=>rowValue(r,2)).forEach(r=>{if(rowValue(r,0))no=rowValue(r,0);const name=rowValue(r,2),n=splitPokemonName(name);entries.push({route,title:n.ko,sub:[n.en,rowValue(r,3),rowValue(r,5)].filter(Boolean).join(" · "),query:n.ko,img:formImageCandidates(name,no,route),text:r.join(" ")})})}
    else if(route==="mining"){extractBalls(p.rows).forEach(x=>entries.push({route,title:x.name,sub:[x.rate,x.desc].filter(Boolean).join(" · "),query:x.name,img:itemImageCandidates(x.name),text:Object.values(x).join(" ")}))}
-   else if(route==="items"){p.rows.filter(r=>rowValue(r,0)).forEach(r=>{const name=rowValue(r,0);entries.push({route,title:name.split("\n")[0],sub:[rowValue(r,4),rowValue(r,7)].filter(Boolean).join(" · "),query:name.split("\n")[0],img:itemImageCandidates(name),text:r.join(" ")})})}
+   else if(route==="items"){const imageMap=window.GONGKETMON_ITEM_IMAGE_MAP||[];p.rows.map((r,sourceIndex)=>({r,sourceIndex})).filter(x=>rowValue(x.r,0)).forEach(({r,sourceIndex})=>{const name=rowValue(r,0);const exactPath=imageMap[sourceIndex]?.path||"";entries.push({route,title:name.split("\n")[0],sub:[rowValue(r,4),rowValue(r,7)].filter(Boolean).join(" · "),query:name.split("\n")[0],img:itemImageCandidates(name,exactPath),text:r.join(" ")})})}
   }
   state.globalIndex=entries;return entries
  }finally{state.globalBuilding=false}

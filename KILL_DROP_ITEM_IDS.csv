@@ -1,0 +1,629 @@
+﻿registry_id,component_variant,korean_name,english_name
+minecraft:acacia_leaves,,아카시아나무 잎,Acacia Leaves
+minecraft:acacia_log,,아카시아나무 원목,Acacia Log
+minecraft:acacia_sapling,,아카시아나무 묘목,Acacia Sapling
+minecraft:allium,,알리움,Allium
+minecraft:amethyst_shard,,자수정 조각,Amethyst Shard
+minecraft:andesite,,안산암,Andesite
+minecraft:angler_pottery_sherd,,낚시꾼 도자기 조각,Angler Pottery Sherd
+minecraft:apple,,사과,Apple
+minecraft:archer_pottery_sherd,,궁수 도자기 조각,Archer Pottery Sherd
+minecraft:armadillo_scute,,아르마딜로 인갑,Armadillo Scute
+minecraft:arms_up_pottery_sherd,,만세 도자기 조각,Arms Up Pottery Sherd
+minecraft:arrow,,화살,Arrow
+minecraft:azure_bluet,,선애기별꽃,Azure Bluet
+minecraft:bamboo,,대나무,Bamboo
+minecraft:basalt,,현무암,Basalt
+minecraft:beef,,익히지 않은 소고기,Raw Beef
+minecraft:beetroot,,비트,Beetroot
+minecraft:beetroot_seeds,,비트 씨앗,Beetroot Seeds
+minecraft:bell,,종,Bell
+minecraft:big_dripleaf,,큰 흘림잎,Big Dripleaf
+minecraft:birch_leaves,,자작나무 잎,Birch Leaves
+minecraft:black_dye,,검은색 염료,Black Dye
+minecraft:black_terracotta,,검은색 테라코타,Black Terracotta
+minecraft:black_wool,,검은색 양털,Black Wool
+minecraft:blackstone,,흑암,Blackstone
+minecraft:blade_pottery_sherd,,칼날 도자기 조각,Blade Pottery Sherd
+minecraft:blaze_powder,,블레이즈 가루,Blaze Powder
+minecraft:blaze_rod,,블레이즈 막대기,Blaze Rod
+minecraft:blue_dye,,파란색 염료,Blue Dye
+minecraft:blue_ice,,푸른얼음,Blue Ice
+minecraft:blue_orchid,,파란색 난초,Blue Orchid
+minecraft:blue_wool,,파란색 양털,Blue Wool
+minecraft:bone,,뼈다귀,Bone
+minecraft:bone_block,,뼈 블록,Bone Block
+minecraft:bone_meal,,뼛가루,Bone Meal
+minecraft:book,,책,Book
+minecraft:brain_coral,,뇌 산호,Brain Coral
+minecraft:brain_coral_fan,,뇌 산호 부채,Brain Coral Fan
+minecraft:bread,,빵,Bread
+minecraft:breeze_rod,,브리즈 막대기,Breeze Rod
+minecraft:brewer_pottery_sherd,,양조가 도자기 조각,Brewer Pottery Sherd
+minecraft:brick,,벽돌,Brick
+minecraft:brown_dye,,갈색 염료,Brown Dye
+minecraft:brown_mushroom,,갈색 버섯,Brown Mushroom
+minecraft:brown_mushroom_block,,갈색 버섯 블록,Brown Mushroom Block
+minecraft:brown_wool,,갈색 양털,Brown Wool
+minecraft:brush,,솔,Brush
+minecraft:bubble_coral,,거품 산호,Bubble Coral
+minecraft:bundle,,꾸러미,Bundle
+minecraft:burn_pottery_sherd,,불탐 도자기 조각,Burn Pottery Sherd
+minecraft:cactus,,선인장,Cactus
+minecraft:cake,,케이크,Cake
+minecraft:carrot,,당근,Carrot
+minecraft:carved_pumpkin,,조각된 호박,Carved Pumpkin
+minecraft:cherry_leaves,,벚나무 잎,Cherry Leaves
+minecraft:chicken,,익히지 않은 닭고기,Raw Chicken
+minecraft:chiseled_red_sandstone,,조각된 붉은 사암,Chiseled Red Sandstone
+minecraft:chiseled_sandstone,,조각된 사암,Chiseled Sandstone
+minecraft:chorus_flower,,후렴화,Chorus Flower
+minecraft:chorus_fruit,,후렴과,Chorus Fruit
+minecraft:clay,,점토,Clay
+minecraft:clay_ball,,점토 덩이,Clay Ball
+minecraft:clock,,시계,Clock
+minecraft:coal,,석탄,Coal
+minecraft:coarse_dirt,,거친 흙,Coarse Dirt
+minecraft:cobblestone,,조약돌,Cobblestone
+minecraft:cobweb,,거미줄,Cobweb
+minecraft:cocoa_beans,,코코아 콩,Cocoa Beans
+minecraft:cod,,익히지 않은 대구,Raw Cod
+minecraft:cooked_mutton,,익힌 양고기,Cooked Mutton
+minecraft:cookie,,쿠키,Cookie
+minecraft:copper_block,,구리 블록,Block of Copper
+minecraft:cornflower,,수레국화,Cornflower
+minecraft:crimson_fungus,,진홍빛 균,Crimson Fungus
+minecraft:crimson_roots,,진홍빛 뿌리,Crimson Roots
+minecraft:cyan_dye,,청록색 염료,Cyan Dye
+minecraft:cyan_wool,,청록색 양털,Cyan Wool
+minecraft:dandelion,,민들레,Dandelion
+minecraft:danger_pottery_sherd,,위험 도자기 조각,Danger Pottery Sherd
+minecraft:dark_oak_leaves,,짙은 참나무 잎,Dark Oak Leaves
+minecraft:dark_oak_log,,짙은 참나무 원목,Dark Oak Log
+minecraft:dark_prismarine,,짙은 프리즈머린,Dark Prismarine
+minecraft:dead_brain_coral,,죽은 뇌 산호,Dead Brain Coral
+minecraft:dead_brain_coral_fan,,죽은 뇌 산호 부채,Dead Brain Coral Fan
+minecraft:dead_bush,,마른 덤불,Dead Bush
+minecraft:diamond,,다이아몬드,Diamond
+minecraft:diamond_chestplate,,다이아몬드 흉갑,Diamond Chestplate
+minecraft:diamond_sword,,다이아몬드 검,Diamond Sword
+minecraft:diorite,,섬록암,Diorite
+minecraft:dirt,,흙,Dirt
+minecraft:dragon_breath,,드래곤의 숨결,Dragon's Breath
+minecraft:echo_shard,,메아리 조각,Echo Shard
+minecraft:egg,,달걀,Egg
+minecraft:elytra,,겉날개,Elytra
+minecraft:emerald,,에메랄드,Emerald
+minecraft:end_stone,,엔드 돌,End Stone
+minecraft:ender_eye,,엔더의 눈,Eye of Ender
+minecraft:ender_pearl,,엔더 진주,Ender Pearl
+minecraft:explorer_pottery_sherd,,탐험가 도자기 조각,Explorer Pottery Sherd
+minecraft:feather,,깃털,Feather
+minecraft:fermented_spider_eye,,발효된 거미 눈,Fermented Spider Eye
+minecraft:fern,,고사리,Fern
+minecraft:fire_coral,,불 산호,Fire Coral
+minecraft:flint,,부싯돌,Flint
+minecraft:friend_pottery_sherd,,친구 도자기 조각,Friend Pottery Sherd
+minecraft:furnace,,화로,Furnace
+minecraft:ghast_tear,,가스트 눈물,Ghast Tear
+minecraft:glass_bottle,,유리병,Glass Bottle
+minecraft:glow_ink_sac,,발광 먹물 주머니,Glow Ink Sac
+minecraft:glow_lichen,,발광 이끼,Glow Lichen
+minecraft:glowstone,,발광석,Glowstone
+minecraft:glowstone_dust,,발광석 가루,Glowstone Dust
+minecraft:goat_horn,,염소 뿔,Goat Horn
+minecraft:gold_block,,금 블록,Block of Gold
+minecraft:gold_nugget,,금 조각,Gold Nugget
+minecraft:golden_apple,,황금 사과,Golden Apple
+minecraft:golden_carrot,,황금 당근,Golden Carrot
+minecraft:granite,,화강암,Granite
+minecraft:gravel,,자갈,Gravel
+minecraft:gray_dye,,회색 염료,Gray Dye
+minecraft:gray_wool,,회색 양털,Gray Wool
+minecraft:green_dye,,초록색 염료,Green Dye
+minecraft:green_terracotta,,초록색 테라코타,Green Terracotta
+minecraft:green_wool,,초록색 양털,Green Wool
+minecraft:gunpowder,,화약,Gunpowder
+minecraft:hanging_roots,,매달린 뿌리,Hanging Roots
+minecraft:heart_of_the_sea,,바다의 심장,Heart of the Sea
+minecraft:heart_pottery_sherd,,하트 도자기 조각,Heart Pottery Sherd
+minecraft:heartbreak_pottery_sherd,,실연 도자기 조각,Heartbreak Pottery Sherd
+minecraft:honey_bottle,,꿀이 든 병,Honey Bottle
+minecraft:honeycomb,,벌집 조각,Honeycomb
+minecraft:horn_coral,,뿔 산호,Horn Coral
+minecraft:howl_pottery_sherd,,울음 도자기 조각,Howl Pottery Sherd
+minecraft:ice,,얼음,Ice
+minecraft:ink_sac,,먹물 주머니,Ink Sac
+minecraft:iron_bars,,철 창살,Iron Bars
+minecraft:iron_block,,철 블록,Block of Iron
+minecraft:iron_helmet,,철 투구,Iron Helmet
+minecraft:iron_ingot,,철 주괴,Iron Ingot
+minecraft:iron_nugget,,철 조각,Iron Nugget
+minecraft:iron_sword,,철 검,Iron Sword
+minecraft:jack_o_lantern,,잭오랜턴,Jack o'Lantern
+minecraft:jungle_leaves,,정글나무 잎,Jungle Leaves
+minecraft:jungle_log,,정글나무 원목,Jungle Log
+minecraft:kelp,,켈프,Kelp
+minecraft:lantern,,랜턴,Lantern
+minecraft:lava_bucket,,용암 양동이,Lava Bucket
+minecraft:leather,,가죽,Leather
+minecraft:light_blue_dye,,하늘색 염료,Light Blue Dye
+minecraft:light_blue_glazed_terracotta,,하늘색 유광 테라코타,Light Blue Glazed Terracotta
+minecraft:light_blue_terracotta,,하늘색 테라코타,Light Blue Terracotta
+minecraft:light_blue_wool,,하늘색 양털,Light Blue Wool
+minecraft:light_gray_dye,,회백색 염료,Light Gray Dye
+minecraft:light_gray_terracotta,,회백색 테라코타,Light Gray Terracotta
+minecraft:light_gray_wool,,회백색 양털,Light Gray Wool
+minecraft:lily_of_the_valley,,은방울꽃,Lily of the Valley
+minecraft:lily_pad,,수련잎,Lily Pad
+minecraft:lime_dye,,연두색 염료,Lime Dye
+minecraft:lime_wool,,연두색 양털,Lime Wool
+minecraft:magenta_dye,,자홍색 염료,Magenta Dye
+minecraft:magenta_wool,,자홍색 양털,Magenta Wool
+minecraft:magma_block,,마그마 블록,Magma Block
+minecraft:magma_cream,,마그마 크림,Magma Cream
+minecraft:melon_seeds,,수박씨,Melon Seeds
+minecraft:miner_pottery_sherd,,광부 도자기 조각,Miner Pottery Sherd
+minecraft:mourner_pottery_sherd,,애도자 도자기 조각,Mourner Pottery Sherd
+minecraft:mud,,진흙,Mud
+minecraft:music_disc_13,,음반 C418 - 13,Music Disc - 13
+minecraft:music_disc_pigstep,,음반 Lena Raine - Pigstep,Music Disc - Pigstep
+minecraft:mutton,,익히지 않은 양고기,Raw Mutton
+minecraft:mycelium,,균사체,Mycelium
+minecraft:nautilus_shell,,앵무조개 껍데기,Nautilus Shell
+minecraft:nether_star,,네더의 별,Nether Star
+minecraft:nether_wart,,네더 사마귀,Nether Wart
+minecraft:netherite_ingot,,네더라이트 주괴,Netherite Ingot
+minecraft:netherite_scrap,,네더라이트 파편,Netherite Scrap
+minecraft:note_block,,소리 블록,Note Block
+minecraft:oak_leaves,,참나무 잎,Oak Leaves
+minecraft:oak_log,,참나무 원목,Oak Log
+minecraft:oak_planks,,참나무 판자,Oak Planks
+minecraft:oak_sapling,,참나무 묘목,Oak Sapling
+minecraft:obsidian,,흑요석,Obsidian
+minecraft:ochre_froglight,,황톳빛 개구리불,Ochre Froglight
+minecraft:ominous_trial_key,,불길한 시련 열쇠,Ominous Trial Key
+minecraft:orange_dye,,주황색 염료,Orange Dye
+minecraft:orange_terracotta,,주황색 테라코타,Orange Terracotta
+minecraft:orange_tulip,,주황색 튤립,Orange Tulip
+minecraft:orange_wool,,주황색 양털,Orange Wool
+minecraft:oxeye_daisy,,데이지,Oxeye Daisy
+minecraft:packed_ice,,꽁꽁 언 얼음,Packed Ice
+minecraft:packed_mud,,단단한 진흙,Packed Mud
+minecraft:paper,,종이,Paper
+minecraft:phantom_membrane,,팬텀 막,Phantom Membrane
+minecraft:pink_dye,,분홍색 염료,Pink Dye
+minecraft:pink_terracotta,,분홍색 테라코타,Pink Terracotta
+minecraft:pink_tulip,,분홍색 튤립,Pink Tulip
+minecraft:pink_wool,,분홍색 양털,Pink Wool
+minecraft:pitcher_plant,,벌레잡이풀,Pitcher Plant
+minecraft:pitcher_pod,,벌레잡이풀 꼬투리,Pitcher Pod
+minecraft:plenty_pottery_sherd,,풍요 도자기 조각,Plenty Pottery Sherd
+minecraft:polished_andesite,,윤나는 안산암,Polished Andesite
+minecraft:polished_diorite,,윤나는 섬록암,Polished Diorite
+minecraft:polished_granite,,윤나는 화강암,Polished Granite
+minecraft:poppy,,양귀비,Poppy
+minecraft:porkchop,,익히지 않은 돼지고기,Raw Porkchop
+minecraft:prismarine,,프리즈머린,Prismarine
+minecraft:prismarine_crystals,,프리즈머린 수정,Prismarine Crystals
+minecraft:prismarine_shard,,프리즈머린 조각,Prismarine Shard
+minecraft:prize_pottery_sherd,,보상 도자기 조각,Prize Pottery Sherd
+minecraft:pufferfish,,복어,Pufferfish
+minecraft:pumpkin,,호박,Pumpkin
+minecraft:pumpkin_seeds,,호박씨,Pumpkin Seeds
+minecraft:purple_dye,,보라색 염료,Purple Dye
+minecraft:purple_wool,,보라색 양털,Purple Wool
+minecraft:rabbit,,익히지 않은 토끼고기,Raw Rabbit
+minecraft:rabbit_foot,,토끼발,Rabbit's Foot
+minecraft:rabbit_hide,,토끼 가죽,Rabbit Hide
+minecraft:raw_copper,,구리 원석,Raw Copper
+minecraft:raw_gold,,금 원석,Raw Gold
+minecraft:raw_iron,,철 원석,Raw Iron
+minecraft:red_dye,,빨간색 염료,Red Dye
+minecraft:red_mushroom,,빨간색 버섯,Red Mushroom
+minecraft:red_mushroom_block,,빨간 버섯 블록,Red Mushroom Block
+minecraft:red_sand,,붉은 모래,Red Sand
+minecraft:red_sandstone,,붉은 사암,Red Sandstone
+minecraft:red_tulip,,빨간색 튤립,Red Tulip
+minecraft:red_wool,,빨간색 양털,Red Wool
+minecraft:redstone,,레드스톤 가루,Redstone Dust
+minecraft:rose_bush,,장미 덤불,Rose Bush
+minecraft:rotten_flesh,,썩은 살점,Rotten Flesh
+minecraft:saddle,,안장,Saddle
+minecraft:salmon,,익히지 않은 연어,Raw Salmon
+minecraft:sand,,모래,Sand
+minecraft:sandstone,,사암,Sandstone
+minecraft:sea_lantern,,바다 랜턴,Sea Lantern
+minecraft:sea_pickle,,불우렁쉥이,Sea Pickle
+minecraft:seagrass,,해초,Seagrass
+minecraft:sheaf_pottery_sherd,,다발 도자기 조각,Sheaf Pottery Sherd
+minecraft:shears,,가위,Shears
+minecraft:shelter_pottery_sherd,,보금자리 도자기 조각,Shelter Pottery Sherd
+minecraft:shield,,방패,Shield
+minecraft:short_grass,,짧은 잔디,Short Grass
+minecraft:shroomlight,,버섯불,Shroomlight
+minecraft:shulker_shell,,셜커 껍데기,Shulker Shell
+minecraft:skeleton_skull,,스켈레톤 해골,Skeleton Skull
+minecraft:skull_pottery_sherd,,해골 도자기 조각,Skull Pottery Sherd
+minecraft:slime_ball,,슬라임볼,Slimeball
+minecraft:slime_block,,슬라임 블록,Slime Block
+minecraft:small_dripleaf,,작은 흘림잎,Small Dripleaf
+minecraft:snort_pottery_sherd,,콧김 도자기 조각,Snort Pottery Sherd
+minecraft:snow_block,,눈 블록,Snow Block
+minecraft:snowball,,눈덩이,Snowball
+minecraft:soul_lantern,,영혼 랜턴,Soul Lantern
+minecraft:soul_sand,,영혼 모래,Soul Sand
+minecraft:soul_soil,,영혼 흙,Soul Soil
+minecraft:soul_torch,,영혼 횃불,Soul Torch
+minecraft:spider_eye,,거미 눈,Spider Eye
+minecraft:spore_blossom,,포자 꽃,Spore Blossom
+minecraft:spruce_leaves,,가문비나무 잎,Spruce Leaves
+minecraft:spruce_log,,가문비나무 원목,Spruce Log
+minecraft:stick,,막대기,Stick
+minecraft:stone,,돌,Stone
+minecraft:stone_axe,,돌 도끼,Stone Axe
+minecraft:stone_bricks,,석재 벽돌,Stone Bricks
+minecraft:stone_sword,,돌 검,Stone Sword
+minecraft:string,,실,String
+minecraft:sugar,,설탕,Sugar
+minecraft:sugar_cane,,사탕수수,Sugar Cane
+minecraft:sunflower,,해바라기,Sunflower
+minecraft:sweet_berries,,달콤한 열매,Sweet Berries
+minecraft:tall_grass,,키 큰 잔디,Tall Grass
+minecraft:terracotta,,테라코타,Terracotta
+minecraft:torch,,횃불,Torch
+minecraft:torchflower_seeds,,횃불꽃 씨앗,Torchflower Seeds
+minecraft:trident,,삼지창,Trident
+minecraft:tropical_fish,,열대어,Tropical Fish
+minecraft:tube_coral,,관 산호,Tube Coral
+minecraft:turtle_scute,,거북 인갑,Turtle Scute
+minecraft:twisting_vines,,뒤틀린 덩굴,Twisting Vines
+minecraft:verdant_froglight,,초록빛 개구리불,Verdant Froglight
+minecraft:vine,,덩굴,Vines
+minecraft:warped_fungus,,뒤틀린 균,Warped Fungus
+minecraft:warped_roots,,뒤틀린 뿌리,Warped Roots
+minecraft:weeping_vines,,늘어진 덩굴,Weeping Vines
+minecraft:wheat,,밀 작물,Wheat Crops
+minecraft:wheat_seeds,,밀 씨앗,Wheat Seeds
+minecraft:white_candle,,하얀색 초,White Candle
+minecraft:white_carpet,,하얀색 양탄자,White Carpet
+minecraft:white_dye,,하얀색 염료,White Dye
+minecraft:white_terracotta,,하얀색 테라코타,White Terracotta
+minecraft:white_wool,,하얀색 양털,White Wool
+minecraft:wither_rose,,위더 장미,Wither Rose
+minecraft:wooden_sword,,나무 검,Wooden Sword
+minecraft:yellow_dye,,노란색 염료,Yellow Dye
+minecraft:yellow_wool,,노란색 양털,Yellow Wool
+pixelmon:ability_capsule,,특성캡슐,Ability Capsule
+pixelmon:absorb_bulb,,구근,Absorb Bulb
+pixelmon:adamant_orb,,금강옥,Adamant Orb
+pixelmon:air_balloon,,풍선,Air Balloon
+pixelmon:aloraichium_z,,알로라이Z,Aloraichium Z
+pixelmon:aluminum_ingot,,알루미늄 주괴,Aluminum Ingot
+pixelmon:amulet_coin,,부적금화,Amulet Coin
+pixelmon:apicot_berry,,규살열매,Apicot Berry
+pixelmon:assault_vest,,돌격조끼,Assault Vest
+pixelmon:auspicious_armor,,축복받은갑옷,Auspicious Armor
+pixelmon:babiri_berry,,바리비열매,Babiri Berry
+pixelmon:balm_mushroom,,향기버섯,Balm Mushroom
+pixelmon:bauxite_ore,,철반석,Bauxite Ore
+pixelmon:belue_berry,,루베열매,Belue Berry
+pixelmon:berry_juice,,나무열매쥬스,Berry Juice
+pixelmon:big_mushroom,,큰버섯,Big Mushroom
+pixelmon:big_root,,큰뿌리,Big Root
+pixelmon:binding_band,,조임밴드,Binding Band
+pixelmon:black_apricorn,,검은 규토리,Black Apricorn
+pixelmon:black_augurite,,검은휘석,Black Augurite
+pixelmon:black_belt,,검은띠,Black Belt
+pixelmon:black_glasses,,검은안경,Black Glasses
+pixelmon:black_sludge,,검은진흙,Black Sludge
+pixelmon:blue_apricorn,,파란 규토리,Blue Apricorn
+pixelmon:bright_powder,,반짝가루,Bright Powder
+pixelmon:bug_gem,,벌레주얼,Bug Gem
+pixelmon:casteliacone,,구름아이스,Casteliacone
+pixelmon:cell_battery,,충전지,Cell Battery
+pixelmon:charcoal,,목탄,Charcoal
+pixelmon:charti_berry,,루미열매,Charti Berry
+pixelmon:cheri_berry,,버치열매,Cheri Berry
+pixelmon:chesto_berry,,유루열매,Chesto Berry
+pixelmon:chilan_berry,,카리열매,Chilan Berry
+pixelmon:choice_band,,구애머리띠,Choice Band
+pixelmon:choice_scarf,,구애스카프,Choice Scarf
+pixelmon:choice_specs,,구애안경,Choice Specs
+pixelmon:chople_berry,,로플열매,Chople Berry
+pixelmon:cleanse_tag,,순결의부적,Cleanse Tag
+pixelmon:clever_feather,,정신력날개,Clever Feather
+pixelmon:clever_mochi,,영리한 모찌,Clever Mochi
+pixelmon:coba_berry,,바코열매,Coba Berry
+pixelmon:colbur_berry,,마코열매,Colbur Berry
+pixelmon:comet_shard,,혜성조각,Comet Shard
+pixelmon:crystal,,크리스탈,Crystal
+pixelmon:curry_cheese,,튼튼치즈,Moomoo Cheese
+pixelmon:curry_herb,,물가허브팩,Pungent Root
+pixelmon:curry_leek,,대파,Large Leek
+pixelmon:curry_tropical,,송이팩,Fruit Bunch
+pixelmon:damp_rock,,축축한바위,Damp Rock
+pixelmon:dark_gem,,악주얼,Dark Gem
+pixelmon:dawn_stone,,각성의 돌,Dawn Stone
+pixelmon:dawn_stone_shard,,각성의 돌 조각,Dawn Stone Shard
+pixelmon:decidium_z,,모크나이퍼Z,Decidium Z
+pixelmon:deep_sea_scale,,심해의비늘,Deep Sea Scale
+pixelmon:deep_sea_tooth,,심해의이빨,Deep Sea Tooth
+pixelmon:destiny_knot,,빨간실,Destiny Knot
+pixelmon:diamond_hammer,,다이아 망치,Diamond Hammer
+pixelmon:dragon_fang,,용의이빨,Dragon Fang
+pixelmon:dragon_gem,,드래곤주얼,Dragon Gem
+pixelmon:dragon_scale,,용의비늘,Dragon Scale
+pixelmon:drash_berry,,무순열매,Drash Berry
+pixelmon:dubious_disc,,괴상한패치,Dubious Disc
+pixelmon:dusk_stone,,어둠의 돌,Dusk Stone
+pixelmon:dusk_stone_shard,,어둠의 돌 조각,Dusk Stone Shard
+pixelmon:eevium_z,,이브이Z,Eevium Z
+pixelmon:eggant_berry,,가지지열매,Eggant Berry
+pixelmon:electirizer,,에레키부스터,Electirizer
+pixelmon:electric_gem,,전기주얼,Electric Gem
+pixelmon:electric_seed,,일렉트릭시드,Electric Seed
+pixelmon:energy_root,,힘의 뿌리,Energy Root
+pixelmon:enigma_berry,,의문열매,Enigma Berry
+pixelmon:ever_stone,,변함없는돌,Everstone
+pixelmon:exp_all,,마스터 학습장치,Exp. All
+pixelmon:exp_share,,학습장치,Exp. Share
+pixelmon:expert_belt,,달인의띠,Expert Belt
+pixelmon:fairy_feather,,요정의깃털,Fairy Feather
+pixelmon:fairy_gem,,페어리주얼,Fairy Gem
+pixelmon:fan,,선풍기,Fan
+pixelmon:fighting_gem,,격투주얼,Fighting Gem
+pixelmon:fire_gem,,불꽃주얼,Fire Gem
+pixelmon:fire_stone,,불꽃의 돌,Fire Stone
+pixelmon:fire_stone_shard,,불의 돌 조각,Fire Stone Shard
+pixelmon:flame_orb,,화염구슬,Flame Orb
+pixelmon:float_stone,,가벼운돌,Float Stone
+pixelmon:fluffy_tail,,에나비꼬리,Fluffy Tail
+pixelmon:flying_gem,,비행주얼,Flying Gem
+pixelmon:focus_band,,기합의머리띠,Focus Band
+pixelmon:focus_sash,,기합의띠,Focus Sash
+pixelmon:fresh_water,,맛있는물,Fresh Water
+pixelmon:fridge,,냉장고,Fridge
+pixelmon:ganlon_berry,,용아열매,Ganlon Berry
+pixelmon:genius_feather,,지력날개,Genius Feather
+pixelmon:genius_mochi,,천재 모치,Genius Mochi
+pixelmon:ghost_gem,,고스트주얼,Ghost Gem
+pixelmon:gimmighoul_coin,,기믹골 동전,Gimmighoul Coin
+pixelmon:gracidea,,그라시데아꽃,Gracidea
+pixelmon:grass_gem,,풀주얼,Grass Gem
+pixelmon:grassy_seed,,그래스시드,Grassy Seed
+pixelmon:grepa_berry,,또뽀열매,Grepa Berry
+pixelmon:grip_claw,,끈기갈고리손톱,Grip Claw
+pixelmon:griseous_orb,,백금옥,Griseous Orb
+pixelmon:ground_gem,,땅주얼,Ground Gem
+pixelmon:haban_berry,,하반열매,Haban Berry
+pixelmon:hard_stone,,딱딱한돌,Hard Stone
+pixelmon:health_feather,,체력날개,Health Feather
+pixelmon:health_mochi,,체력 모치,Health Mochi
+pixelmon:heat_rock,,뜨거운바위,Heat Rock
+pixelmon:hondew_berry,,로매열매,Hondew Berry
+pixelmon:iapapa_berry,,파야열매,Iapapa Berry
+pixelmon:ice_gem,,얼음주얼,Ice Gem
+pixelmon:ice_stone,,얼음의 돌,Ice Stone
+pixelmon:ice_stone_shard,,얼음의돌 조각,Ice Stone Shard
+pixelmon:icy_rock,,차가운바위,Icy Rock
+pixelmon:incense_burner,,타버린 향로,Incense Burner
+pixelmon:incinium_z,,어흥염Z,Incinium Z
+pixelmon:iron_ball,,검은철구,Iron Ball
+pixelmon:iron_base,,철 베이스,Iron Base
+pixelmon:kasib_berry,,수불열매,Kasib Berry
+pixelmon:kebia_berry,,으름열매,Kebia Berry
+pixelmon:kee_berry,,악키열매,Kee Berry
+pixelmon:kelpsy_berry,,시마열매,Kelpsy Berry
+pixelmon:kings_rock,,왕의징표석,King's Rock
+pixelmon:kommonium_z,,짜랑고우거Z,Kommonium Z
+pixelmon:lagging_tail,,느림보꼬리,Lagging Tail
+pixelmon:lax_incense,,무사태평향로,Lax Incense
+pixelmon:leaf_stone,,리프의 돌,Leaf Stone
+pixelmon:leaf_stone_hammer,,리프의 돌 망치,Leaf Stone Hammer
+pixelmon:leaf_stone_shard,,리프의 돌 조각,Leaf Stone Shard
+pixelmon:leftovers,,먹다남은음식,Leftovers
+pixelmon:legend_plate,,레전드플레이트,Legend Plate
+pixelmon:life_orb,,생명의구슬,Life Orb
+pixelmon:light_clay,,빛의점토,Light Clay
+pixelmon:loaded_dice,,속임수주사위,Loaded Dice
+pixelmon:lucky_egg,,행복의 알,Lucky Egg
+pixelmon:lucky_punch,,럭키펀치,Lucky Punch
+pixelmon:lum_berry,,리샘열매,Lum Berry
+pixelmon:luminous_moss,,빛이끼,Luminous Moss
+pixelmon:lustrous_orb,,백옥,Lustrous Orb
+pixelmon:lycanium_z,,루가루암Z,Lycanium Z
+pixelmon:magmarizer,,마그마부스터,Magmarizer
+pixelmon:magnet,,자석,Magnet
+pixelmon:mago_berry,,마고열매,Mago Berry
+pixelmon:magost_berry,,고스티열매,Magost Berry
+pixelmon:malicious_armor,,저주받은갑옷,Malicious Armor
+pixelmon:maranga_berry,,타라프열매,Maranga Berry
+pixelmon:mental_herb,,멘탈허브,Mental Herb
+pixelmon:metal_alloy,,복합금속,Metal Alloy
+pixelmon:metal_coat,,금속코트,Metal Coat
+pixelmon:metal_powder,,금속파우더,Metal Powder
+pixelmon:metronome,,메트로놈,Metronome
+pixelmon:micle_berry,,미클열매,Micle Berry
+pixelmon:mimikium_z,,따라큐Z,Mimikium Z
+pixelmon:miracle_seed,,기적의씨,Miracle Seed
+pixelmon:misty_seed,,미스트시드,Misty Seed
+pixelmon:moomoo_milk,,튼튼밀크,Moomoo Milk
+pixelmon:moon_stone,,달의 돌,Moon Stone
+pixelmon:moon_stone_shard,,달의 돌 조각,Moon Stone Shard
+pixelmon:mower,,잔디깎이,Mower
+pixelmon:muscle_band,,힘의머리띠,Muscle Band
+pixelmon:muscle_feather,,근력날개,Muscle Feather
+pixelmon:muscle_mochi,,근육 모치,Muscle Mochi
+pixelmon:mystic_water,,신비의물방울,Mystic Water
+pixelmon:nanab_berry,,나나열매,Nanab Berry
+pixelmon:netherite_hammer,,네더라이트 망치,Netherite Hammer
+pixelmon:never_melt_ice,,녹지않는얼음,Never-Melt Ice
+pixelmon:nomel_berry,,노멜열매,Nomel Berry
+pixelmon:normal_gem,,노말주얼,Normal Gem
+pixelmon:occa_berry,,오카열매,Occa Berry
+pixelmon:odd_incense,,이상한향로,Odd Incense
+pixelmon:oran_berry,,오랭열매,Oran Berry
+pixelmon:orb,,구슬,Orb
+pixelmon:oval_stone,,동글동글돌,Oval Stone
+pixelmon:passho_berry,,꼬시개열매,Passho Berry
+pixelmon:payapa_berry,,야파열매,Payapa Berry
+pixelmon:pearl,,진주,Pearl
+pixelmon:peat_block,,피트블록,Peat Block
+pixelmon:pecha_berry,,복슝열매,Pecha Berry
+pixelmon:persim_berry,,시몬열매,Persim Berry
+pixelmon:petaya_berry,,야타비열매,Petaya Berry
+pixelmon:pikanium_z,,피카츄Z,Pikanium Z
+pixelmon:pinap_berry,,파인열매,Pinap Berry
+pixelmon:platinum_ingot,,백금 주괴,Platinum Ingot
+pixelmon:platinum_ore,,백금 광석,Platinum Ore
+pixelmon:poison_barb,,독바늘,Poison Barb
+pixelmon:poison_gem,,독주얼,Poison Gem
+pixelmon:poke_ball,ancient_poke_ball,몬스터볼,Ancient Poké Ball
+pixelmon:poke_ball,beast_ball,울트라볼,Beast Ball
+pixelmon:poke_ball,christmas_ball,크리스마스볼,Christmas Poké Ball
+pixelmon:poke_ball,great_ball,수퍼볼,Great Ball
+pixelmon:poke_ball,love_ball,러브러브볼,Love Ball
+pixelmon:poke_ball,poke_ball,몬스터볼,Poké Ball
+pixelmon:poke_ball_lid,ancient_poke_ball,고대의 몬스터볼 뚜껑,Ancient Poké Ball Lid
+pixelmon:poke_ball_lid,love_ball,러브러브볼 뚜껑,Love Ball Lid
+pixelmon:poke_ball_lid,poke_ball,포켓몬볼 뚜껑,Poké Ball Lid
+pixelmon:pokemail_air,,에어메일,Air Mail
+pixelmon:pokemail_brick,,벽돌메일,Brick Mail
+pixelmon:pokemail_bubble,,블루메일,Bubble Mail
+pixelmon:pokemail_glitter,,반짝메일,Glitter Mail
+pixelmon:pokemail_grass,,잔디메일,Grass Mail
+pixelmon:pokemail_greet,,첫메일,Greet Mail
+pixelmon:pokemail_inquiry,,질문메일,Inquiry Mail
+pixelmon:pokemail_orange,,오렌지메일,Orange Mail
+pixelmon:pokemail_reply,,답장메일,Reply Mail
+pixelmon:pokemail_rsvp,,권유메일,RSVP Mail
+pixelmon:pokemail_wave,,파도메일,Wave Mail
+pixelmon:pokemail_wood,,나무메일,Wood Mail
+pixelmon:pomeg_berry,,유석열매,Pomeg Berry
+pixelmon:power_herb,,파워풀허브,Power Herb
+pixelmon:primarium_z,,누리레느Z,Primarium Z
+pixelmon:prism_scale,,고운비늘,Prism Scale
+pixelmon:protector,,프로텍터,Protector
+pixelmon:psychic_gem,,에스퍼주얼,Psychic Gem
+pixelmon:psychic_seed,,사이코시드,Psychic Seed
+pixelmon:punching_glove,,펀치글러브,Punching Glove
+pixelmon:pure_incense,,순결의향로,Pure Incense
+pixelmon:qualot_berry,,파비열매,Qualot Berry
+pixelmon:quick_claw,,선제공격손톱,Quick Claw
+pixelmon:quick_powder,,스피드파우더,Quick Powder
+pixelmon:rare_bone,,귀중한뼈,Rare Bone
+pixelmon:raw_black_tumblestone,,가공되지 않은 검은 텀블스톤,Raw Black Tumblestone
+pixelmon:raw_sky_tumblestone,,가공되지 않은 하늘 텀블스톤,Raw Sky Tumblestone
+pixelmon:raw_tumblestone,,가공되지 않은 텀블스톤,Raw Tumblestone
+pixelmon:razor_claw,,예리한 손톱,Razor Claw
+pixelmon:razor_fang,,예리한이빨,Razor Fang
+pixelmon:razz_berry,,라즈열매,Razz Berry
+pixelmon:reaper_cloth,,영계의천,Reaper Cloth
+pixelmon:red_apricorn,,빨간 규토리,Red Apricorn
+pixelmon:red_card,,레드카드,Red Card
+pixelmon:red_pc,,레드 PC,Red PC
+pixelmon:relic_copper,,고대의동화,Relic Copper
+pixelmon:relic_gold,,고대의금화,Relic Gold
+pixelmon:relic_silver,,고대의은화,Relic Silver
+pixelmon:relic_vase,,고대의항아리,Relic Vase
+pixelmon:resist_feather,,저항력날개,Resist Feather
+pixelmon:resist_mochi,,저항 모치,Resist Mochi
+pixelmon:rindo_berry,,린드열매,Rindo Berry
+pixelmon:ring_target,,겨냥표적,Ring Target
+pixelmon:rock_gem,,바위주얼,Rock Gem
+pixelmon:rock_incense,,암석향로,Rock Incense
+pixelmon:rocky_helmet,,울퉁불퉁멧,Rocky Helmet
+pixelmon:rose_incense,,꽃향로,Rose Incense
+pixelmon:roseli_berry,,로셀열매,Roseli Berry
+pixelmon:rowap_berry,,애터열매,Rowap Berry
+pixelmon:ruby,,루비,Ruby
+pixelmon:sachet,,향기주머니,Sachet
+pixelmon:safety_goggles,,방진고글,Safety Goggles
+pixelmon:salac_berry,,캄라열매,Salac Berry
+pixelmon:sapphire,,사파이어,Sapphire
+pixelmon:sea_incense,,바닷물향로,Sea Incense
+pixelmon:sharp_beak,,예리한부리,Sharp Beak
+pixelmon:shed_shell,,아름다운 허물,Shed Shell
+pixelmon:shell_bell,,조개껍질방울,Shell Bell
+pixelmon:shiny_stone,,빛의돌,Shiny Stone
+pixelmon:shiny_stone_shard,,빛의돌 조각,Shiny Stone Shard
+pixelmon:shoal_salt,,여울소금,Shoal Salt
+pixelmon:shoal_shell,,여울조개껍질,Shoal Shell
+pixelmon:shuca_berry,,슈캐열매,Shuca Berry
+pixelmon:silicon,,실리콘,Silicon
+pixelmon:silk_scarf,,실크스카프,Silk Scarf
+pixelmon:silver_hammer,,은 망치,Silver Hammer
+pixelmon:silver_ingot,,은 주괴,Silver Ingot
+pixelmon:silver_ore,,은 광석,Silver Ore
+pixelmon:silver_powder,,은빛가루,Silver Powder
+pixelmon:sitrus_berry,,자뭉열매,Sitrus Berry
+pixelmon:slowpoke_tail,,맛있는꼬리,Slowpoke Tail
+pixelmon:smoke_ball,,연막탄,Smoke Ball
+pixelmon:smooth_rock,,보송보송바위,Smooth Rock
+pixelmon:snorlium_z,,잠만보Z,Snorlium Z
+pixelmon:snowball,,눈덩이,Snowball
+pixelmon:soft_sand,,고운모래,Soft Sand
+pixelmon:soothe_bell,,평온의 방울,Soothe Bell
+pixelmon:spell_tag,,저주의부적,Spell Tag
+pixelmon:stardust,,별의모래,Stardust
+pixelmon:starf_berry,,스타열매,Starf Berry
+pixelmon:steel_gem,,강철주얼,Steel Gem
+pixelmon:sticky_barb,,끈적끈적바늘,Sticky Barb
+pixelmon:sun_stone,,태양의 돌,Sun Stone
+pixelmon:sun_stone_shard,,태양의 돌 조각,Sun Stone Shard
+pixelmon:swift_feather,,순발력날개,Swift Feather
+pixelmon:swift_mochi,,스위프트 모치,Swift Mochi
+pixelmon:tamato_berry,,토망열매,Tamato Berry
+pixelmon:tanga_berry,,리체열매,Tanga Berry
+pixelmon:throat_spray,,목스프레이,Throat Spray
+pixelmon:thunder_stone,,천둥의 돌,Thunder Stone
+pixelmon:thunder_stone_shard,,천둥의 돌 조각,Thunder Stone Shard
+pixelmon:tiny_mushroom,,작은버섯,Tiny Mushroom
+pixelmon:touga_berry,,고초열매,Touga Berry
+pixelmon:toxic_orb,,맹독구슬,Toxic Orb
+pixelmon:tv2,,작은 TV,Small TV
+pixelmon:twisted_spoon,,휘어진스푼,Twisted Spoon
+pixelmon:ultra_deep_crystal,,울트라 심해 크리스탈,Ultra Deep Sea Crystal
+pixelmon:unown_block_a,,미확인블록 'A',Unown Block 'A'
+pixelmon:unown_block_b,,미확인블록 'B',Unown Block 'B'
+pixelmon:unown_block_c,,미확인블록 'C',Unown Block 'C'
+pixelmon:unown_block_d,,미확인블록 'D',Unown Block 'D'
+pixelmon:unown_block_e,,미확인블록 'E',Unown Block 'E'
+pixelmon:unown_block_exclaim,,미확인블록 '!',Unown Block '!'
+pixelmon:unown_block_f,,미확인블록 'F',Unown Block 'F'
+pixelmon:unown_block_g,,미확인블록 'G',Unown Block 'G'
+pixelmon:unown_block_h,,미확인블록 'H',Unown Block 'H'
+pixelmon:unown_block_i,,미확인블록 'I',Unown Block 'I'
+pixelmon:unown_block_j,,미확인블록 'J',Unown Block 'J'
+pixelmon:unown_block_k,,미확인블록 'K',Unown Block 'K'
+pixelmon:unown_block_l,,미확인블록 'L',Unown Block 'L'
+pixelmon:unown_block_m,,미확인블록 'M',Unown Block 'M'
+pixelmon:unown_block_n,,미확인블록 'N',Unown Block 'N'
+pixelmon:unown_block_o,,미확인블록 'O',Unown Block 'O'
+pixelmon:unown_block_p,,미확인블록 'P',Unown Block 'P'
+pixelmon:unown_block_q,,미확인블록 'Q',Unown Block 'Q'
+pixelmon:unown_block_question,,미확인블록 '?',Unown Block '?'
+pixelmon:unown_block_r,,미확인블록 'R',Unown Block 'R'
+pixelmon:unown_block_s,,미확인블록 'S',Unown Block 'S'
+pixelmon:unown_block_t,,미확인블록 'T',Unown Block 'T'
+pixelmon:unown_block_u,,미확인블록 'U',Unown Block 'U'
+pixelmon:unown_block_v,,미확인블록 'V',Unown Block 'V'
+pixelmon:unown_block_w,,미확인블록 'W',Unown Block 'W'
+pixelmon:unown_block_x,,미확인블록 'X',Unown Block 'X'
+pixelmon:unown_block_y,,미확인블록 'Y',Unown Block 'Y'
+pixelmon:unown_block_z,,미확인블록 'Z',Unown Block 'Z'
+pixelmon:up_grade,,업그레이드,Up-Grade
+pixelmon:wacan_berry,,초나열매,Wacan Berry
+pixelmon:washing_machine,,세탁기,Washing Machine
+pixelmon:water_gem,,물주얼,Water Gem
+pixelmon:water_stone,,물의 돌,Water Stone
+pixelmon:water_stone_shard,,물의 돌 조각,Water Stone Shard
+pixelmon:wave_incense,,잔물결향로,Wave Incense
+pixelmon:whipped_dream,,휘핑팝,Whipped Dream
+pixelmon:white_herb,,하양허브,White Herb
+pixelmon:wide_lens,,광각렌즈,Wide Lens
+pixelmon:wiki_berry,,위키열매,Wiki Berry
+pixelmon:wooden_base,,나무 베이스,Wooden Base
+pixelmon:yache_berry,,플카열매,Yache Berry
+pixelmon:yago_berry,,주여열매,Yago Berry

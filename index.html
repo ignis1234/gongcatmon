@@ -6,7 +6,6 @@
   <meta name="theme-color" content="#080b14" />
   <title>공켓몬</title>
   <meta name="description" content="픽셀몬 포켓몬·포켓볼·아이템 이미지, 스폰 정보, 메가진화, 거다이맥스, 광질 팁 통합 검색 사이트" />
-  <link rel="preconnect" href="https://docs.google.com">
   <link rel="preconnect" href="https://raw.githubusercontent.com">
   <link rel="preconnect" href="https://play.pokemonshowdown.com">
   <link rel="preconnect" href="https://pixelmonmod.com">
@@ -39,10 +38,10 @@
     </div>
 
     <div class="top-actions">
-      <span id="syncStatus" class="sync-status">시트 연결 중…</span>
+      <span id="syncStatus" class="sync-status ok">내장 데이터</span>
       <a class="sheet-link"
          href="https://docs.google.com/spreadsheets/d/1KO-SaCxuEKRZCPn8zLfy72le1WJa-os3nj60G-QiDZY/edit"
-         target="_blank" rel="noreferrer">원본 시트 ↗</a>
+         target="_blank" rel="noreferrer" title="참고용 링크 · 사이트 동작에는 필요하지 않습니다">원본 시트 ↗</a>
     </div>
   </header>
 
@@ -101,11 +100,13 @@
   </dialog>
 
   <footer>
-    <p>도감 텍스트: 연결된 Google Sheets + Pixelmon 9.4.0 신규 데이터 · 사진: 인터넷 공식 이미지 우선</p>
+    <p>도감·스폰 데이터: Pixelmon 9.4.0 게임 파일 내장 · 조합법: Minecraft 1.21.1 + Pixelmon 9.4.0 · 사진: 인터넷 공식 이미지 우선</p>
   </footer>
 
   <script src="local-images.js"></script>
+  <script src="site-data.js"></script>
   <script src="recipe-data.js"></script>
+  <script src="item-image-map.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

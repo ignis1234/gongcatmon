@@ -1,0 +1,20 @@
+Pixelmon 9.4.0 spawnInfos with heldItems: 1246
+Raw held-item entries: 1415
+Unique held item IDs: 128
+Dex rows checked: 1248
+Dex rows with caught-held items: 380
+Dex rows without caught-held items: 868
+Rows where item/chance differs by spawn method/entry: 14
+Row-to-spawnInfo mappings used: 1193
+Unique held-item spawnInfos mapped to site: 1186
+Excluded held-item spawnInfos (special palettes not in site): 60
+Excluded non-palette spawnInfos requiring review: 0
+Source coverage check: 1186+60=1246 / 1246
+Missing Korean item translations in Pixelmon 9.4.0 JAR: 0
+Match statuses:
+  no_held_item_spawninfo: 844
+  base_or_umbrella: 317
+  exact_form_or_palette: 49
+  nondefault_form_no_held_data: 24
+  single_form: 2
+  default_form_all_palettes: 12

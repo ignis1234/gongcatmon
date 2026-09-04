@@ -1,0 +1,4085 @@
+﻿dex_row,pokemon,match_status,source_specs,displayed_kill_drops
+1,이상해씨 | (Bulbasaur) | 스타팅,generic,Bulbasaur,"• 덩굴 (Vines) · 100% · 1~2개
+• 뒤틀린 덩굴 (Twisting Vines) · 10% · 1개"
+2,이상해풀 | (Ivysaur),generic,Ivysaur,"• 덩굴 (Vines) · 100% · 2~3개
+• 뒤틀린 덩굴 (Twisting Vines) · 50% · 1개
+• 풀주얼 (Grass Gem) · 10% · 1개"
+3,이상해꽃 | (Venusaur),generic,Venusaur,"• 덩굴 (Vines) · 100% · 3~4개
+• 뒤틀린 덩굴 (Twisting Vines) · 50% · 1~2개
+• 풀주얼 (Grass Gem) · 30% · 1개
+• 포자 꽃 (Spore Blossom) · 10% · 1~2개"
+4,파이리 | (Charmander) | 스타팅,generic,Charmander,"• 블레이즈 가루 (Blaze Powder) · 100% · 1~2개
+• 목탄 (Charcoal) · 10% · 1개"
+5,리자드 | (Charmeleon),generic,Charmeleon,"• 블레이즈 가루 (Blaze Powder) · 100% · 2~3개
+• 블레이즈 막대기 (Blaze Rod) · 50% · 1개
+• 불꽃주얼 (Fire Gem) · 10% · 1개"
+6,리자몽 | (Charizard),generic,Charizard,"• 블레이즈 막대기 (Blaze Rod) · 100% · 3~4개
+• 마그마 크림 (Magma Cream) · 50% · 1~2개
+• 불꽃주얼 (Fire Gem) · 30% · 1개
+• 불의 돌 조각 (Fire Stone Shard) · 10% · 1~2개"
+7,꼬부기 | (Squirtle) | 스타팅,generic,Squirtle,"• 켈프 (Kelp) · 100% · 1~2개
+• 거북 인갑 (Turtle Scute) · 10% · 1개"
+8,어니부기 | (Wartortle),generic,Wartortle,"• 해초 (Seagrass) · 100% · 2~3개
+• 거북 인갑 (Turtle Scute) · 50% · 1개
+• 물주얼 (Water Gem) · 10% · 1개"
+9,거북왕 | (Blastoise),generic,Blastoise,"• 해초 (Seagrass) · 100% · 3~4개
+• 프리즈머린 수정 (Prismarine Crystals) · 50% · 1~2개
+• 물주얼 (Water Gem) · 30% · 1개
+• 거북 인갑 (Turtle Scute) · 10% · 1~2개"
+10,캐터피 | (Caterpie),generic,Caterpie,"• 실 (String) · 100% · 1~2개
+• 거미줄 (Cobweb) · 50% · 1개"
+11,단데기 | (Metapod),generic,Metapod,"• 실 (String) · 100% · 1~2개
+• 수레국화 (Cornflower) · 50% · 1개
+• 아름다운 허물 (Shed Shell) · 10% · 1개"
+12,버터플 | (Butterfree),generic,Butterfree,"• 실 (String) · 100% · 1~3개
+• 수레국화 (Cornflower) · 50% · 1~2개
+• 후렴화 (Chorus Flower) · 30% · 1개
+• 은빛가루 (Silver Powder) · 10% · 1개"
+13,뿔충이 | (Weedle),generic,Weedle,"• 실 (String) · 100% · 1~2개
+• 거미줄 (Cobweb) · 50% · 1개"
+14,딱충이 | (Kakuna),generic,Kakuna,"• 실 (String) · 100% · 1~2개
+• 은방울꽃 (Lily of the Valley) · 50% · 1개
+• 아름다운 허물 (Shed Shell) · 10% · 1개"
+15,독침붕 | (Beedrill),generic,Beedrill,"• 실 (String) · 100% · 1~3개
+• 은방울꽃 (Lily of the Valley) · 50% · 1~2개
+• 꿀이 든 병 (Honey Bottle) · 30% · 1개
+• 선제공격손톱 (Quick Claw) · 10% · 1개"
+16,구구 | (Pidgey),generic,Pidgey,"• 깃털 (Feather) · 100% · 1개
+• 익히지 않은 닭고기 (Raw Chicken) · 50% · 1개"
+17,피죤 | (Pidgeotto),generic,Pidgeotto,"• 깃털 (Feather) · 100% · 1~2개
+• 익히지 않은 닭고기 (Raw Chicken) · 50% · 1~2개"
+18,피죤투 | (Pidgeot),generic,Pidgeot,"• 깃털 (Feather) · 100% · 1~3개
+• 익히지 않은 닭고기 (Raw Chicken) · 50% · 1~3개
+• 저항력날개 (Resist Feather) · 30% · 1~2개
+• 예리한부리 (Sharp Beak) · 10% · 1개"
+19,꼬렛 | (Rattata),base_form,Rattata form:base,"• 썩은 살점 (Rotten Flesh) · 100% · 1개
+• 익힌 양고기 (Cooked Mutton) · 50% · 1개
+• 오랭열매 (Oran Berry) · 10% · 1개"
+20,꼬렛 | (Rattata) | 알로라,exact_form,Rattata form:alolan,"• 썩은 살점 (Rotten Flesh) · 100% · 1개
+• 익힌 양고기 (Cooked Mutton) · 50% · 1개
+• 오랭열매 (Oran Berry) · 10% · 1개"
+21,레트라 | (Raticate),base_form,Raticate form:base,"• 썩은 살점 (Rotten Flesh) · 100% · 1~2개
+• 익힌 양고기 (Cooked Mutton) · 50% · 1~2개
+• 자뭉열매 (Sitrus Berry) · 10% · 1개"
+22,레트라 | (Raticate) | 알로라,exact_form,Raticate form:alolan,"• 썩은 살점 (Rotten Flesh) · 100% · 1~2개
+• 익힌 양고기 (Cooked Mutton) · 50% · 1~2개
+• 자뭉열매 (Sitrus Berry) · 10% · 1개"
+23,깨비참 | (Spearow),generic,Spearow,"• 깃털 (Feather) · 100% · 1개
+• 익히지 않은 닭고기 (Raw Chicken) · 50% · 1개"
+24,깨비드릴조 | (Fearow),generic,Fearow,"• 깃털 (Feather) · 100% · 1~3개
+• 익히지 않은 닭고기 (Raw Chicken) · 50% · 1~2개
+• 정신력날개 (Clever Feather) · 10% · 1개"
+25,아보 | (Ekans),generic,Ekans,"• 썩은 살점 (Rotten Flesh) · 100% · 1~2개
+• 익히지 않은 토끼고기 (Raw Rabbit) · 50% · 1~2개
+• 뼛가루 (Bone Meal) · 10% · 1개"
+26,아보크 | (Arbok),generic,Arbok,"• 썩은 살점 (Rotten Flesh) · 100% · 1~4개
+• 익히지 않은 토끼고기 (Raw Rabbit) · 50% · 1~2개
+• 뼛가루 (Bone Meal) · 30% · 1~2개
+• 아름다운 허물 (Shed Shell) · 10% · 1개"
+27,피카츄 | (Pikachu),generic,Pikachu,"• 발광석 가루 (Glowstone Dust) · 100% · 1~2개
+• 천둥의 돌 조각 (Thunder Stone Shard) · 50% · 1개
+• 피카츄Z (Pikanium Z) · 10% · 1개"
+28,피카츄 | (Pikachu) | Belle,generic,Pikachu,"• 발광석 가루 (Glowstone Dust) · 100% · 1~2개
+• 천둥의 돌 조각 (Thunder Stone Shard) · 50% · 1개
+• 피카츄Z (Pikanium Z) · 10% · 1개"
+29,피카츄 | (Pikachu) | Cosplay,generic,Pikachu,"• 발광석 가루 (Glowstone Dust) · 100% · 1~2개
+• 천둥의 돌 조각 (Thunder Stone Shard) · 50% · 1개
+• 피카츄Z (Pikanium Z) · 10% · 1개"
+30,피카츄 | (Pikachu) | Phd,generic,Pikachu,"• 발광석 가루 (Glowstone Dust) · 100% · 1~2개
+• 천둥의 돌 조각 (Thunder Stone Shard) · 50% · 1개
+• 피카츄Z (Pikanium Z) · 10% · 1개"
+31,피카츄 | (Pikachu) | Popstar,generic,Pikachu,"• 발광석 가루 (Glowstone Dust) · 100% · 1~2개
+• 천둥의 돌 조각 (Thunder Stone Shard) · 50% · 1개
+• 피카츄Z (Pikanium Z) · 10% · 1개"
+32,피카츄 | (Pikachu) | Rockstar,generic,Pikachu,"• 발광석 가루 (Glowstone Dust) · 100% · 1~2개
+• 천둥의 돌 조각 (Thunder Stone Shard) · 50% · 1개
+• 피카츄Z (Pikanium Z) · 10% · 1개"
+33,피카츄 | (Pikachu) | Libre,generic,Pikachu,"• 발광석 가루 (Glowstone Dust) · 100% · 1~2개
+• 천둥의 돌 조각 (Thunder Stone Shard) · 50% · 1개
+• 피카츄Z (Pikanium Z) · 10% · 1개"
+34,라이츄 | (Raichu),base_form,Raichu form:base,"• 발광석 가루 (Glowstone Dust) · 100% · 1~3개
+• 레드스톤 가루 (Redstone Dust) · 50% · 1~2개
+• 천둥의 돌 조각 (Thunder Stone Shard) · 30% · 1~2개
+• 알로라이Z (Aloraichium Z) · 10% · 1개"
+35,라이츄 | (Raichu) | 알로라,exact_form,Raichu form:alolan,"• 발광석 가루 (Glowstone Dust) · 100% · 1~3개
+• 레드스톤 가루 (Redstone Dust) · 50% · 1~2개
+• 천둥의 돌 조각 (Thunder Stone Shard) · 30% · 1~2개
+• 알로라이Z (Aloraichium Z) · 10% · 1개"
+36,모래두지 | (Sandshrew),base_form,Sandshrew form:base,"• 모래 (Sand) · 100% · 1~2개
+• 흙 (Dirt) · 50% · 1개
+• 아르마딜로 인갑 (Armadillo Scute) · 10% · 1개"
+37,모래두지 | (Sandshrew) | 알로라,exact_form,Sandshrew form:alolan,"• 얼음 (Ice) · 100% · 1~2개
+• 얼음의돌 조각 (Ice Stone Shard) · 50% · 1개
+• 은 광석 (Silver Ore) · 10% · 1개"
+38,고지 | (Sandslash),base_form,Sandslash form:base,"• 모래 (Sand) · 100% · 1~3개
+• 사암 (Sandstone) · 50% · 1~2개
+• 아르마딜로 인갑 (Armadillo Scute) · 30% · 2~3개
+• 고운모래 (Soft Sand) · 10% · 1개"
+39,고지 | (Sandslash) | 알로라,exact_form,Sandslash form:alolan,"• 얼음 (Ice) · 100% · 1~3개
+• 얼음의돌 조각 (Ice Stone Shard) · 50% · 1~2개
+• 은 광석 (Silver Ore) · 30% · 1~2개
+• 얼음의 돌 (Ice Stone) · 10% · 1개"
+40,니드런♀ | (Nidoranfemale),generic,Nidoranfemale,"• 익히지 않은 돼지고기 (Raw Porkchop) · 100% · 1~2개
+• 물가허브팩 (Pungent Root) · 50% · 1개
+• 독바늘 (Poison Barb) · 10% · 1개"
+41,니드리나 | (Nidorina),generic,Nidorina,"• 익히지 않은 돼지고기 (Raw Porkchop) · 100% · 1~3개
+• 독바늘 (Poison Barb) · 50% · 1개
+• 달의 돌 조각 (Moon Stone Shard) · 10% · 1개"
+42,니드퀸 | (Nidoqueen),generic,Nidoqueen,"• 익히지 않은 돼지고기 (Raw Porkchop) · 100% · 1~4개
+• 독주얼 (Poison Gem) · 50% · 1~2개
+• 맹독구슬 (Toxic Orb) · 30% · 1개
+• 달의 돌 (Moon Stone) · 10% · 1개"
+43,니드런♂ | (Nidoranmale),generic,Nidoranmale,"• 익히지 않은 돼지고기 (Raw Porkchop) · 100% · 1~2개
+• 물가허브팩 (Pungent Root) · 50% · 1개
+• 독바늘 (Poison Barb) · 10% · 1개"
+44,니드리노 | (Nidorino),generic,Nidorino,"• 익히지 않은 돼지고기 (Raw Porkchop) · 100% · 1~3개
+• 독바늘 (Poison Barb) · 50% · 1개
+• 달의 돌 조각 (Moon Stone Shard) · 10% · 1개"
+45,니드킹 | (Nidoking),generic,Nidoking,"• 익히지 않은 돼지고기 (Raw Porkchop) · 100% · 1~4개
+• 독주얼 (Poison Gem) · 50% · 1~2개
+• 왕의징표석 (King's Rock) · 30% · 1개
+• 달의 돌 (Moon Stone) · 10% · 1개"
+46,삐삐 | (Clefairy),generic,Clefairy,"• 사탕수수 (Sugar Cane) · 100% · 1~2개
+• 설탕 (Sugar) · 50% · 1개
+• 메트로놈 (Metronome) · 10% · 1개"
+47,픽시 | (Clefable),generic,Clefable,"• 사탕수수 (Sugar Cane) · 100% · 1~3개
+• 설탕 (Sugar) · 50% · 1~2개
+• 메트로놈 (Metronome) · 10% · 1개"
+48,식스테일 | (Vulpix),base_form,Vulpix form:base,"• 블레이즈 가루 (Blaze Powder) · 100% · 1~2개
+• 달콤한 열매 (Sweet Berries) · 50% · 1개
+• 불의 돌 조각 (Fire Stone Shard) · 10% · 1개"
+49,식스테일 | (Vulpix) | 알로라,exact_form,Vulpix form:alolan,"• 얼음 (Ice) · 100% · 1~2개
+• 달콤한 열매 (Sweet Berries) · 50% · 1개
+• 얼음의돌 조각 (Ice Stone Shard) · 10% · 1개"
+50,나인테일 | (Ninetales),base_form,Ninetales form:base,"• 블레이즈 막대기 (Blaze Rod) · 100% · 1~2개
+• 달콤한 열매 (Sweet Berries) · 50% · 1~2개
+• 불의 돌 조각 (Fire Stone Shard) · 30% · 1~2개
+• 불꽃의 돌 (Fire Stone) · 10% · 1개"
+51,나인테일 | (Ninetales) | 알로라,exact_form,Ninetales form:alolan,"• 꽁꽁 언 얼음 (Packed Ice) · 100% · 1~2개
+• 달콤한 열매 (Sweet Berries) · 50% · 1~2개
+• 얼음의돌 조각 (Ice Stone Shard) · 30% · 1~2개
+• 얼음의 돌 (Ice Stone) · 10% · 1개"
+52,푸린 | (Jigglypuff),generic,Jigglypuff,"• 사탕수수 (Sugar Cane) · 100% · 1~2개
+• 설탕 (Sugar) · 50% · 1개"
+53,푸크린 | (Wigglytuff),generic,Wigglytuff,"• 사탕수수 (Sugar Cane) · 100% · 1~3개
+• 설탕 (Sugar) · 50% · 1~2개
+• 달의 돌 조각 (Moon Stone Shard) · 10% · 1~2개"
+54,주뱃 | (Zubat),generic,Zubat,"• 거미 눈 (Spider Eye) · 100% · 1~3개
+• 썩은 살점 (Rotten Flesh) · 50% · 1~2개
+• 메아리 조각 (Echo Shard) · 10% · 1개"
+55,골뱃 | (Golbat),generic,Golbat,"• 거미 눈 (Spider Eye) · 100% · 1~3개
+• 썩은 살점 (Rotten Flesh) · 50% · 1~3개
+• 발효된 거미 눈 (Fermented Spider Eye) · 30% · 1~2개
+• 메아리 조각 (Echo Shard) · 10% · 1개"
+56,뚜벅쵸 | (Oddish),generic,Oddish,"• 비트 (Beetroot) · 100% · 1~2개
+• 비트 씨앗 (Beetroot Seeds) · 50% · 1~2개"
+57,냄새꼬 | (Gloom),generic,Gloom,"• 비트 (Beetroot) · 100% · 1~2개
+• 비트 씨앗 (Beetroot Seeds) · 50% · 1~3개
+• 포자 꽃 (Spore Blossom) · 30% · 1개
+• 후렴화 (Chorus Flower) · 10% · 1개"
+58,라플레시아 | (Vileplume),generic,Vileplume,"• 빨간색 버섯 (Red Mushroom) · 100% · 1~3개
+• 빨간 버섯 블록 (Red Mushroom Block) · 50% · 1~2개
+• 포자 꽃 (Spore Blossom) · 30% · 1개
+• 후렴화 (Chorus Flower) · 10% · 1개"
+59,파라스 | (Paras),generic,Paras,"• 진홍빛 균 (Crimson Fungus) · 100% · 1~2개
+• 네더 사마귀 (Nether Wart) · 50% · 1개"
+60,파라섹트 | (Parasect),generic,Parasect,"• 진홍빛 균 (Crimson Fungus) · 100% · 1~3개
+• 네더 사마귀 (Nether Wart) · 50% · 1~2개
+• 은빛가루 (Silver Powder) · 10% · 1개"
+61,콘팡 | (Venonat),generic,Venonat,"• 실 (String) · 100% · 1~2개
+• 복슝열매 (Pecha Berry) · 50% · 1개"
+62,도나리 | (Venomoth),generic,Venomoth,"• 실 (String) · 100% · 1~3개
+• 미클열매 (Micle Berry) · 50% · 1~2개
+• 반짝가루 (Bright Powder) · 10% · 1개"
+63,디그다 | (Diglett),base_form,Diglett form:base,"• 흙 (Dirt) · 100% · 1~4개
+• 거친 흙 (Coarse Dirt) · 50% · 1~2개"
+64,디그다 | (Diglett) | 알로라,exact_form,Diglett form:alolan,"• 흙 (Dirt) · 100% · 1~4개
+• 철 조각 (Iron Nugget) · 50% · 1~2개"
+65,닥트리오 | (Dugtrio),base_form,Dugtrio form:base,"• 돌 (Stone) · 100% · 2~4개
+• 거친 흙 (Coarse Dirt) · 50% · 1~4개
+• 고운모래 (Soft Sand) · 10% · 1개"
+66,닥트리오 | (Dugtrio) | 알로라,exact_form,Dugtrio form:alolan,"• 돌 (Stone) · 100% · 2~4개
+• 철 원석 (Raw Iron) · 50% · 1~4개
+• 고운모래 (Soft Sand) · 10% · 1개"
+67,나옹 | (Meowth),base_form,Meowth form:base,"• 금 조각 (Gold Nugget) · 100% · 1~2개
+• 실 (String) · 50% · 1~3개
+• 부적금화 (Amulet Coin) · 10% · 1개"
+68,나옹 | (Meowth) | 알로라,exact_form,Meowth form:alolan,"• 금 조각 (Gold Nugget) · 100% · 1~2개
+• 실 (String) · 50% · 1~3개
+• 부적금화 (Amulet Coin) · 10% · 1개"
+69,나옹 | (Meowth) | 가라르,exact_form,Meowth form:galarian,"• 철 조각 (Iron Nugget) · 100% · 1~2개
+• 실 (String) · 50% · 1~3개
+• 부적금화 (Amulet Coin) · 10% · 1개"
+70,페르시온 | (Persian),base_form,Persian form:base,"• 금 조각 (Gold Nugget) · 100% · 1~3개
+• 루비 (Ruby) · 50% · 1개
+• 노말주얼 (Normal Gem) · 10% · 1개"
+71,페르시온 | (Persian) | 알로라,exact_form,Persian form:alolan,"• 금 조각 (Gold Nugget) · 100% · 1~3개
+• 사파이어 (Sapphire) · 50% · 1개
+• 악주얼 (Dark Gem) · 10% · 1개"
+72,고라파덕 | (Psyduck),generic,Psyduck,"• 짙은 프리즈머린 (Dark Prismarine) · 100% · 1~2개
+• 달걀 (Egg) · 50% · 1개
+• 수련잎 (Lily Pad) · 30% · 1개"
+73,골덕 | (Golduck),generic,Golduck,"• 짙은 프리즈머린 (Dark Prismarine) · 100% · 1~3개
+• 수련잎 (Lily Pad) · 50% · 1~2개
+• 물주얼 (Water Gem) · 10% · 1개"
+74,망키 | (Mankey),generic,Mankey,"• 코코아 콩 (Cocoa Beans) · 100% · 1~2개
+• 토망열매 (Tamato Berry) · 50% · 1개"
+75,성원숭 | (Primeape),generic,Primeape,"• 코코아 콩 (Cocoa Beans) · 100% · 1~3개
+• 토망열매 (Tamato Berry) · 50% · 1~2개
+• 럭키펀치 (Lucky Punch) · 10% · 1개
+• 펀치글러브 (Punching Glove) · 50% · 1개"
+76,가디 | (Growlithe),generic,Growlithe,"• 블레이즈 가루 (Blaze Powder) · 100% · 1~2개
+• 뼈다귀 (Bone) · 50% · 1개"
+77,가디 | (Growlithe) | 히스이,exact_form,Growlithe form:hisuian,"• 블레이즈 가루 (Blaze Powder) · 100% · 1~2개
+• 뼈다귀 (Bone) · 50% · 1개"
+78,윈디 | (Arcanine),generic,Arcanine,"• 블레이즈 막대기 (Blaze Rod) · 100% · 1~2개
+• 뼈다귀 (Bone) · 50% · 1~3개
+• 예리한이빨 (Razor Fang) · 10% · 1개"
+79,윈디 | (Arcanine) | 히스이,exact_form,Arcanine form:hisuian,"• 블레이즈 막대기 (Blaze Rod) · 100% · 1~2개
+• 뼈다귀 (Bone) · 50% · 1~3개
+• 예리한이빨 (Razor Fang) · 10% · 1개"
+80,발챙이 | (Poliwag),generic,Poliwag,"• 수련잎 (Lily Pad) · 100% · 1개
+• 해초 (Seagrass) · 50% · 1개
+• 축축한바위 (Damp Rock) · 10% · 1개"
+81,슈륙챙이 | (Poliwhirl),generic,Poliwhirl,"• 수련잎 (Lily Pad) · 100% · 1~2개
+• 물의 돌 조각 (Water Stone Shard) · 50% · 1개
+• 초록빛 개구리불 (Verdant Froglight) · 30% · 1개
+• 축축한바위 (Damp Rock) · 10% · 1개"
+82,강챙이 | (Poliwrath),generic,Poliwrath,"• 수련잎 (Lily Pad) · 100% · 1~3개
+• 초록빛 개구리불 (Verdant Froglight) · 50% · 1~2개
+• 격투주얼 (Fighting Gem) · 30% · 1개
+• 럭키펀치 (Lucky Punch) · 10% · 1개"
+83,캐이시 | (Abra),generic,Abra,"• 엔더 진주 (Ender Pearl) · 100% · 1개
+• 수불열매 (Kasib Berry) · 50% · 1개"
+84,윤겔라 | (Kadabra),generic,Kadabra,"• 엔더 진주 (Ender Pearl) · 100% · 1~2개
+• 멘탈허브 (Mental Herb) · 50% · 1개
+• 수불열매 (Kasib Berry) · 30% · 1개"
+85,후딘 | (Alakazam),generic,Alakazam,"• 엔더 진주 (Ender Pearl) · 100% · 1~3개
+• 멘탈허브 (Mental Herb) · 50% · 1~3개
+• 수불열매 (Kasib Berry) · 30% · 1~2개
+• 에스퍼주얼 (Psychic Gem) · 10% · 1개"
+86,알통몬 | (Machop),generic,Machop,"• 조약돌 (Cobblestone) · 100% · 1개
+• 막대기 (Stick) · 50% · 1개
+• 가공되지 않은 텀블스톤 (Raw Tumblestone) · 10% · 1개"
+87,근육몬 | (Machoke),generic,Machoke,"• 막대기 (Stick) · 100% · 1~2개
+• 바코열매 (Coba Berry) · 50% · 1개
+• 가공되지 않은 텀블스톤 (Raw Tumblestone) · 10% · 1개"
+88,괴력몬 | (Machamp),generic,Machamp,"• 막대기 (Stick) · 100% · 1~4개
+• 바코열매 (Coba Berry) · 50% · 1~2개
+• 가공되지 않은 텀블스톤 (Raw Tumblestone) · 30% · 1~3개
+• 달인의띠 (Expert Belt) · 10% · 1~3개"
+89,모다피 | (Bellsprout),generic,Bellsprout,"• 밀 씨앗 (Wheat Seeds) · 100% · 1~2개
+• 벌레잡이풀 꼬투리 (Pitcher Pod) · 50% · 1개
+• 늘어진 덩굴 (Weeping Vines) · 10% · 1개"
+90,우츠동 | (Weepinbell),generic,Weepinbell,"• 벌레잡이풀 꼬투리 (Pitcher Pod) · 100% · 1~3개
+• 덩굴 (Vines) · 50% · 1~2개
+• 늘어진 덩굴 (Weeping Vines) · 30% · 1개
+• 벌레잡이풀 (Pitcher Plant) · 10% · 1개"
+91,우츠보트 | (Victreebel),generic,Victreebel,"• 벌레잡이풀 꼬투리 (Pitcher Pod) · 100% · 1~3개
+• 덩굴 (Vines) · 50% · 1~3개
+• 늘어진 덩굴 (Weeping Vines) · 30% · 1~2개
+• 벌레잡이풀 (Pitcher Plant) · 10% · 1개"
+92,왕눈해 | (Tentacool),generic,Tentacool,"• 먹물 주머니 (Ink Sac) · 100% · 1~2개
+• 조임밴드 (Binding Band) · 10% · 1개"
+93,독파리 | (Tentacruel),generic,Tentacruel,"• 먹물 주머니 (Ink Sac) · 100% · 1~3개
+• 독주얼 (Poison Gem) · 50% · 1개
+• 조임밴드 (Binding Band) · 10% · 1개"
+94,꼬마돌 | (Geodude),base_form,Geodude form:base,"• 부싯돌 (Flint) · 100% · 1개
+• 자갈 (Gravel) · 50% · 1개
+• 가공되지 않은 텀블스톤 (Raw Tumblestone) · 10% · 1개"
+95,꼬마돌 | (Geodude) | 알로라,exact_form,Geodude form:alolan,"• 부싯돌 (Flint) · 100% · 1개
+• 발광석 가루 (Glowstone Dust) · 50% · 1개
+• 현무암 (Basalt) · 10% · 1개"
+96,데구리 | (Graveler),base_form,Graveler form:base,"• 철반석 (Bauxite Ore) · 100% · 1~2개
+• 자갈 (Gravel) · 50% · 1~3개
+• 가공되지 않은 텀블스톤 (Raw Tumblestone) · 10% · 1~2개"
+97,데구리 | (Graveler) | 알로라,exact_form,Graveler form:alolan,"• 철반석 (Bauxite Ore) · 100% · 1~2개
+• 발광석 가루 (Glowstone Dust) · 50% · 1~3개
+• 현무암 (Basalt) · 10% · 1~2개"
+98,딱구리 | (Golem),base_form,Golem form:base,"• 철반석 (Bauxite Ore) · 100% · 1~3개
+• 자갈 (Gravel) · 50% · 1~3개
+• 가공되지 않은 텀블스톤 (Raw Tumblestone) · 30% · 1~3개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+99,딱구리 | (Golem) | 알로라,exact_form,Golem form:alolan,"• 철반석 (Bauxite Ore) · 100% · 1~3개
+• 발광석 가루 (Glowstone Dust) · 50% · 1~3개
+• 현무암 (Basalt) · 30% · 1~3개
+• 자석 (Magnet) · 10% · 1개"
+100,포니타 | (Ponyta),base_form,Ponyta form:base,"• 가죽 (Leather) · 100% · 1개
+• 당근 (Carrot) · 50% · 1개
+• 블레이즈 가루 (Blaze Powder) · 30% · 1개"
+101,포니타 | (Ponyta) | 가라르,exact_form,Ponyta form:galarian,"• 가죽 (Leather) · 100% · 1개
+• 당근 (Carrot) · 50% · 1개
+• 야파열매 (Payapa Berry) · 30% · 1개"
+102,날쌩마 | (Rapidash),base_form,Rapidash form:base,"• 가죽 (Leather) · 100% · 1~2개
+• 당근 (Carrot) · 50% · 1~2개
+• 블레이즈 가루 (Blaze Powder) · 30% · 1~2개
+• 안장 (Saddle) · 10% · 1개"
+103,날쌩마 | (Rapidash) | 가라르,exact_form,Rapidash form:galarian,"• 가죽 (Leather) · 100% · 1~2개
+• 당근 (Carrot) · 50% · 1~2개
+• 야파열매 (Payapa Berry) · 30% · 1~2개
+• 페어리주얼 (Fairy Gem) · 10% · 1개"
+104,야돈 | (Slowpoke),base_form,Slowpoke form:base,"• 익히지 않은 돼지고기 (Raw Porkchop) · 100% · 1~2개
+• 익히지 않은 대구 (Raw Cod) · 50% · 1개
+• 맛있는꼬리 (Slowpoke Tail) · 10% · 1개"
+105,야돈 | (Slowpoke) | 가라르,exact_form,Slowpoke form:galarian,"• 익히지 않은 돼지고기 (Raw Porkchop) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 맛있는꼬리 (Slowpoke Tail) · 10% · 1개"
+106,야도란 | (Slowbro),base_form,Slowbro form:base,"• 익히지 않은 돼지고기 (Raw Porkchop) · 100% · 1~3개
+• 익히지 않은 대구 (Raw Cod) · 50% · 1~2개
+• 물주얼 (Water Gem) · 30% · 1개
+• 맛있는꼬리 (Slowpoke Tail) · 10% · 1개"
+107,야도란 | (Slowbro) | 가라르,exact_form,Slowbro form:galarian,"• 익히지 않은 돼지고기 (Raw Porkchop) · 100% · 1~3개
+• 엔더 진주 (Ender Pearl) · 50% · 1~2개
+• 독주얼 (Poison Gem) · 30% · 1개
+• 맛있는꼬리 (Slowpoke Tail) · 10% · 1개"
+108,코일 | (Magnemite),generic,Magnemite,"• 알루미늄 주괴 (Aluminum Ingot) · 100% · 1~2개
+• 철 주괴 (Iron Ingot) · 50% · 1개
+• 자석 (Magnet) · 10% · 1개"
+109,레어코일 | (Magneton),generic,Magneton,"• 알루미늄 주괴 (Aluminum Ingot) · 100% · 1~3개
+• 철 주괴 (Iron Ingot) · 50% · 1~2개
+• 자석 (Magnet) · 10% · 1개"
+110,파오리 | (Farfetchd),base_form,Farfetchd form:base,"• 깃털 (Feather) · 100% · 1~3개
+• 대파 (Large Leek) · 50% · 1~2개
+• 예리한부리 (Sharp Beak) · 30% · 1개
+• 근력날개 (Muscle Feather) · 10% · 1개"
+111,파오리 | (Farfetchd) | 가라르,exact_form,Farfetchd form:galarian,"• 깃털 (Feather) · 100% · 1~3개
+• 대파 (Large Leek) · 50% · 1~2개
+• 예리한부리 (Sharp Beak) · 30% · 1개
+• 힘의머리띠 (Muscle Band) · 10% · 1개"
+112,두두 | (Doduo),generic,Doduo,"• 달걀 (Egg) · 100% · 1~2개
+• 익히지 않은 닭고기 (Raw Chicken) · 50% · 1개"
+113,두트리오 | (Dodrio),generic,Dodrio,"• 달걀 (Egg) · 100% · 1~3개
+• 익히지 않은 닭고기 (Raw Chicken) · 50% · 1~3개
+• 예리한부리 (Sharp Beak) · 30% · 1개
+• 순발력날개 (Swift Feather) · 10% · 1개"
+114,쥬쥬 | (Seel),generic,Seel,"• 익히지 않은 대구 (Raw Cod) · 100% · 1개
+• 얼음 (Ice) · 50% · 1개
+• 프리즈머린 수정 (Prismarine Crystals) · 10% · 1개"
+115,쥬레곤 | (Dewgong),generic,Dewgong,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~3개
+• 꽁꽁 언 얼음 (Packed Ice) · 50% · 1~2개
+• 프리즈머린 수정 (Prismarine Crystals) · 10% · 1~2개"
+116,질퍽이 | (Grimer),base_form,Grimer form:base,"• 슬라임볼 (Slimeball) · 100% · 1~2개
+• 슬라임 블록 (Slime Block) · 10% · 1개"
+117,질퍽이 | (Grimer) | 알로라,exact_form,Grimer form:alolan,"• 슬라임볼 (Slimeball) · 100% · 1~2개
+• 슬라임 블록 (Slime Block) · 10% · 1개"
+118,질뻐기 | (Muk),base_form,Muk form:base,"• 슬라임볼 (Slimeball) · 100% · 1~3개
+• 슬라임 블록 (Slime Block) · 50% · 1~2개
+• 맹독구슬 (Toxic Orb) · 10% · 1개"
+119,질뻐기 | (Muk) | 알로라,exact_form,Muk form:alolan,"• 슬라임볼 (Slimeball) · 100% · 1~3개
+• 슬라임 블록 (Slime Block) · 50% · 1~2개
+• 맹독구슬 (Toxic Orb) · 10% · 1개"
+120,셀러 | (Shellder),generic,Shellder,"• 얼음 (Ice) · 100% · 1~2개
+• 모래 (Sand) · 50% · 1개
+• 여울소금 (Shoal Salt) · 10% · 1개"
+121,파르셀 | (Cloyster),generic,Cloyster,"• 얼음 (Ice) · 100% · 1~4개
+• 모래 (Sand) · 50% · 1~2개
+• 조개껍질방울 (Shell Bell) · 30% · 1개
+• 셜커 껍데기 (Shulker Shell) · 10% · 1개"
+122,고오스 | (Gastly),generic,Gastly,"• 가스트 눈물 (Ghast Tear) · 100% · 1개
+• 영혼 모래 (Soul Sand) · 50% · 1개"
+123,고우스트 | (Haunter),generic,Haunter,"• 가스트 눈물 (Ghast Tear) · 100% · 1~2개
+• 영혼 모래 (Soul Sand) · 50% · 1~2개
+• 마코열매 (Colbur Berry) · 10% · 1개"
+124,팬텀 | (Gengar),generic,Gengar,"• 가스트 눈물 (Ghast Tear) · 100% · 1~3개
+• 영혼 모래 (Soul Sand) · 50% · 1~2개
+• 팬텀 막 (Phantom Membrane) · 30% · 1개
+• 영계의천 (Reaper Cloth) · 10% · 1개"
+125,롱스톤 | (Onix),generic,Onix,"• 철반석 (Bauxite Ore) · 100% · 1~3개
+• 조약돌 (Cobblestone) · 50% · 1~2개
+• 가공되지 않은 검은 텀블스톤 (Raw Black Tumblestone) · 30% · 1~2개
+• 느림보꼬리 (Lagging Tail) · 10% · 1개"
+126,슬리프 | (Drowzee),generic,Drowzee,"• 거미 눈 (Spider Eye) · 100% · 1개
+• 멘탈허브 (Mental Herb) · 10% · 1개"
+127,슬리퍼 | (Hypno),generic,Hypno,"• 거미 눈 (Spider Eye) · 100% · 1~3개
+• 시계 (Clock) · 50% · 1개
+• 발효된 거미 눈 (Fermented Spider Eye) · 30% · 1~2개
+• 멘탈허브 (Mental Herb) · 10% · 1개"
+128,크랩 | (Krabby),generic,Krabby,"• 모래 (Sand) · 100% · 1~2개
+• 열대어 (Tropical Fish) · 50% · 1개"
+129,킹크랩 | (Kingler),generic,Kingler,"• 모래 (Sand) · 100% · 1~3개
+• 열대어 (Tropical Fish) · 50% · 1~2개
+• 복어 (Pufferfish) · 10% · 1개"
+130,찌리리공 | (Voltorb),base_form,Voltorb form:base,"• 철 베이스 (Iron Base) · 100% · 1개
+• 포켓몬볼 뚜껑 (Poké Ball Lid) · 50% · 1개
+• 몬스터볼 (Poké Ball) · 10% · 1개"
+131,찌리리공 | (Voltorb) | 히스이,exact_form,Voltorb form:hisuian,"• 나무 베이스 (Wooden Base) · 100% · 1개
+• 고대의 몬스터볼 뚜껑 (Ancient Poké Ball Lid) · 50% · 1개
+• 몬스터볼 (Ancient Poké Ball) · 10% · 1개"
+132,붐볼 | (Electrode),base_form,Electrode form:base,"• 철 베이스 (Iron Base) · 100% · 1~2개
+• 포켓몬볼 뚜껑 (Poké Ball Lid) · 50% · 1~2개
+• 몬스터볼 (Poké Ball) · 10% · 1개"
+133,붐볼 | (Electrode) | 히스이,exact_form,Electrode form:hisuian,"• 나무 베이스 (Wooden Base) · 100% · 1~2개
+• 고대의 몬스터볼 뚜껑 (Ancient Poké Ball Lid) · 50% · 1~2개
+• 몬스터볼 (Ancient Poké Ball) · 10% · 1개"
+134,아라리 | (Exeggcute),generic,Exeggcute,"• 달걀 (Egg) · 100% · 1~2개
+• 리샘열매 (Lum Berry) · 10% · 1개"
+135,나시 | (Exeggutor),base_form,Exeggutor form:base,"• 달걀 (Egg) · 100% · 1~3개
+• 리샘열매 (Lum Berry) · 50% · 1~2개
+• 야파열매 (Payapa Berry) · 30% · 1개
+• 풀주얼 (Grass Gem) · 10% · 1~2개"
+136,나시 | (Exeggutor) | 알로라,exact_form,Exeggutor form:alolan,"• 달걀 (Egg) · 100% · 1~3개
+• 리샘열매 (Lum Berry) · 50% · 1~2개
+• 하반열매 (Haban Berry) · 30% · 1개
+• 드래곤주얼 (Dragon Gem) · 10% · 1~2개"
+137,탕구리 | (Cubone),generic,Cubone,"• 뼈다귀 (Bone) · 100% · 1개
+• 거친 흙 (Coarse Dirt) · 50% · 1개"
+138,텅구리 | (Marowak),base_form,Marowak form:base,"• 뼈다귀 (Bone) · 100% · 1~2개
+• 거친 흙 (Coarse Dirt) · 50% · 1~3개
+• 뼛가루 (Bone Meal) · 30% · 1~2개
+• 스켈레톤 해골 (Skeleton Skull) · 10% · 1개"
+139,텅구리 | (Marowak) | 알로라,exact_form,Marowak form:alolan,"• 뼈다귀 (Bone) · 100% · 1~2개
+• 블레이즈 가루 (Blaze Powder) · 50% · 1~3개
+• 가스트 눈물 (Ghast Tear) · 30% · 1~2개
+• 스켈레톤 해골 (Skeleton Skull) · 10% · 1개"
+140,시라소몬 | (Hitmonlee),generic,Hitmonlee,"• 조약돌 (Cobblestone) · 100% · 1~2개
+• 시마열매 (Kelpsy Berry) · 50% · 1개
+• 검은띠 (Black Belt) · 10% · 1개"
+141,홍수몬 | (Hitmonchan),generic,Hitmonchan,"• 조약돌 (Cobblestone) · 100% · 1~2개
+• 파비열매 (Qualot Berry) · 50% · 1개
+• 럭키펀치 (Lucky Punch) · 10% · 1개
+• 펀치글러브 (Punching Glove) · 100% · 1개"
+142,내루미 | (Lickitung),generic,Lickitung,"• 가죽 (Leather) · 100% · 1~4개
+• 사과 (Apple) · 50% · 1~2개
+• 실크스카프 (Silk Scarf) · 10% · 1개"
+143,또가스 | (Koffing),generic,Koffing,"• 슬라임볼 (Slimeball) · 100% · 1~2개
+• 연막탄 (Smoke Ball) · 10% · 1개"
+144,또도가스 | (Weezing),base_form,Weezing form:base,"• 슬라임볼 (Slimeball) · 100% · 1~3개
+• 화약 (Gunpowder) · 50% · 1~3개
+• 맹독구슬 (Toxic Orb) · 10% · 1개"
+145,또도가스 | (Weezing) | 가라르,exact_form,Weezing form:galarian,"• 슬라임볼 (Slimeball) · 100% · 1~3개
+• 화약 (Gunpowder) · 50% · 1~3개
+• 페어리주얼 (Fairy Gem) · 10% · 1개"
+146,뿔카노 | (Rhyhorn),generic,Rhyhorn,"• 안산암 (Andesite) · 100% · 1~2개
+• 돌 (Stone) · 50% · 1개
+• 가공되지 않은 검은 텀블스톤 (Raw Black Tumblestone) · 30% · 1개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+147,코뿌리 | (Rhydon),generic,Rhydon,"• 안산암 (Andesite) · 100% · 1~3개
+• 돌 (Stone) · 50% · 1~3개
+• 가공되지 않은 검은 텀블스톤 (Raw Black Tumblestone) · 30% · 1~2개
+• 왕의징표석 (King's Rock) · 10% · 1개"
+148,럭키 | (Chansey),generic,Chansey,"• 달걀 (Egg) · 100% · 1~3개
+• 또뽀열매 (Grepa Berry) · 50% · 1개
+• 행복의 알 (Lucky Egg) · 10% · 1개"
+149,덩쿠리 | (Tangela),generic,Tangela,"• 덩굴 (Vines) · 100% · 1~2개
+• 뒤틀린 덩굴 (Twisting Vines) · 50% · 1~2개
+• 무순열매 (Drash Berry) · 30% · 1~2개
+• 조임밴드 (Binding Band) · 10% · 1개"
+150,캥카 | (Kangaskhan),generic,Kangaskhan,"• 가죽 (Leather) · 100% · 1~2개
+• 토끼 가죽 (Rabbit Hide) · 50% · 1~3개
+• 실크스카프 (Silk Scarf) · 10% · 1개"
+151,쏘드라 | (Horsea),generic,Horsea,"• 열대어 (Tropical Fish) · 100% · 1~2개
+• 거품 산호 (Bubble Coral) · 50% · 1개
+• 프리즈머린 조각 (Prismarine Shard) · 10% · 1개"
+152,시드라 | (Seadra),generic,Seadra,"• 열대어 (Tropical Fish) · 100% · 1~3개
+• 프리즈머린 수정 (Prismarine Crystals) · 50% · 1~2개
+• 거품 산호 (Bubble Coral) · 30% · 1~2개
+• 드래곤주얼 (Dragon Gem) · 10% · 1개"
+153,콘치 | (Goldeen),generic,Goldeen,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~2개
+• 여울소금 (Shoal Salt) · 50% · 1개
+• 물주얼 (Water Gem) · 10% · 1개"
+154,왕콘치 | (Seaking),generic,Seaking,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~3개
+• 여울소금 (Shoal Salt) · 50% · 1~2개
+• 잔물결향로 (Wave Incense) · 30% · 1개
+• 물주얼 (Water Gem) · 10% · 1개"
+155,별가사리 | (Staryu),generic,Staryu,"• 루비 (Ruby) · 100% · 1개
+• 열대어 (Tropical Fish) · 50% · 1~2개
+• 물의 돌 조각 (Water Stone Shard) · 10% · 1개"
+156,아쿠스타 | (Starmie),generic,Starmie,"• 루비 (Ruby) · 100% · 1~2개
+• 열대어 (Tropical Fish) · 50% · 1~3개
+• 바다 랜턴 (Sea Lantern) · 30% · 1개
+• 물의 돌 (Water Stone) · 10% · 1개"
+157,마임맨 | (MrMime),base_form,MrMime form:base,"• 설탕 (Sugar) · 100% · 1~3개
+• 빛의점토 (Light Clay) · 50% · 1~2개
+• 의문열매 (Enigma Berry) · 10% · 1개"
+158,마임맨 | (MrMime) | 가라르,exact_form,MrMime form:galarian,"• 설탕 (Sugar) · 100% · 1~3개
+• 꽁꽁 언 얼음 (Packed Ice) · 50% · 1~2개
+• 의문열매 (Enigma Berry) · 10% · 1개"
+159,스라크 | (Scyther),generic,Scyther,"• 수박씨 (Melon Seeds) · 100% · 1~2개
+• 호박씨 (Pumpkin Seeds) · 50% · 1~2개
+• 기적의씨 (Miracle Seed) · 10% · 1개"
+160,루주라 | (Jynx),generic,Jynx,"• 눈덩이 (Snowball) · 100% · 1~3개
+• 얼음 (Ice) · 50% · 1~2개
+• 녹지않는얼음 (Never-Melt Ice) · 10% · 1개"
+161,에레브 | (Electabuzz),generic,Electabuzz,"• 발광석 가루 (Glowstone Dust) · 100% · 1~3개
+• 천둥의 돌 조각 (Thunder Stone Shard) · 50% · 1~2개
+• 천둥의 돌 (Thunder Stone) · 10% · 1개"
+162,마그마 | (Magmar),generic,Magmar,"• 블레이즈 가루 (Blaze Powder) · 100% · 1~3개
+• 불의 돌 조각 (Fire Stone Shard) · 50% · 1~2개
+• 불꽃의 돌 (Fire Stone) · 10% · 1개"
+163,쁘사이저 | (Pinsir),generic,Pinsir,"• 수박씨 (Melon Seeds) · 100% · 1~2개
+• 호박씨 (Pumpkin Seeds) · 50% · 1~2개
+• 달인의띠 (Expert Belt) · 10% · 1개"
+164,켄타로스 | (Tauros),base_form,Tauros form:base,"• 익히지 않은 소고기 (Raw Beef) · 100% · 1~3개
+• 가죽 (Leather) · 50% · 1~2개"
+165,켄타로스 | (Tauros) | 팔데아,exact_form,Tauros form:paldean_combat,"• 익히지 않은 소고기 (Raw Beef) · 100% · 1~3개
+• 가죽 (Leather) · 50% · 1~2개"
+166,켄타로스 | (Tauros) | 팔데아,exact_form,Tauros form:paldean_blaze,"• 익히지 않은 소고기 (Raw Beef) · 100% · 1~3개
+• 가죽 (Leather) · 50% · 1~2개
+• 블레이즈 가루 (Blaze Powder) · 30% · 1~2개"
+167,켄타로스 | (Tauros) | 팔데아,exact_form,Tauros form:paldean_aqua,"• 익히지 않은 소고기 (Raw Beef) · 100% · 1~3개
+• 가죽 (Leather) · 50% · 1~2개
+• 맛있는물 (Fresh Water) · 30% · 1~2개"
+168,잉어킹 | (Magikarp),generic,Magikarp,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~2개
+• 익히지 않은 연어 (Raw Salmon) · 50% · 1개
+• 가공되지 않은 텀블스톤 (Raw Tumblestone) · 10% · 1개"
+169,갸라도스 | (Gyarados),generic,Gyarados,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~3개
+• 익히지 않은 연어 (Raw Salmon) · 50% · 1~2개
+• 가공되지 않은 하늘 텀블스톤 (Raw Sky Tumblestone) · 30% · 1~3개
+• 심해의이빨 (Deep Sea Tooth) · 10% · 1개"
+170,라프라스 | (Lapras),generic,Lapras,"• 꽁꽁 언 얼음 (Packed Ice) · 100% · 1~3개
+• 로플열매 (Chople Berry) · 50% · 1개
+• 셜커 껍데기 (Shulker Shell) · 10% · 1개"
+171,메타몽 | (Ditto),generic,Ditto,"• 슬라임볼 (Slimeball) · 100% · 1~3개
+• 스피드파우더 (Quick Powder) · 50% · 1개
+• 금속파우더 (Metal Powder) · 30% · 1개"
+172,이브이 | (Eevee),generic,Eevee,"• 토끼 가죽 (Rabbit Hide) · 100% · 1~2개
+• 에나비꼬리 (Fluffy Tail) · 50% · 1개
+• 이브이Z (Eevium Z) · 10% · 1개"
+173,샤미드 | (Vaporeon),generic,Vaporeon,"• 얼음 (Ice) · 100% · 1~2개
+• 물주얼 (Water Gem) · 50% · 1개
+• 물의 돌 조각 (Water Stone Shard) · 30% · 1~2개
+• 물의 돌 (Water Stone) · 10% · 1개"
+174,쥬피썬더 | (Jolteon),generic,Jolteon,"• 발광석 가루 (Glowstone Dust) · 100% · 1~2개
+• 전기주얼 (Electric Gem) · 50% · 1개
+• 천둥의 돌 조각 (Thunder Stone Shard) · 30% · 1~2개
+• 천둥의 돌 (Thunder Stone) · 10% · 1개"
+175,부스터 | (Flareon),generic,Flareon,"• 블레이즈 가루 (Blaze Powder) · 100% · 1~2개
+• 불꽃주얼 (Fire Gem) · 50% · 1개
+• 불의 돌 조각 (Fire Stone Shard) · 30% · 1~2개
+• 불꽃의 돌 (Fire Stone) · 10% · 1개"
+176,폴리곤 | (Porygon),generic,Porygon,"• 실리콘 (Silicon) · 100% · 1~2개
+• 노말주얼 (Normal Gem) · 50% · 1개
+• 레드 PC (Red PC) · 10% · 1개"
+177,암나이트 | (Omanyte),generic,Omanyte,"• 돌 (Stone) · 100% · 1~2개
+• 익히지 않은 대구 (Raw Cod) · 50% · 1~2개
+• 앵무조개 껍데기 (Nautilus Shell) · 10% · 1개"
+178,암스타 | (Omastar),generic,Omastar,"• 돌 (Stone) · 100% · 1~3개
+• 익히지 않은 대구 (Raw Cod) · 50% · 1~3개
+• 앵무조개 껍데기 (Nautilus Shell) · 30% · 1개
+• 보송보송바위 (Smooth Rock) · 10% · 1개"
+179,투구 | (Kabuto),generic,Kabuto,"• 돌 (Stone) · 100% · 1~2개
+• 익히지 않은 대구 (Raw Cod) · 50% · 1~2개
+• 불우렁쉥이 (Sea Pickle) · 10% · 1개"
+180,투구푸스 | (Kabutops),generic,Kabutops,"• 돌 (Stone) · 100% · 1~3개
+• 익히지 않은 대구 (Raw Cod) · 50% · 1~3개
+• 불우렁쉥이 (Sea Pickle) · 30% · 1개
+• 심해의이빨 (Deep Sea Tooth) · 10% · 1개"
+181,프테라 | (Aerodactyl),generic,Aerodactyl,"• 화강암 (Granite) · 100% · 1~3개
+• 바위주얼 (Rock Gem) · 50% · 1~2개
+• 예리한이빨 (Razor Fang) · 10% · 1개"
+182,잠만보 | (Snorlax),generic,Snorlax,"• 사과 (Apple) · 100% · 1~3개
+• 쿠키 (Cookie) · 50% · 1~2개
+• 유루열매 (Chesto Berry) · 30% · 1~2개
+• 잠만보Z (Snorlium Z) · 10% · 1개"
+183,프리져 | (Articuno) | 전설,base_form,Articuno form:base,"• 반짝가루 (Bright Powder) · 100% · 1~3개
+• 눈덩이 (Snowball) · 50% · 1~2개
+• 얼음의 돌 (Ice Stone) · 10% · 1개"
+184,프리져 | (Articuno) | 전설 · 가라르,exact_form,Articuno form:galarian,"• 반짝가루 (Bright Powder) · 100% · 1~3개
+• 에스퍼주얼 (Psychic Gem) · 50% · 1~2개
+• 예리한부리 (Sharp Beak) · 10% · 1개"
+185,썬더 | (Zapdos) | 전설,base_form,Zapdos form:base,"• 반짝가루 (Bright Powder) · 100% · 1~3개
+• 발광석 가루 (Glowstone Dust) · 50% · 1~2개
+• 천둥의 돌 (Thunder Stone) · 10% · 1개"
+186,썬더 | (Zapdos) | 전설 · 가라르,exact_form,Zapdos form:galarian,"• 반짝가루 (Bright Powder) · 100% · 1~3개
+• 격투주얼 (Fighting Gem) · 50% · 1~2개
+• 예리한부리 (Sharp Beak) · 10% · 1개"
+187,파이어 | (Moltres) | 전설,base_form,Moltres form:base,"• 반짝가루 (Bright Powder) · 100% · 1~3개
+• 블레이즈 가루 (Blaze Powder) · 50% · 1~2개
+• 불꽃의 돌 (Fire Stone) · 10% · 1개"
+188,파이어 | (Moltres) | 전설 · 가라르,exact_form,Moltres form:galarian,"• 반짝가루 (Bright Powder) · 100% · 1~3개
+• 악주얼 (Dark Gem) · 50% · 1~2개
+• 예리한부리 (Sharp Beak) · 10% · 1개"
+189,미뇽 | (Dratini),generic,Dratini,"• 크리스탈 (Crystal) · 100% · 1개
+• 사파이어 (Sapphire) · 50% · 1개"
+190,신뇽 | (Dragonair),generic,Dragonair,"• 사파이어 (Sapphire) · 100% · 1~2개
+• 크리스탈 (Crystal) · 50% · 1~3개
+• 구슬 (Orb) · 10% · 1개"
+191,망나뇽 | (Dragonite),generic,Dragonite,"• 자수정 조각 (Amethyst Shard) · 100% · 1~3개
+• 하반열매 (Haban Berry) · 50% · 1~2개
+• 구슬 (Orb) · 30% · 1개
+• 용의이빨 (Dragon Fang) · 10% · 1개"
+192,망나뇽 | (Dragonite) | Creator,generic,Dragonite,"• 자수정 조각 (Amethyst Shard) · 100% · 1~3개
+• 하반열매 (Haban Berry) · 50% · 1~2개
+• 구슬 (Orb) · 30% · 1개
+• 용의이빨 (Dragon Fang) · 10% · 1개"
+193,뮤츠 | (Mewtwo) | 전설,generic,Mewtwo,"• 반짝가루 (Bright Powder) · 100% · 1개
+• 에스퍼주얼 (Psychic Gem) · 50% · 1~2개
+• 특성캡슐 (Ability Capsule) · 10% · 1개"
+194,뮤 | (Mew) | 환상,generic,Mew,"• 반짝가루 (Bright Powder) · 100% · 1개
+• 에스퍼주얼 (Psychic Gem) · 50% · 1~2개
+• 특성캡슐 (Ability Capsule) · 10% · 1개"
+195,치코리타 | (Chikorita) | 스타팅,generic,Chikorita,"• 작은 흘림잎 (Small Dripleaf) · 100% · 1~2개
+• 으름열매 (Kebia Berry) · 10% · 1개"
+196,베이리프 | (Bayleef),generic,Bayleef,"• 작은 흘림잎 (Small Dripleaf) · 100% · 1~2개
+• 짧은 잔디 (Short Grass) · 50% · 1~2개
+• 으름열매 (Kebia Berry) · 10% · 1개"
+197,메가니움 | (Meganium),generic,Meganium,"• 고사리 (Fern) · 100% · 1~3개
+• 짧은 잔디 (Short Grass) · 50% · 1~2개
+• 으름열매 (Kebia Berry) · 30% · 1~2개
+• 하양허브 (White Herb) · 10% · 1개"
+198,브케인 | (Cyndaquil) | 스타팅,generic,Cyndaquil,"• 블레이즈 가루 (Blaze Powder) · 100% · 1~2개
+• 토끼 가죽 (Rabbit Hide) · 10% · 1개"
+199,마그케인 | (Quilava),generic,Quilava,"• 블레이즈 가루 (Blaze Powder) · 100% · 1~2개
+• 토끼 가죽 (Rabbit Hide) · 50% · 1~2개
+• 블레이즈 막대기 (Blaze Rod) · 10% · 1개"
+200,블레이범 | (Typhlosion),base_form,Typhlosion form:base,"• 블레이즈 막대기 (Blaze Rod) · 100% · 1~3개
+• 화약 (Gunpowder) · 50% · 1~3개
+• 목탄 (Charcoal) · 30% · 1개
+• 화염구슬 (Flame Orb) · 10% · 1개"
+201,블레이범 | (Typhlosion) | 히스이,exact_form,Typhlosion form:hisuian,"• 블레이즈 막대기 (Blaze Rod) · 100% · 1~3개
+• 가스트 눈물 (Ghast Tear) · 50% · 1~3개
+• 저주의부적 (Spell Tag) · 30% · 1개
+• 화염구슬 (Flame Orb) · 10% · 1개"
+202,리아코 | (Totodile) | 스타팅,generic,Totodile,"• 가죽 (Leather) · 100% · 1~2개
+• 익히지 않은 연어 (Raw Salmon) · 10% · 1개"
+203,엘리게이 | (Croconaw),generic,Croconaw,"• 가죽 (Leather) · 100% · 1~2개
+• 익히지 않은 연어 (Raw Salmon) · 50% · 1~2개
+• 끈기갈고리손톱 (Grip Claw) · 10% · 1개"
+204,장크로다일 | (Feraligatr),generic,Feraligatr,"• 가죽 (Leather) · 100% · 2~4개
+• 익히지 않은 연어 (Raw Salmon) · 50% · 1~3개
+• 물주얼 (Water Gem) · 30% · 1개
+• 심해의이빨 (Deep Sea Tooth) · 10% · 1개"
+205,꼬리선 | (Sentret),generic,Sentret,"• 가죽 (Leather) · 100% · 1~2개
+• 또뽀열매 (Grepa Berry) · 50% · 1개
+• 토끼발 (Rabbit's Foot) · 10% · 1개"
+206,다꼬리 | (Furret),generic,Furret,"• 가죽 (Leather) · 100% · 1~3개
+• 파야열매 (Iapapa Berry) · 50% · 1~2개
+• 토끼발 (Rabbit's Foot) · 10% · 1개"
+207,부우부 | (Hoothoot),generic,Hoothoot,"• 깃털 (Feather) · 100% · 1~2개
+• 달걀 (Egg) · 50% · 1개
+• 카리열매 (Chilan Berry) · 10% · 1개"
+208,야부엉 | (Noctowl),generic,Noctowl,"• 깃털 (Feather) · 100% · 1~3개
+• 뼈다귀 (Bone) · 50% · 1~2개
+• 지력날개 (Genius Feather) · 30% · 1개
+• 비행주얼 (Flying Gem) · 10% · 1개"
+209,레디바 | (Ledyba),generic,Ledyba,"• 키 큰 잔디 (Tall Grass) · 100% · 1개
+• 슬라임볼 (Slimeball) · 50% · 1개
+• 민들레 (Dandelion) · 30% · 1개"
+210,레디안 | (Ledian),generic,Ledian,"• 키 큰 잔디 (Tall Grass) · 100% · 1~2개
+• 슬라임볼 (Slimeball) · 50% · 1~2개
+• 민들레 (Dandelion) · 30% · 1~2개"
+211,페이검 | (Spinarak),generic,Spinarak,"• 거미줄 (Cobweb) · 100% · 1~2개
+• 거미 눈 (Spider Eye) · 50% · 1개"
+212,아리아도스 | (Ariados),generic,Ariados,"• 거미줄 (Cobweb) · 100% · 1~3개
+• 거미 눈 (Spider Eye) · 50% · 1~2개
+• 발효된 거미 눈 (Fermented Spider Eye) · 10% · 1개"
+213,크로뱃 | (Crobat),generic,Crobat,"• 거미 눈 (Spider Eye) · 100% · 1~4개
+• 썩은 살점 (Rotten Flesh) · 50% · 1~4개
+• 메아리 조각 (Echo Shard) · 30% · 1~2개
+• 예리한이빨 (Razor Fang) · 10% · 1개"
+214,초라기 | (Chinchou),generic,Chinchou,"• 익히지 않은 대구 (Raw Cod) · 100% · 1개
+• 발광석 가루 (Glowstone Dust) · 50% · 1개"
+215,랜턴 | (Lanturn),generic,Lanturn,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~2개
+• 열대어 (Tropical Fish) · 50% · 1~2개
+• 발광석 가루 (Glowstone Dust) · 30% · 1~3개
+• 바다 랜턴 (Sea Lantern) · 10% · 1개"
+216,피츄 | (Pichu),generic,Pichu,"• 발광석 가루 (Glowstone Dust) · 100% · 1~2개
+• 레드스톤 가루 (Redstone Dust) · 50% · 1개"
+217,피츄 | (Pichu) | Spiky,generic,Pichu,"• 발광석 가루 (Glowstone Dust) · 100% · 1~2개
+• 레드스톤 가루 (Redstone Dust) · 50% · 1개"
+218,삐 | (Cleffa),generic,Cleffa,"• 가죽 (Leather) · 100% · 1~2개
+• 설탕 (Sugar) · 50% · 1개"
+219,푸푸린 | (Igglybuff),generic,Igglybuff,"• 가죽 (Leather) · 100% · 1~2개
+• 설탕 (Sugar) · 50% · 1개"
+220,토게피 | (Togepi),generic,Togepi,"• 달걀 (Egg) · 100% · 1~2개
+• 슬라임볼 (Slimeball) · 50% · 1개"
+221,토게틱 | (Togetic),generic,Togetic,"• 깃털 (Feather) · 100% · 1~2개
+• 달걀 (Egg) · 50% · 1~3개
+• 페어리주얼 (Fairy Gem) · 10% · 1~3개"
+222,네이티 | (Natu),generic,Natu,"• 익히지 않은 닭고기 (Raw Chicken) · 100% · 1~2개
+• 깃털 (Feather) · 50% · 1~2개
+• 엔더 진주 (Ender Pearl) · 10% · 1개"
+223,네이티오 | (Xatu),generic,Xatu,"• 익히지 않은 닭고기 (Raw Chicken) · 100% · 1~3개
+• 깃털 (Feather) · 50% · 1~2개
+• 엔더 진주 (Ender Pearl) · 30% · 1~2개
+• 정신력날개 (Clever Feather) · 10% · 1개"
+224,메리프 | (Mareep),default_key,Mareep palette:none,"• 하얀색 양털 (White Wool) · 100% · 1~3개
+• 익히지 않은 양고기 (Raw Mutton) · 50% · 1~4개"
+225,메리프 | (Mareep) | Shorn,exact_form,Mareep form:shorn,• 익히지 않은 양고기 (Raw Mutton) · 100% · 1~4개
+226,보송송 | (Flaaffy),generic,Flaaffy,"• 하얀색 양털 (White Wool) · 100% · 1~2개
+• 익히지 않은 양고기 (Raw Mutton) · 50% · 1~4개"
+227,전룡 | (Ampharos),generic,Ampharos,"• 익히지 않은 양고기 (Raw Mutton) · 100% · 2~3개
+• 레드스톤 가루 (Redstone Dust) · 50% · 1~3개
+• 가죽 (Leather) · 30% · 1~2개
+• 전기주얼 (Electric Gem) · 10% · 1개"
+228,아르코 | (Bellossom),generic,Bellossom,"• 양귀비 (Poppy) · 100% · 3~5개
+• 빨간색 튤립 (Red Tulip) · 50% · 1~3개
+• 빨간색 염료 (Red Dye) · 30% · 1~2개
+• 그래스시드 (Grassy Seed) · 10% · 1개"
+229,마릴 | (Marill),generic,Marill,"• 토끼 가죽 (Rabbit Hide) · 100% · 1~2개
+• 익히지 않은 토끼고기 (Raw Rabbit) · 50% · 1개
+• 블루메일 (Bubble Mail) · 10% · 1개"
+230,마릴리 | (Azumarill),generic,Azumarill,"• 토끼 가죽 (Rabbit Hide) · 100% · 2~3개
+• 맛있는물 (Fresh Water) · 50% · 1~2개
+• 블루메일 (Bubble Mail) · 30% · 1~2개
+• 토끼발 (Rabbit's Foot) · 10% · 1개"
+231,꼬지모 | (Sudowoodo),generic,Sudowoodo,"• 막대기 (Stick) · 100% · 1~2개
+• 가문비나무 잎 (Spruce Leaves) · 50% · 1~2개
+• 가공되지 않은 검은 텀블스톤 (Raw Black Tumblestone) · 30% · 1~2개
+• 리프의 돌 조각 (Leaf Stone Shard) · 10% · 1개"
+232,왕구리 | (Politoed),generic,Politoed,"• 수련잎 (Lily Pad) · 100% · 2~3개
+• 초록빛 개구리불 (Verdant Froglight) · 50% · 1~2개
+• 물주얼 (Water Gem) · 30% · 1개
+• 왕의징표석 (King's Rock) · 10% · 1개"
+233,통통코 | (Hoppip),generic,Hoppip,"• 알리움 (Allium) · 100% · 1~2개
+• 밀 씨앗 (Wheat Seeds) · 50% · 1~2개
+• 플카열매 (Yache Berry) · 10% · 1개"
+234,두코 | (Skiploom),generic,Skiploom,"• 데이지 (Oxeye Daisy) · 100% · 1~2개
+• 밀 씨앗 (Wheat Seeds) · 50% · 1~3개
+• 플카열매 (Yache Berry) · 10% · 1개"
+235,솜솜코 | (Jumpluff),generic,Jumpluff,"• 민들레 (Dandelion) · 100% · 1~3개
+• 수레국화 (Cornflower) · 50% · 1~3개
+• 플카열매 (Yache Berry) · 10% · 1~2개
+• 빛이끼 (Luminous Moss) · 10% · 1개"
+236,에이팜 | (Aipom),generic,Aipom,"• 가죽 (Leather) · 100% · 1~2개
+• 나나열매 (Nanab Berry) · 50% · 1~2개
+• 갈색 염료 (Brown Dye) · 10% · 1~2개
+• 에나비꼬리 (Fluffy Tail) · 10% · 1개"
+237,해너츠 | (Sunkern),generic,Sunkern,"• 밀 씨앗 (Wheat Seeds) · 100% · 1~2개
+• 비트 씨앗 (Beetroot Seeds) · 50% · 1~2개
+• 해바라기 (Sunflower) · 10% · 1개"
+238,해루미 | (Sunflora),generic,Sunflora,"• 밀 씨앗 (Wheat Seeds) · 100% · 1~3개
+• 해바라기 (Sunflower) · 50% · 1~2개
+• 미클열매 (Micle Berry) · 10% · 1개"
+239,왕자리 | (Yanma),generic,Yanma,"• 거미 눈 (Spider Eye) · 100% · 1~2개
+• 슬라임볼 (Slimeball) · 50% · 1~2개
+• 캄라열매 (Salac Berry) · 10% · 1개"
+240,우파 | (Wooper),base_form,Wooper form:base,"• 점토 덩이 (Clay Ball) · 100% · 1개
+• 모래 (Sand) · 50% · 1~2개"
+241,우파 | (Wooper) | 팔데아,exact_form,Wooper form:paldean,"• 슬라임볼 (Slimeball) · 100% · 1개
+• 진흙 (Mud) · 50% · 1개"
+242,누오 | (Quagsire),generic,Quagsire,"• 점토 덩이 (Clay Ball) · 100% · 1~3개
+• 모래 (Sand) · 50% · 1~2개
+• 점토 (Clay) · 10% · 1개"
+243,에브이 | (Espeon),generic,Espeon,"• 엔더 진주 (Ender Pearl) · 100% · 1~2개
+• 에스퍼주얼 (Psychic Gem) · 50% · 1개
+• 각성의 돌 조각 (Dawn Stone Shard) · 30% · 1~2개
+• 각성의 돌 (Dawn Stone) · 10% · 1개"
+244,블래키 | (Umbreon),generic,Umbreon,"• 엔더 진주 (Ender Pearl) · 100% · 1~2개
+• 악주얼 (Dark Gem) · 50% · 1개
+• 어둠의 돌 조각 (Dusk Stone Shard) · 30% · 1~2개
+• 어둠의 돌 (Dusk Stone) · 10% · 1개"
+245,니로우 | (Murkrow),generic,Murkrow,"• 깃털 (Feather) · 100% · 1~2개
+• 익히지 않은 닭고기 (Raw Chicken) · 50% · 1개
+• 빛의돌 조각 (Shiny Stone Shard) · 10% · 1개"
+246,야도킹 | (Slowking),base_form,Slowking form:base,"• 익히지 않은 돼지고기 (Raw Porkchop) · 100% · 1~3개
+• 익히지 않은 대구 (Raw Cod) · 50% · 1~2개
+• 물주얼 (Water Gem) · 30% · 1개
+• 맛있는꼬리 (Slowpoke Tail) · 10% · 1개"
+247,야도킹 | (Slowking) | 가라르,exact_form,Slowking form:galarian,"• 익히지 않은 돼지고기 (Raw Porkchop) · 100% · 1~3개
+• 엔더 진주 (Ender Pearl) · 50% · 1~2개
+• 독주얼 (Poison Gem) · 30% · 1개
+• 맛있는꼬리 (Slowpoke Tail) · 10% · 1개"
+248,무우마 | (Misdreavus),generic,Misdreavus,"• 가스트 눈물 (Ghast Tear) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 어둠의 돌 조각 (Dusk Stone Shard) · 10% · 1개"
+249,안농 | (Unown) | A,exact_form,Unown form:a,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'A' (Unown Block 'A') · 10% · 1개"
+250,안농 | (Unown) | B,exact_form,Unown form:b,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'B' (Unown Block 'B') · 10% · 1개"
+251,안농 | (Unown) | C,exact_form,Unown form:c,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'C' (Unown Block 'C') · 10% · 1개"
+252,안농 | (Unown) | D,exact_form,Unown form:d,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'D' (Unown Block 'D') · 10% · 1개"
+253,안농 | (Unown) | E,exact_form,Unown form:e,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'E' (Unown Block 'E') · 10% · 1개"
+254,안농 | (Unown) | F,exact_form,Unown form:f,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'F' (Unown Block 'F') · 10% · 1개"
+255,안농 | (Unown) | G,exact_form,Unown form:g,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'G' (Unown Block 'G') · 10% · 1개"
+256,안농 | (Unown) | H,exact_form,Unown form:h,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'H' (Unown Block 'H') · 10% · 1개"
+257,안농 | (Unown) | I,exact_form,Unown form:i,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'I' (Unown Block 'I') · 10% · 1개"
+258,안농 | (Unown) | J,exact_form,Unown form:j,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'J' (Unown Block 'J') · 10% · 1개"
+259,안농 | (Unown) | K,exact_form,Unown form:k,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'K' (Unown Block 'K') · 10% · 1개"
+260,안농 | (Unown) | L,exact_form,Unown form:l,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'L' (Unown Block 'L') · 10% · 1개"
+261,안농 | (Unown) | M,exact_form,Unown form:m,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'M' (Unown Block 'M') · 10% · 1개"
+262,안농 | (Unown) | N,exact_form,Unown form:n,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'N' (Unown Block 'N') · 10% · 1개"
+263,안농 | (Unown) | O,exact_form,Unown form:o,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'O' (Unown Block 'O') · 10% · 1개"
+264,안농 | (Unown) | P,exact_form,Unown form:p,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'P' (Unown Block 'P') · 10% · 1개"
+265,안농 | (Unown) | Q,exact_form,Unown form:q,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'Q' (Unown Block 'Q') · 10% · 1개"
+266,안농 | (Unown) | R,exact_form,Unown form:r,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'R' (Unown Block 'R') · 10% · 1개"
+267,안농 | (Unown) | S,exact_form,Unown form:s,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'S' (Unown Block 'S') · 10% · 1개"
+268,안농 | (Unown) | T,exact_form,Unown form:t,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'T' (Unown Block 'T') · 10% · 1개"
+269,안농 | (Unown) | U,exact_form,Unown form:u,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'U' (Unown Block 'U') · 10% · 1개"
+270,안농 | (Unown) | V,exact_form,Unown form:v,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'V' (Unown Block 'V') · 10% · 1개"
+271,안농 | (Unown) | W,exact_form,Unown form:w,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'W' (Unown Block 'W') · 10% · 1개"
+272,안농 | (Unown) | X,exact_form,Unown form:x,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'X' (Unown Block 'X') · 10% · 1개"
+273,안농 | (Unown) | Y,exact_form,Unown form:y,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'Y' (Unown Block 'Y') · 10% · 1개"
+274,안농 | (Unown) | Z,exact_form,Unown form:z,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 'Z' (Unown Block 'Z') · 10% · 1개"
+275,안농 | (Unown) | Question,exact_form,Unown form:question,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 '?' (Unown Block '?') · 10% · 1개"
+276,안농 | (Unown) | Exclamation,exact_form,Unown form:exclamation,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 미확인블록 '!' (Unown Block '!') · 10% · 1개"
+277,마자용 | (Wobbuffet),generic,Wobbuffet,"• 질문메일 (Inquiry Mail) · 100% · 1개
+• 규살열매 (Apicot Berry) · 50% · 1~2개
+• 용아열매 (Ganlon Berry) · 30% · 1~2개"
+278,키링키 | (Girafarig),generic,Girafarig,"• 아카시아나무 잎 (Acacia Leaves) · 100% · 1~2개
+• 가죽 (Leather) · 50% · 1~2개
+• 아카시아나무 묘목 (Acacia Sapling) · 30% · 1개"
+279,피콘 | (Pineco),generic,Pineco,"• 실 (String) · 100% · 1~2개
+• 가문비나무 원목 (Spruce Log) · 50% · 1개"
+280,쏘콘 | (Forretress),generic,Forretress,"• 실 (String) · 100% · 1~3개
+• 가문비나무 원목 (Spruce Log) · 50% · 1~2개
+• 셜커 껍데기 (Shulker Shell) · 30% · 1~2개
+• 검은철구 (Iron Ball) · 10% · 1개"
+281,노고치 | (Dunsparce),generic,Dunsparce,"• 깃털 (Feather) · 100% · 1~2개
+• 모래 (Sand) · 50% · 1개"
+282,글라이거 | (Gligar),generic,Gligar,"• 돌 (Stone) · 100% · 1~2개
+• 슈캐열매 (Shuca Berry) · 50% · 1개
+• 선제공격손톱 (Quick Claw) · 10% · 1개"
+283,강철톤 | (Steelix),generic,Steelix,"• 철 원석 (Raw Iron) · 100% · 2~4개
+• 은 주괴 (Silver Ingot) · 50% · 1~3개
+• 느림보꼬리 (Lagging Tail) · 30% · 1개
+• 금속코트 (Metal Coat) · 10% · 1개"
+284,블루 | (Snubbull),generic,Snubbull,"• 뼈다귀 (Bone) · 100% · 1개
+• 설탕 (Sugar) · 50% · 1~2개
+• 러브러브볼 뚜껑 (Love Ball Lid) · 10% · 1개"
+285,그랑블루 | (Granbull),generic,Granbull,"• 뼈다귀 (Bone) · 100% · 1~3개
+• 설탕 (Sugar) · 50% · 1~3개
+• 러브러브볼 (Love Ball) · 10% · 1개"
+286,침바루 | (Qwilfish),base_form,Qwilfish form:base,"• 복어 (Pufferfish) · 100% · 1~2개
+• 끈적끈적바늘 (Sticky Barb) · 50% · 1개
+• 독바늘 (Poison Barb) · 10% · 1개"
+287,침바루 | (Qwilfish) | 히스이,exact_form,Qwilfish form:hisuian,"• 복어 (Pufferfish) · 100% · 1~2개
+• 끈적끈적바늘 (Sticky Barb) · 50% · 1개
+• 독바늘 (Poison Barb) · 10% · 1개"
+288,핫삼 | (Scizor),generic,Scizor,"• 철 원석 (Raw Iron) · 100% · 1~3개
+• 알루미늄 주괴 (Aluminum Ingot) · 50% · 1~3개
+• 예리한 손톱 (Razor Claw) · 30% · 1개
+• 금속코트 (Metal Coat) · 10% · 1개"
+289,단단지 | (Shuckle),generic,Shuckle,"• 오랭열매 (Oran Berry) · 100% · 1~2개
+• 나무열매쥬스 (Berry Juice) · 50% · 1개
+• 셜커 껍데기 (Shulker Shell) · 30% · 1~2개"
+290,헤라크로스 | (Heracross),generic,Heracross,"• 슬라임볼 (Slimeball) · 100% · 1~2개
+• 바코열매 (Coba Berry) · 50% · 1~2개
+• 벌집 조각 (Honeycomb) · 30% · 1개
+• 꿀이 든 병 (Honey Bottle) · 10% · 1개"
+291,포푸니 | (Sneasel),base_form,Sneasel form:base,"• 눈덩이 (Snowball) · 100% · 1~2개
+• 얼음 (Ice) · 50% · 1~2개
+• 예리한 손톱 (Razor Claw) · 10% · 1개"
+292,포푸니 | (Sneasel) | 히스이,exact_form,Sneasel form:hisuian,"• 슬라임볼 (Slimeball) · 100% · 1~2개
+• 독바늘 (Poison Barb) · 50% · 1개
+• 예리한 손톱 (Razor Claw) · 10% · 1개"
+293,깜지곰 | (Teddiursa),generic,Teddiursa,"• 익히지 않은 연어 (Raw Salmon) · 100% · 1개
+• 가죽 (Leather) · 50% · 1개
+• 벌집 조각 (Honeycomb) · 10% · 1개"
+294,링곰 | (Ursaring),generic,Ursaring,"• 익히지 않은 연어 (Raw Salmon) · 100% · 1~3개
+• 가죽 (Leather) · 50% · 1~2개
+• 꿀이 든 병 (Honey Bottle) · 30% · 1개
+• 선제공격손톱 (Quick Claw) · 10% · 1개"
+295,마그마그 | (Slugma),generic,Slugma,"• 블레이즈 가루 (Blaze Powder) · 100% · 1~2개
+• 마그마 크림 (Magma Cream) · 50% · 1개
+• 마그마 블록 (Magma Block) · 10% · 1개"
+296,마그카르고 | (Magcargo),generic,Magcargo,"• 블레이즈 막대기 (Blaze Rod) · 100% · 1~2개
+• 마그마 크림 (Magma Cream) · 50% · 1~3개
+• 마그마 블록 (Magma Block) · 30% · 1~2개
+• 용암 양동이 (Lava Bucket) · 10% · 1개"
+297,꾸꾸리 | (Swinub),generic,Swinub,"• 익히지 않은 돼지고기 (Raw Porkchop) · 100% · 1~2개
+• 가죽 (Leather) · 50% · 1개
+• 눈덩이 (Snowball) · 30% · 1개"
+298,메꾸리 | (Piloswine),generic,Piloswine,"• 익히지 않은 돼지고기 (Raw Porkchop) · 100% · 1~3개
+• 가죽 (Leather) · 50% · 1~2개
+• 꽁꽁 언 얼음 (Packed Ice) · 30% · 1~2개
+• 오카열매 (Occa Berry) · 10% · 1개"
+299,코산호 | (Corsola),base_form,Corsola form:base,"• 뇌 산호 (Brain Coral) · 100% · 1~2개
+• 뇌 산호 부채 (Brain Coral Fan) · 50% · 1개
+• 물의 돌 조각 (Water Stone Shard) · 30% · 1개
+• 축축한바위 (Damp Rock) · 10% · 1개"
+300,코산호 | (Corsola) | 가라르,exact_form,Corsola form:galarian,"• 죽은 뇌 산호 (Dead Brain Coral) · 100% · 1~2개
+• 죽은 뇌 산호 부채 (Dead Brain Coral Fan) · 50% · 1개
+• 어둠의 돌 조각 (Dusk Stone Shard) · 30% · 1개
+• 가벼운돌 (Float Stone) · 10% · 1개"
+301,총어 | (Remoraid),generic,Remoraid,"• 열대어 (Tropical Fish) · 100% · 1개
+• 파도메일 (Wave Mail) · 50% · 1개"
+302,대포무노 | (Octillery),generic,Octillery,"• 먹물 주머니 (Ink Sac) · 100% · 1~2개
+• 열대어 (Tropical Fish) · 50% · 1~2개
+• 조임밴드 (Binding Band) · 10% · 1개"
+303,딜리버드 | (Delibird),generic,Delibird,"• 익히지 않은 닭고기 (Raw Chicken) · 100% · 1~2개
+• 에어메일 (Air Mail) · 50% · 1개
+• 바리비열매 (Babiri Berry) · 30% · 1개
+• 꾸러미 (Bundle) · 10% · 1개"
+304,만타인 | (Mantine),generic,Mantine,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~3개
+• 가공되지 않은 하늘 텀블스톤 (Raw Sky Tumblestone) · 50% · 1~2개
+• 비행주얼 (Flying Gem) · 30% · 1개
+• 팬텀 막 (Phantom Membrane) · 10% · 1개"
+305,무장조 | (Skarmory),generic,Skarmory,"• 알루미늄 주괴 (Aluminum Ingot) · 100% · 1~2개
+• 은 주괴 (Silver Ingot) · 50% · 1~2개
+• 예리한부리 (Sharp Beak) · 10% · 1개"
+306,델빌 | (Houndour),generic,Houndour,"• 뼈다귀 (Bone) · 100% · 1~2개
+• 블레이즈 가루 (Blaze Powder) · 50% · 1~2개"
+307,헬가 | (Houndoom),generic,Houndoom,"• 뼈다귀 (Bone) · 100% · 1~3개
+• 블레이즈 막대기 (Blaze Rod) · 50% · 1~3개
+• 어둠의 돌 조각 (Dusk Stone Shard) · 30% · 1개"
+308,킹드라 | (Kingdra),generic,Kingdra,"• 열대어 (Tropical Fish) · 100% · 1~3개
+• 거품 산호 (Bubble Coral) · 50% · 1~2개
+• 드래곤주얼 (Dragon Gem) · 30% · 1개
+• 용의비늘 (Dragon Scale) · 10% · 1개"
+309,코코리 | (Phanpy),generic,Phanpy,"• 가죽 (Leather) · 100% · 1~2개
+• 안산암 (Andesite) · 50% · 1개
+• 플카열매 (Yache Berry) · 10% · 1개"
+310,코리갑 | (Donphan),generic,Donphan,"• 가죽 (Leather) · 100% · 2~3개
+• 안산암 (Andesite) · 50% · 1~2개
+• 플카열매 (Yache Berry) · 10% · 1개"
+311,폴리곤2 | (Porygon2),generic,Porygon2,"• 실리콘 (Silicon) · 100% · 2~3개
+• 노말주얼 (Normal Gem) · 50% · 1개
+• 업그레이드 (Up-Grade) · 30% · 1개
+• 레드 PC (Red PC) · 10% · 1개"
+312,노라키 | (Stantler),generic,Stantler,"• 가죽 (Leather) · 100% · 2~3개
+• 익히지 않은 소고기 (Raw Beef) · 50% · 1~2개
+• 린드열매 (Rindo Berry) · 10% · 1개"
+313,루브도 | (Smeargle),generic,Smeargle,"• 연두색 염료 (Lime Dye) · 100% · 1개
+• 솔 (Brush) · 50% · 1개
+• 분홍색 염료 (Pink Dye) · 30% · 1개
+• 빨간색 염료 (Red Dye) · 10% · 1개
+• 자홍색 염료 (Magenta Dye) · 10% · 1개
+• 보라색 염료 (Purple Dye) · 10% · 1개
+• 검은색 염료 (Black Dye) · 10% · 1개
+• 초록색 염료 (Green Dye) · 10% · 1개
+• 하얀색 염료 (White Dye) · 10% · 1개
+• 파란색 염료 (Blue Dye) · 10% · 1개
+• 하늘색 염료 (Light Blue Dye) · 10% · 1개
+• 청록색 염료 (Cyan Dye) · 10% · 1개
+• 회색 염료 (Gray Dye) · 10% · 1개
+• 회백색 염료 (Light Gray Dye) · 10% · 1개
+• 노란색 염료 (Yellow Dye) · 10% · 1개
+• 주황색 염료 (Orange Dye) · 10% · 1개
+• 갈색 염료 (Brown Dye) · 10% · 1개"
+314,배루키 | (Tyrogue),generic,Tyrogue,"• 조약돌 (Cobblestone) · 100% · 1~2개
+• 스타열매 (Starf Berry) · 50% · 1개"
+315,카포에라 | (Hitmontop),generic,Hitmontop,"• 조약돌 (Cobblestone) · 100% · 1~2개
+• 토망열매 (Tamato Berry) · 50% · 1개
+• 검은띠 (Black Belt) · 10% · 1개
+• 속임수주사위 (Loaded Dice) · 30% · 1개"
+316,뽀뽀라 | (Smoochum),generic,Smoochum,"• 얼음 (Ice) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개"
+317,에레키드 | (Elekid),generic,Elekid,"• 레드스톤 가루 (Redstone Dust) · 100% · 1~2개
+• 충전지 (Cell Battery) · 50% · 1개"
+318,마그비 | (Magby),generic,Magby,"• 블레이즈 가루 (Blaze Powder) · 100% · 1~2개
+• 마그마 크림 (Magma Cream) · 50% · 1개"
+319,밀탱크 | (Miltank),generic,Miltank,"• 익히지 않은 소고기 (Raw Beef) · 100% · 1~3개
+• 가죽 (Leather) · 50% · 1~2개
+• 튼튼밀크 (Moomoo Milk) · 30% · 1개
+• 종 (Bell) · 10% · 1개"
+320,해피너스 | (Blissey),generic,Blissey,"• 달걀 (Egg) · 100% · 1~3개
+• 또뽀열매 (Grepa Berry) · 50% · 1~2개
+• 행복의 알 (Lucky Egg) · 30% · 1개
+• 변함없는돌 (Everstone) · 10% · 1개"
+321,라이코 | (Raikou) | 전설,generic,Raikou,"• 발광석 (Glowstone) · 100% · 1~3개
+• 전기주얼 (Electric Gem) · 50% · 1~2개
+• 자석 (Magnet) · 10% · 1개"
+322,앤테이 | (Entei) | 전설,generic,Entei,"• 블레이즈 막대기 (Blaze Rod) · 100% · 1~3개
+• 불꽃주얼 (Fire Gem) · 50% · 1~2개
+• 목탄 (Charcoal) · 10% · 1개"
+323,스이쿤 | (Suicune) | 전설,generic,Suicune,"• 푸른얼음 (Blue Ice) · 100% · 1~3개
+• 물주얼 (Water Gem) · 50% · 1~2개
+• 신비의물방울 (Mystic Water) · 10% · 1개"
+324,애버라스 | (Larvitar),generic,Larvitar,"• 안산암 (Andesite) · 100% · 1~2개
+• 에메랄드 (Emerald) · 50% · 1개
+• 크리스탈 (Crystal) · 30% · 1개"
+325,데기라스 | (Pupitar),generic,Pupitar,"• 안산암 (Andesite) · 100% · 1~3개
+• 에메랄드 (Emerald) · 50% · 1~2개
+• 크리스탈 (Crystal) · 30% · 1~2개"
+326,마기라스 | (Tyranitar),generic,Tyranitar,"• 안산암 (Andesite) · 100% · 2~4개
+• 윤나는 안산암 (Polished Andesite) · 50% · 1~3개
+• 에메랄드 (Emerald) · 30% · 1~2개
+• 다이아몬드 (Diamond) · 10% · 1개"
+327,루기아 | (Lugia) | 전설,generic,Lugia,"• 엔더의 눈 (Eye of Ender) · 100% · 1~3개
+• 물주얼 (Water Gem) · 50% · 1~2개
+• 바다의 심장 (Heart of the Sea) · 10% · 1개"
+328,Ho-Oh | (Ho-Oh) | 전설,generic,Ho-oh,"• 엔더의 눈 (Eye of Ender) · 100% · 1~3개
+• 불꽃주얼 (Fire Gem) · 50% · 1~2개
+• 생명의구슬 (Life Orb) · 10% · 1개"
+329,세레비 | (Celebi) | 환상,generic,Celebi,"• 은방울꽃 (Lily of the Valley) · 100% · 2~5개
+• 풀주얼 (Grass Gem) · 50% · 1~2개
+• 기적의씨 (Miracle Seed) · 10% · 1개"
+330,나무지기 | (Treecko) | 스타팅,generic,Treecko,"• 밀 씨앗 (Wheat Seeds) · 100% · 1~2개
+• 정글나무 잎 (Jungle Leaves) · 10% · 1개"
+331,나무돌이 | (Grovyle),generic,Grovyle,"• 밀 씨앗 (Wheat Seeds) · 100% · 1~3개
+• 정글나무 잎 (Jungle Leaves) · 50% · 1~2개
+• 기적의씨 (Miracle Seed) · 10% · 1개"
+332,나무킹 | (Sceptile),generic,Sceptile,"• 밀 씨앗 (Wheat Seeds) · 100% · 1~3개
+• 정글나무 잎 (Jungle Leaves) · 50% · 1~2개
+• 오카열매 (Occa Berry) · 30% · 1~2개
+• 기적의씨 (Miracle Seed) · 10% · 1개"
+333,아차모 | (Torchic) | 스타팅,generic,Torchic,"• 익히지 않은 닭고기 (Raw Chicken) · 100% · 2개
+• 블레이즈 가루 (Blaze Powder) · 10% · 1개"
+334,영치코 | (Combusken),generic,Combusken,"• 익히지 않은 닭고기 (Raw Chicken) · 100% · 1~3개
+• 블레이즈 가루 (Blaze Powder) · 50% · 1~2개
+• 목탄 (Charcoal) · 10% · 1개"
+335,번치코 | (Blaziken),generic,Blaziken,"• 익히지 않은 닭고기 (Raw Chicken) · 100% · 1~3개
+• 블레이즈 가루 (Blaze Powder) · 50% · 1~2개
+• 꼬시개열매 (Passho Berry) · 30% · 1~2개
+• 목탄 (Charcoal) · 10% · 1개"
+336,물짱이 | (Mudkip) | 스타팅,generic,Mudkip,"• 점토 덩이 (Clay Ball) · 100% · 1~2개
+• 맛있는물 (Fresh Water) · 10% · 1개"
+337,늪짱이 | (Marshtomp),generic,Marshtomp,"• 점토 덩이 (Clay Ball) · 100% · 1~3개
+• 맛있는물 (Fresh Water) · 50% · 1~2개
+• 신비의물방울 (Mystic Water) · 10% · 1개"
+338,대짱이 | (Swampert),generic,Swampert,"• 점토 (Clay) · 100% · 1~3개
+• 맛있는물 (Fresh Water) · 50% · 1~2개
+• 린드열매 (Rindo Berry) · 30% · 1~2개
+• 신비의물방울 (Mystic Water) · 10% · 1개"
+339,포챠나 | (Poochyena),generic,Poochyena,"• 뼈다귀 (Bone) · 100% · 1~2개
+• 익히지 않은 토끼고기 (Raw Rabbit) · 50% · 1개"
+340,그라에나 | (Mightyena),generic,Mightyena,"• 뼈다귀 (Bone) · 100% · 2~3개
+• 익히지 않은 토끼고기 (Raw Rabbit) · 50% · 1~2개
+• 예리한이빨 (Razor Fang) · 10% · 1개"
+341,지그제구리 | (Zigzagoon),base_form,Zigzagoon form:base,"• 뼈다귀 (Bone) · 100% · 1~2개
+• 오렌지메일 (Orange Mail) · 50% · 1개"
+342,지그제구리 | (Zigzagoon) | 가라르,exact_form,Zigzagoon form:galarian,"• 뼈다귀 (Bone) · 100% · 1~2개
+• 잔디메일 (Grass Mail) · 50% · 1개"
+343,직구리 | (Linoone),base_form,Linoone form:base,"• 뼈다귀 (Bone) · 100% · 1~3개
+• 오렌지메일 (Orange Mail) · 50% · 1~2개
+• 예리한 손톱 (Razor Claw) · 10% · 1개"
+344,직구리 | (Linoone) | 가라르,exact_form,Linoone form:galarian,"• 뼈다귀 (Bone) · 100% · 1~3개
+• 잔디메일 (Grass Mail) · 50% · 1~2개
+• 예리한 손톱 (Razor Claw) · 10% · 1개"
+345,개무소 | (Wurmple),generic,Wurmple,"• 실 (String) · 100% · 1~2개
+• 거미줄 (Cobweb) · 10% · 1개"
+346,실쿤 | (Silcoon),generic,Silcoon,"• 실 (String) · 100% · 1~2개
+• 거미줄 (Cobweb) · 50% · 1~2개
+• 아름다운 허물 (Shed Shell) · 10% · 1개"
+347,뷰티플라이 | (Beautifly),generic,Beautifly,"• 실 (String) · 100% · 1~3개
+• 발효된 거미 눈 (Fermented Spider Eye) · 50% · 1~2개
+• 은빛가루 (Silver Powder) · 10% · 1개"
+348,카스쿤 | (Cascoon),generic,Cascoon,"• 실 (String) · 100% · 1~2개
+• 거미줄 (Cobweb) · 50% · 1~2개
+• 아름다운 허물 (Shed Shell) · 10% · 1개"
+349,독케일 | (Dustox),generic,Dustox,"• 실 (String) · 100% · 1~3개
+• 발효된 거미 눈 (Fermented Spider Eye) · 50% · 1~2개
+• 은빛가루 (Silver Powder) · 10% · 1개"
+350,연꽃몬 | (Lotad),generic,Lotad,"• 수련잎 (Lily Pad) · 100% · 1~2개
+• 맛있는물 (Fresh Water) · 50% · 1개"
+351,로토스 | (Lombre),generic,Lombre,"• 수련잎 (Lily Pad) · 100% · 1~3개
+• 맛있는물 (Fresh Water) · 50% · 1개
+• 기적의씨 (Miracle Seed) · 10% · 1개"
+352,로파파 | (Ludicolo),generic,Ludicolo,"• 수련잎 (Lily Pad) · 100% · 1~3개
+• 맛있는물 (Fresh Water) · 50% · 1~2개
+• 기적의씨 (Miracle Seed) · 10% · 1개"
+353,도토링 | (Seedot),generic,Seedot,"• 가문비나무 잎 (Spruce Leaves) · 100% · 1~2개
+• 주여열매 (Yago Berry) · 50% · 1개"
+354,잎새코 | (Nuzleaf),generic,Nuzleaf,"• 가문비나무 잎 (Spruce Leaves) · 100% · 1~3개
+• 주여열매 (Yago Berry) · 50% · 1개
+• 작은 흘림잎 (Small Dripleaf) · 30% · 1개
+• 파워풀허브 (Power Herb) · 10% · 1개"
+355,다탱구 | (Shiftry),generic,Shiftry,"• 가문비나무 잎 (Spruce Leaves) · 100% · 1~3개
+• 주여열매 (Yago Berry) · 50% · 1~2개
+• 파워풀허브 (Power Herb) · 10% · 1개"
+356,테일로 | (Taillow),generic,Taillow,"• 깃털 (Feather) · 100% · 1~2개
+• 달걀 (Egg) · 50% · 1개"
+357,스왈로 | (Swellow),generic,Swellow,"• 깃털 (Feather) · 100% · 1~3개
+• 달걀 (Egg) · 50% · 1~2개
+• 근력날개 (Muscle Feather) · 30% · 1개
+• 비행주얼 (Flying Gem) · 10% · 1개"
+358,갈모매 | (Wingull),generic,Wingull,"• 깃털 (Feather) · 100% · 1~2개
+• 달걀 (Egg) · 50% · 1개"
+359,패리퍼 | (Pelipper),generic,Pelipper,"• 깃털 (Feather) · 100% · 1~3개
+• 달걀 (Egg) · 50% · 1~2개
+• 지력날개 (Genius Feather) · 30% · 1개
+• 신비의물방울 (Mystic Water) · 10% · 1개"
+360,랄토스 | (Ralts),generic,Ralts,"• 엔더 진주 (Ender Pearl) · 100% · 1~2개
+• 엔더의 눈 (Eye of Ender) · 10% · 1개"
+361,킬리아 | (Kirlia),generic,Kirlia,"• 엔더 진주 (Ender Pearl) · 100% · 1~2개
+• 각성의 돌 조각 (Dawn Stone Shard) · 50% · 1개
+• 엔더의 눈 (Eye of Ender) · 10% · 1개"
+362,가디안 | (Gardevoir),generic,Gardevoir,"• 엔더 진주 (Ender Pearl) · 100% · 1~3개
+• 각성의 돌 조각 (Dawn Stone Shard) · 50% · 1~2개
+• 엔더의 눈 (Eye of Ender) · 30% · 1~2개
+• 에스퍼주얼 (Psychic Gem) · 10% · 1개"
+363,비구술 | (Surskit),generic,Surskit,"• 실 (String) · 100% · 1~2개
+• 거미 눈 (Spider Eye) · 50% · 1개"
+364,비나방 | (Masquerain),generic,Masquerain,"• 실 (String) · 100% · 1~3개
+• 발효된 거미 눈 (Fermented Spider Eye) · 50% · 1~2개
+• 은빛가루 (Silver Powder) · 10% · 1개"
+365,버섯꼬 | (Shroomish),generic,Shroomish,"• 갈색 버섯 (Brown Mushroom) · 100% · 1~2개
+• 네더 사마귀 (Nether Wart) · 50% · 1개"
+366,버섯모 | (Breloom),generic,Breloom,"• 갈색 버섯 (Brown Mushroom) · 100% · 1~3개
+• 네더 사마귀 (Nether Wart) · 50% · 1~2개
+• 뒤틀린 균 (Warped Fungus) · 30% · 1~2개
+• 큰뿌리 (Big Root) · 10% · 1개"
+367,게을로 | (Slakoth),generic,Slakoth,"• 나무메일 (Wood Mail) · 100% · 1~2개
+• 정글나무 원목 (Jungle Log) · 50% · 1개"
+368,발바로 | (Vigoroth),generic,Vigoroth,"• 나무메일 (Wood Mail) · 100% · 1~2개
+• 정글나무 원목 (Jungle Log) · 50% · 1~2개
+• 유루열매 (Chesto Berry) · 10% · 1개"
+369,게을킹 | (Slaking),generic,Slaking,"• 나무메일 (Wood Mail) · 100% · 1~3개
+• 정글나무 원목 (Jungle Log) · 50% · 1~3개
+• 무사태평향로 (Lax Incense) · 10% · 1개"
+370,토중몬 | (Nincada),generic,Nincada,"• 실 (String) · 100% · 1~2개
+• 거미 눈 (Spider Eye) · 50% · 1개"
+371,아이스크 | (Ninjask),generic,Ninjask,"• 실 (String) · 100% · 1~3개
+• 거미 눈 (Spider Eye) · 50% · 1~2개
+• 벌레주얼 (Bug Gem) · 30% · 1개
+• 반짝가루 (Bright Powder) · 10% · 1개"
+372,껍질몬 | (Shedinja),generic,Shedinja,"• 실 (String) · 100% · 1~3개
+• 거미 눈 (Spider Eye) · 50% · 1~2개
+• 벌레주얼 (Bug Gem) · 30% · 1개
+• 아름다운 허물 (Shed Shell) · 10% · 1개"
+373,소곤룡 | (Whismur),generic,Whismur,• 화약 (Gunpowder) · 100% · 1~2개
+374,노공룡 | (Loudred),generic,Loudred,"• 화약 (Gunpowder) · 100% · 1~3개
+• 소리 블록 (Note Block) · 50% · 1개
+• 목스프레이 (Throat Spray) · 10% · 1개"
+375,폭음룡 | (Exploud),generic,Exploud,"• 화약 (Gunpowder) · 100% · 2~4개
+• 목스프레이 (Throat Spray) · 50% · 1~2개
+• 음반 C418 - 13 (Music Disc - 13) · 30% · 1개
+• 음반 Lena Raine - Pigstep (Music Disc - Pigstep) · 10% · 1개"
+376,마크탕 | (Makuhita),generic,Makuhita,"• 가죽 (Leather) · 100% · 1~2개
+• 가문비나무 원목 (Spruce Log) · 50% · 1~2개"
+377,하리뭉 | (Hariyama),generic,Hariyama,"• 가죽 (Leather) · 100% · 2~4개
+• 가문비나무 원목 (Spruce Log) · 50% · 1~2개
+• 럭키펀치 (Lucky Punch) · 10% · 1개"
+378,루리리 | (Azurill),generic,Azurill,"• 토끼 가죽 (Rabbit Hide) · 100% · 1~2개
+• 익히지 않은 토끼고기 (Raw Rabbit) · 50% · 1개"
+379,코코파스 | (Nosepass),generic,Nosepass,"• 화강암 (Granite) · 100% · 1~3개
+• 자갈 (Gravel) · 50% · 1~2개
+• 은 광석 (Silver Ore) · 30% · 1개
+• 자석 (Magnet) · 10% · 1개"
+380,에나비 | (Skitty),generic,Skitty,"• 첫메일 (Greet Mail) · 100% · 1개
+• 로플열매 (Chople Berry) · 50% · 1개
+• 에나비꼬리 (Fluffy Tail) · 10% · 1개"
+381,델케티 | (Delcatty),generic,Delcatty,"• 첫메일 (Greet Mail) · 100% · 1~2개
+• 로플열매 (Chople Berry) · 50% · 1~2개
+• 에나비꼬리 (Fluffy Tail) · 10% · 1개"
+382,깜까미 | (Sableye),generic,Sableye,"• 석탄 (Coal) · 100% · 1~2개
+• 루비 (Ruby) · 50% · 1개
+• 에메랄드 (Emerald) · 30% · 1개
+• 다이아몬드 (Diamond) · 10% · 1개"
+383,입치트 | (Mawile),generic,Mawile,"• 철 원석 (Raw Iron) · 100% · 1~2개
+• 슈캐열매 (Shuca Berry) · 50% · 1~2개
+• 페어리주얼 (Fairy Gem) · 10% · 1개"
+384,가보리 | (Aron),generic,Aron,"• 철 조각 (Iron Nugget) · 100% · 1~2개
+• 섬록암 (Diorite) · 50% · 1개
+• 은 광석 (Silver Ore) · 10% · 1개"
+385,갱도라 | (Lairon),generic,Lairon,"• 철 원석 (Raw Iron) · 100% · 1~3개
+• 섬록암 (Diorite) · 50% · 1~2개
+• 은 광석 (Silver Ore) · 10% · 1개"
+386,보스로라 | (Aggron),generic,Aggron,"• 철 원석 (Raw Iron) · 100% · 2~4개
+• 윤나는 섬록암 (Polished Diorite) · 50% · 1~2개
+• 은 광석 (Silver Ore) · 30% · 1~2개
+• 느림보꼬리 (Lagging Tail) · 10% · 1개"
+387,요가랑 | (Meditite),generic,Meditite,"• 의문열매 (Enigma Berry) · 100% · 1개
+• 하얀색 양탄자 (White Carpet) · 50% · 1개"
+388,요가램 | (Medicham),generic,Medicham,"• 의문열매 (Enigma Berry) · 100% · 1~2개
+• 하얀색 양탄자 (White Carpet) · 50% · 1~2개
+• 기합의머리띠 (Focus Band) · 10% · 1개"
+389,썬더라이 | (Electrike),generic,Electrike,"• 레드스톤 가루 (Redstone Dust) · 100% · 1~2개
+• 뼈다귀 (Bone) · 50% · 1개"
+390,썬더볼트 | (Manectric),generic,Manectric,"• 레드스톤 가루 (Redstone Dust) · 100% · 1~3개
+• 뼈다귀 (Bone) · 50% · 1~2개
+• 전기주얼 (Electric Gem) · 10% · 1개"
+391,플러시 | (Plusle),generic,Plusle,"• 레드스톤 가루 (Redstone Dust) · 100% · 1~3개
+• 발광석 가루 (Glowstone Dust) · 50% · 1~2개
+• 자석 (Magnet) · 10% · 1개"
+392,마이농 | (Minun),generic,Minun,"• 레드스톤 가루 (Redstone Dust) · 100% · 1~3개
+• 발광석 가루 (Glowstone Dust) · 50% · 1~2개
+• 자석 (Magnet) · 10% · 1개"
+393,볼비트 | (Volbeat),generic,Volbeat,"• 실 (String) · 100% · 1~3개
+• 발광석 가루 (Glowstone Dust) · 50% · 1~2개
+• 랜턴 (Lantern) · 10% · 1개"
+394,네오비트 | (Illumise),generic,Illumise,"• 실 (String) · 100% · 1~3개
+• 발광석 가루 (Glowstone Dust) · 50% · 1~2개
+• 랜턴 (Lantern) · 10% · 1개"
+395,로젤리아 | (Roselia),generic,Roselia,"• 장미 덤불 (Rose Bush) · 100% · 1~2개
+• 야파열매 (Payapa Berry) · 50% · 1~2개
+• 위더 장미 (Wither Rose) · 30% · 1개
+• 끈적끈적바늘 (Sticky Barb) · 10% · 1개"
+396,꼴깍몬 | (Gulpin),generic,Gulpin,"• 슬라임볼 (Slimeball) · 100% · 1~2개
+• 비트 (Beetroot) · 50% · 1~2개"
+397,꿀꺽몬 | (Swalot),generic,Swalot,"• 슬라임볼 (Slimeball) · 100% · 1~3개
+• 비트 (Beetroot) · 50% · 1~3개
+• 검은진흙 (Black Sludge) · 10% · 1개"
+398,샤프니아 | (Carvanha),generic,Carvanha,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~2개
+• 맛있는물 (Fresh Water) · 10% · 1개"
+399,샤크니아 | (Sharpedo),generic,Sharpedo,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~3개
+• 맛있는물 (Fresh Water) · 50% · 1~2개
+• 검은안경 (Black Glasses) · 10% · 1개"
+400,고래왕자 | (Wailmer),generic,Wailmer,"• 가죽 (Leather) · 100% · 1~3개
+• 맛있는물 (Fresh Water) · 50% · 1개
+• 관 산호 (Tube Coral) · 10% · 1개"
+401,고래왕 | (Wailord),generic,Wailord,"• 가죽 (Leather) · 100% · 2~5개
+• 맛있는물 (Fresh Water) · 50% · 1~2개
+• 관 산호 (Tube Coral) · 10% · 1개"
+402,둔타 | (Numel),generic,Numel,"• 모래 (Sand) · 100% · 1~2개
+• 부싯돌 (Flint) · 50% · 1개
+• 블레이즈 가루 (Blaze Powder) · 10% · 1개"
+403,폭타 | (Camerupt),generic,Camerupt,"• 붉은 사암 (Red Sandstone) · 100% · 1~3개
+• 부싯돌 (Flint) · 50% · 1~2개
+• 블레이즈 가루 (Blaze Powder) · 30% · 1~3개
+• 뜨거운바위 (Heat Rock) · 10% · 1개"
+404,코터스 | (Torkoal),generic,Torkoal,"• 석탄 (Coal) · 100% · 2~3개
+• 마그마 크림 (Magma Cream) · 50% · 1개
+• 뜨거운바위 (Heat Rock) · 10% · 1개"
+405,피그점프 | (Spoink),generic,Spoink,"• 익히지 않은 돼지고기 (Raw Porkchop) · 100% · 1~2개
+• 가죽 (Leather) · 50% · 1개
+• 엔더 진주 (Ender Pearl) · 10% · 1개"
+406,피그킹 | (Grumpig),generic,Grumpig,"• 익히지 않은 돼지고기 (Raw Porkchop) · 100% · 2~3개
+• 가죽 (Leather) · 50% · 1~2개
+• 엔더 진주 (Ender Pearl) · 30% · 1~2개
+• 끈기갈고리손톱 (Grip Claw) · 10% · 1개"
+407,얼루기 | (Spinda),generic,Spinda,"• 토끼 가죽 (Rabbit Hide) · 100% · 1~2개
+• 빨간색 양털 (Red Wool) · 50% · 1~2개
+• 방진고글 (Safety Goggles) · 10% · 1개"
+408,톱치 | (Trapinch),generic,Trapinch,"• 모래 (Sand) · 100% · 1~2개
+• 사암 (Sandstone) · 50% · 1개"
+409,비브라바 | (Vibrava),generic,Vibrava,"• 모래 (Sand) · 100% · 1~3개
+• 사암 (Sandstone) · 50% · 1~2개
+• 플카열매 (Yache Berry) · 10% · 1개"
+410,플라이곤 | (Flygon),generic,Flygon,"• 모래 (Sand) · 100% · 2~4개
+• 사암 (Sandstone) · 50% · 1~2개
+• 플카열매 (Yache Berry) · 30% · 1~2개
+• 드래곤주얼 (Dragon Gem) · 10% · 1개"
+411,선인왕 | (Cacnea),generic,Cacnea,"• 선인장 (Cactus) · 100% · 1~2개
+• 오카열매 (Occa Berry) · 50% · 1개"
+412,밤선인 | (Cacturne),generic,Cacturne,"• 선인장 (Cactus) · 100% · 1~3개
+• 오카열매 (Occa Berry) · 50% · 1~2개
+• 끈적끈적바늘 (Sticky Barb) · 10% · 1개"
+413,파비코 | (Swablu),generic,Swablu,"• 깃털 (Feather) · 100% · 1~2개
+• 하얀색 양털 (White Wool) · 50% · 1~2개"
+414,파비코리 | (Altaria),generic,Altaria,"• 깃털 (Feather) · 100% · 2~5개
+• 하얀색 양털 (White Wool) · 50% · 1~3개
+• 드래곤주얼 (Dragon Gem) · 10% · 1개"
+415,쟝고 | (Zangoose),generic,Zangoose,"• 뼈다귀 (Bone) · 100% · 1~3개
+• 노말주얼 (Normal Gem) · 50% · 1개
+• 예리한 손톱 (Razor Claw) · 10% · 1개"
+416,세비퍼 | (Seviper),generic,Seviper,"• 뼛가루 (Bone Meal) · 100% · 1~3개
+• 독주얼 (Poison Gem) · 50% · 1개
+• 예리한이빨 (Razor Fang) · 10% · 1개"
+417,루나톤 | (Lunatone) | Gibbous,cosmetic_form_inherits_generic,Lunatone,"• 사암 (Sandstone) · 100% · 1~2개
+• 달의 돌 조각 (Moon Stone Shard) · 50% · 1~2개
+• 암석향로 (Rock Incense) · 10% · 1개"
+418,루나톤 | (Lunatone) | Quarter,cosmetic_form_inherits_generic,Lunatone,"• 사암 (Sandstone) · 100% · 1~2개
+• 달의 돌 조각 (Moon Stone Shard) · 50% · 1~2개
+• 암석향로 (Rock Incense) · 10% · 1개"
+419,루나톤 | (Lunatone) | Full,cosmetic_form_inherits_generic,Lunatone,"• 사암 (Sandstone) · 100% · 1~2개
+• 달의 돌 조각 (Moon Stone Shard) · 50% · 1~2개
+• 암석향로 (Rock Incense) · 10% · 1개"
+420,루나톤 | (Lunatone) | New Moon,cosmetic_form_inherits_generic,Lunatone,"• 사암 (Sandstone) · 100% · 1~2개
+• 달의 돌 조각 (Moon Stone Shard) · 50% · 1~2개
+• 암석향로 (Rock Incense) · 10% · 1개"
+421,루나톤 | (Lunatone) | Crescent,cosmetic_form_inherits_generic,Lunatone,"• 사암 (Sandstone) · 100% · 1~2개
+• 달의 돌 조각 (Moon Stone Shard) · 50% · 1~2개
+• 암석향로 (Rock Incense) · 10% · 1개"
+422,솔록 | (Solrock),generic,Solrock,"• 붉은 사암 (Red Sandstone) · 100% · 1~2개
+• 태양의 돌 조각 (Sun Stone Shard) · 50% · 1~2개
+• 암석향로 (Rock Incense) · 10% · 1개"
+423,미꾸리 | (Barboach),generic,Barboach,"• 익히지 않은 연어 (Raw Salmon) · 100% · 1~2개
+• 점토 덩이 (Clay Ball) · 50% · 1개
+• 진흙 (Mud) · 10% · 1개"
+424,메깅 | (Whiscash),generic,Whiscash,"• 익히지 않은 연어 (Raw Salmon) · 100% · 1~3개
+• 점토 덩이 (Clay Ball) · 50% · 1~2개
+• 진흙 (Mud) · 30% · 1~2개"
+425,가재군 | (Corphish),generic,Corphish,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~2개
+• 진흙 (Mud) · 50% · 1개"
+426,가재장군 | (Crawdaunt),generic,Crawdaunt,"• 익히지 않은 대구 (Raw Cod) · 100% · 2~3개
+• 진흙 (Mud) · 50% · 1~2개
+• 왕의징표석 (King's Rock) · 10% · 1개"
+427,오뚝군 | (Baltoy),generic,Baltoy,"• 테라코타 (Terracotta) · 100% · 1~2개
+• 점토 덩이 (Clay Ball) · 50% · 1~2개
+• 양조가 도자기 조각 (Brewer Pottery Sherd) · 10% · 1개
+• 광부 도자기 조각 (Miner Pottery Sherd) · 10% · 1개
+• 보상 도자기 조각 (Prize Pottery Sherd) · 10% · 1개
+• 하트 도자기 조각 (Heart Pottery Sherd) · 10% · 1개
+• 친구 도자기 조각 (Friend Pottery Sherd) · 10% · 1개"
+428,점토도리 | (Claydol),generic,Claydol,"• 검은색 테라코타 (Black Terracotta) · 100% · 2개
+• 점토 덩이 (Clay Ball) · 50% · 1~3개
+• 이상한향로 (Odd Incense) · 30% · 1개
+• 불탐 도자기 조각 (Burn Pottery Sherd) · 10% · 1개
+• 실연 도자기 조각 (Heartbreak Pottery Sherd) · 10% · 1개
+• 탐험가 도자기 조각 (Explorer Pottery Sherd) · 10% · 1개
+• 애도자 도자기 조각 (Mourner Pottery Sherd) · 10% · 1개
+• 콧김 도자기 조각 (Snort Pottery Sherd) · 10% · 1개"
+429,릴링 | (Lileep),generic,Lileep,"• 화강암 (Granite) · 100% · 1~2개
+• 뒤틀린 뿌리 (Warped Roots) · 50% · 1개
+• 리프의 돌 조각 (Leaf Stone Shard) · 10% · 1개"
+430,릴리요 | (Cradily),generic,Cradily,"• 화강암 (Granite) · 100% · 1~3개
+• 뒤틀린 뿌리 (Warped Roots) · 50% · 1~2개
+• 리프의 돌 조각 (Leaf Stone Shard) · 10% · 1~2개"
+431,아노딥스 | (Anorith),generic,Anorith,"• 돌 (Stone) · 100% · 1~2개
+• 앵무조개 껍데기 (Nautilus Shell) · 50% · 1개
+• 물의 돌 조각 (Water Stone Shard) · 10% · 1개"
+432,아말도 | (Armaldo),generic,Armaldo,"• 돌 (Stone) · 100% · 1~3개
+• 앵무조개 껍데기 (Nautilus Shell) · 50% · 1~2개
+• 물의 돌 조각 (Water Stone Shard) · 10% · 1~2개"
+433,빈티나 | (Feebas),generic,Feebas,• 익히지 않은 대구 (Raw Cod) · 100% · 1~2개
+434,밀로틱 | (Milotic),generic,Milotic,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~3개
+• 프리즈머린 수정 (Prismarine Crystals) · 50% · 1~2개
+• 프리즈머린 조각 (Prismarine Shard) · 30% · 1~2개
+• 고운비늘 (Prism Scale) · 10% · 1개"
+435,캐스퐁 | (Castform),single_site_row_all_forms,Castform | Castform form:ice | Castform form:rain | Castform form:sun,"【기본】
+• 유리병 (Glass Bottle) · 100% · 1~2개
+• 가스트 눈물 (Ghast Tear) · 50% · 1개
+• 보송보송바위 (Smooth Rock) · 10% · 1개
+
+【폼: ice】
+• 유리병 (Glass Bottle) · 100% · 1~2개
+• 가스트 눈물 (Ghast Tear) · 50% · 1개
+• 차가운바위 (Icy Rock) · 10% · 1개
+
+【폼: rain】
+• 유리병 (Glass Bottle) · 100% · 1~2개
+• 가스트 눈물 (Ghast Tear) · 50% · 1개
+• 축축한바위 (Damp Rock) · 10% · 1개
+
+【폼: sun】
+• 유리병 (Glass Bottle) · 100% · 1~2개
+• 가스트 눈물 (Ghast Tear) · 50% · 1개
+• 뜨거운바위 (Heat Rock) · 10% · 1개"
+436,켈리몬 | (Kecleon),generic,Kecleon,"• 슬라임볼 (Slimeball) · 100% · 1~2개
+• 가지지열매 (Eggant Berry) · 50% · 1개
+• 노말주얼 (Normal Gem) · 10% · 1개"
+437,어둠대신 | (Shuppet),generic,Shuppet,"• 가스트 눈물 (Ghast Tear) · 100% · 1~2개
+• 썩은 살점 (Rotten Flesh) · 50% · 1개
+• 영혼 횃불 (Soul Torch) · 10% · 1개"
+438,다크펫 | (Banette),generic,Banette,"• 가스트 눈물 (Ghast Tear) · 100% · 1~3개
+• 썩은 살점 (Rotten Flesh) · 50% · 1~3개
+• 영혼 횃불 (Soul Torch) · 30% · 1개
+• 영계의천 (Reaper Cloth) · 10% · 1개"
+439,해골몽 | (Duskull),generic,Duskull,"• 가스트 눈물 (Ghast Tear) · 100% · 1~2개
+• 썩은 살점 (Rotten Flesh) · 50% · 1개
+• 영혼 랜턴 (Soul Lantern) · 10% · 1개"
+440,미라몽 | (Dusclops),generic,Dusclops,"• 가스트 눈물 (Ghast Tear) · 100% · 1~3개
+• 썩은 살점 (Rotten Flesh) · 50% · 1~3개
+• 영혼 랜턴 (Soul Lantern) · 30% · 1개
+• 팬텀 막 (Phantom Membrane) · 10% · 1개"
+441,트로피우스 | (Tropius),generic,Tropius,"• 사과 (Apple) · 100% · 1~3개
+• 나나열매 (Nanab Berry) · 50% · 1~2개
+• 파인열매 (Pinap Berry) · 30% · 1~2개
+• 송이팩 (Fruit Bunch) · 10% · 1개"
+442,치렁 | (Chimecho),generic,Chimecho,"• 철 조각 (Iron Nugget) · 100% · 1~3개
+• 브리즈 막대기 (Breeze Rod) · 50% · 1개
+• 순결의부적 (Cleanse Tag) · 50% · 1개
+• 가공되지 않은 하늘 텀블스톤 (Raw Sky Tumblestone) · 30% · 1~2개
+• 평온의 방울 (Soothe Bell) · 10% · 1개"
+443,앱솔 | (Absol),generic,Absol,"• 뼈다귀 (Bone) · 100% · 1~3개
+• 로셀열매 (Roseli Berry) · 50% · 1개
+• 악주얼 (Dark Gem) · 10% · 1개"
+444,마자 | (Wynaut),generic,Wynaut,"• 악키열매 (Kee Berry) · 100% · 1~2개
+• 타라프열매 (Maranga Berry) · 50% · 1개"
+445,눈꼬마 | (Snorunt),generic,Snorunt,"• 눈 블록 (Snow Block) · 100% · 1~2개
+• 얼음 (Ice) · 50% · 1~2개"
+446,얼음귀신 | (Glalie),generic,Glalie,"• 푸른얼음 (Blue Ice) · 100% · 1~3개
+• 현무암 (Basalt) · 50% · 1~2개
+• 각성의 돌 조각 (Dawn Stone Shard) · 10% · 1~2개"
+447,대굴레오 | (Spheal),generic,Spheal,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~2개
+• 눈 블록 (Snow Block) · 50% · 1~2개"
+448,씨레오 | (Sealeo),generic,Sealeo,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~3개
+• 눈 블록 (Snow Block) · 50% · 1~2개
+• 꽁꽁 언 얼음 (Packed Ice) · 10% · 1개"
+449,씨카이저 | (Walrein),generic,Walrein,"• 익히지 않은 대구 (Raw Cod) · 100% · 2~4개
+• 꽁꽁 언 얼음 (Packed Ice) · 50% · 1~3개
+• 녹지않는얼음 (Never-Melt Ice) · 10% · 1개"
+450,진주몽 | (Clamperl),generic,Clamperl,"• 프리즈머린 수정 (Prismarine Crystals) · 100% · 1~2개
+• 프리즈머린 조각 (Prismarine Shard) · 50% · 1~2개
+• 여울소금 (Shoal Salt) · 30% · 1개
+• 셜커 껍데기 (Shulker Shell) · 10% · 1개"
+451,헌테일 | (Huntail),generic,Huntail,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~3개
+• 프리즈머린 조각 (Prismarine Shard) · 50% · 1~2개
+• 여울소금 (Shoal Salt) · 30% · 1~2개
+• 심해의이빨 (Deep Sea Tooth) · 10% · 1개"
+452,분홍장이 | (Gorebyss),generic,Gorebyss,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~3개
+• 프리즈머린 조각 (Prismarine Shard) · 50% · 1~2개
+• 여울소금 (Shoal Salt) · 30% · 1~2개
+• 심해의비늘 (Deep Sea Scale) · 10% · 1개"
+453,시라칸 | (Relicanth),generic,Relicanth,"• 익히지 않은 대구 (Raw Cod) · 100% · 2~4개
+• 화강암 (Granite) · 50% · 1~2개
+• 물의 돌 조각 (Water Stone Shard) · 10% · 1개"
+454,사랑동이 | (Luvdisc),generic,Luvdisc,• 열대어 (Tropical Fish) · 100% · 1~3개
+455,아공이 | (Bagon),generic,Bagon,"• 금 조각 (Gold Nugget) · 100% · 1~3개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+456,쉘곤 | (Shelgon),generic,Shelgon,"• 금 조각 (Gold Nugget) · 100% · 1~4개
+• 플카열매 (Yache Berry) · 50% · 1개
+• 아름다운 허물 (Shed Shell) · 10% · 1개"
+457,보만다 | (Salamence),generic,Salamence,"• 금 원석 (Raw Gold) · 100% · 1~3개
+• 플카열매 (Yache Berry) · 50% · 1~2개
+• 하반열매 (Haban Berry) · 30% · 1~2개
+• 용의이빨 (Dragon Fang) · 10% · 1개"
+458,메탕 | (Beldum),generic,Beldum,"• 철 원석 (Raw Iron) · 100% · 1~3개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+459,메탕구 | (Metang),generic,Metang,"• 금 조각 (Gold Nugget) · 100% · 1~4개
+• 백금 광석 (Platinum Ore) · 50% · 1~2개
+• 마코열매 (Colbur Berry) · 10% · 1개"
+460,메타그로스 | (Metagross),generic,Metagross,"• 금 조각 (Gold Nugget) · 100% · 4~6개
+• 백금 주괴 (Platinum Ingot) · 50% · 1~4개
+• 마코열매 (Colbur Berry) · 30% · 1~2개
+• 복합금속 (Metal Alloy) · 10% · 1개"
+461,레지락 | (Regirock) | 전설,generic,Regirock,"• 붉은 사암 (Red Sandstone) · 100% · 2~5개
+• 루미열매 (Charti Berry) · 50% · 1~2개
+• 바위주얼 (Rock Gem) · 30% · 1개
+• 딱딱한돌 (Hard Stone) · 10% · 1개"
+462,레지아이스 | (Regice) | 전설,generic,Regice,"• 푸른얼음 (Blue Ice) · 100% · 2~5개
+• 플카열매 (Yache Berry) · 50% · 1~2개
+• 얼음주얼 (Ice Gem) · 30% · 1개
+• 녹지않는얼음 (Never-Melt Ice) · 10% · 1개"
+463,레지스틸 | (Registeel) | 전설,generic,Registeel,"• 백금 주괴 (Platinum Ingot) · 100% · 2~5개
+• 바리비열매 (Babiri Berry) · 50% · 1~2개
+• 강철주얼 (Steel Gem) · 30% · 1개
+• 금속코트 (Metal Coat) · 10% · 1개"
+464,라티아스 | (Latias) | 전설,generic,Latias,"• 규살열매 (Apicot Berry) · 100% · 1~3개
+• 에스퍼주얼 (Psychic Gem) · 50% · 1~2개
+• 드래곤주얼 (Dragon Gem) · 10% · 1개"
+465,라티오스 | (Latios) | 전설,generic,Latios,"• 야타비열매 (Petaya Berry) · 100% · 1~3개
+• 에스퍼주얼 (Psychic Gem) · 50% · 1~2개
+• 드래곤주얼 (Dragon Gem) · 10% · 1개"
+466,가이오가 | (Kyogre) | 전설,generic,Kyogre,"• 사파이어 (Sapphire) · 100% · 3~5개
+• 축축한바위 (Damp Rock) · 50% · 1~2개
+• 물주얼 (Water Gem) · 30% · 1~2개
+• 신비의물방울 (Mystic Water) · 10% · 1개"
+467,그란돈 | (Groudon) | 전설,generic,Groudon,"• 루비 (Ruby) · 100% · 3~5개
+• 뜨거운바위 (Heat Rock) · 50% · 1~2개
+• 땅주얼 (Ground Gem) · 30% · 1~2개
+• 화염구슬 (Flame Orb) · 10% · 1개"
+468,레쿠쟈 | (Rayquaza) | 전설,generic,Rayquaza,"• 에메랄드 (Emerald) · 100% · 3~5개
+• 용의이빨 (Dragon Fang) · 50% · 1~2개
+• 드래곤주얼 (Dragon Gem) · 30% · 1~2개
+• 생명의구슬 (Life Orb) · 10% · 1개"
+469,지라치 | (Jirachi) | 환상,generic,Jirachi,"• 철 원석 (Raw Iron) · 100% · 3~5개
+• 저주의부적 (Spell Tag) · 50% · 1~2개
+• 강철주얼 (Steel Gem) · 30% · 1~2개"
+470,테오키스 | (Deoxys) | 환상,generic,Deoxys,"• 엔더 진주 (Ender Pearl) · 100% · 3~5개
+• 엔더의 눈 (Eye of Ender) · 50% · 1~2개
+• 에스퍼주얼 (Psychic Gem) · 30% · 1~2개
+• 생명의구슬 (Life Orb) · 10% · 1개"
+471,테오키스 | (Deoxys) | 환상 · Attack,cosmetic_form_inherits_generic,Deoxys,"• 엔더 진주 (Ender Pearl) · 100% · 3~5개
+• 엔더의 눈 (Eye of Ender) · 50% · 1~2개
+• 에스퍼주얼 (Psychic Gem) · 30% · 1~2개
+• 생명의구슬 (Life Orb) · 10% · 1개"
+472,테오키스 | (Deoxys) | 환상 · Defense,cosmetic_form_inherits_generic,Deoxys,"• 엔더 진주 (Ender Pearl) · 100% · 3~5개
+• 엔더의 눈 (Eye of Ender) · 50% · 1~2개
+• 에스퍼주얼 (Psychic Gem) · 30% · 1~2개
+• 생명의구슬 (Life Orb) · 10% · 1개"
+473,테오키스 | (Deoxys) | 환상 · Speed,cosmetic_form_inherits_generic,Deoxys,"• 엔더 진주 (Ender Pearl) · 100% · 3~5개
+• 엔더의 눈 (Eye of Ender) · 50% · 1~2개
+• 에스퍼주얼 (Psychic Gem) · 30% · 1~2개
+• 생명의구슬 (Life Orb) · 10% · 1개"
+474,테오키스 | (Deoxys) | 환상 · Sus,cosmetic_form_inherits_generic,Deoxys,"• 엔더 진주 (Ender Pearl) · 100% · 3~5개
+• 엔더의 눈 (Eye of Ender) · 50% · 1~2개
+• 에스퍼주얼 (Psychic Gem) · 30% · 1~2개
+• 생명의구슬 (Life Orb) · 10% · 1개"
+475,모부기 | (Turtwig) | 스타팅,generic,Turtwig,"• 키 큰 잔디 (Tall Grass) · 100% · 1~2개
+• 거북 인갑 (Turtle Scute) · 10% · 1개"
+476,수풀부기 | (Grotle),generic,Grotle,"• 키 큰 잔디 (Tall Grass) · 100% · 1~3개
+• 거북 인갑 (Turtle Scute) · 50% · 1~2개
+• 리체열매 (Tanga Berry) · 10% · 1개"
+477,토대부기 | (Torterra),generic,Torterra,"• 키 큰 잔디 (Tall Grass) · 100% · 1~3개
+• 참나무 묘목 (Oak Sapling) · 50% · 1~2개
+• 리체열매 (Tanga Berry) · 30% · 1~2개
+• 구근 (Absorb Bulb) · 10% · 1개"
+478,불꽃숭이 | (Chimchar) | 스타팅,generic,Chimchar,"• 가죽 (Leather) · 100% · 1~2개
+• 꼬시개열매 (Passho Berry) · 10% · 1개"
+479,파이숭이 | (Monferno),generic,Monferno,"• 가죽 (Leather) · 100% · 1~3개
+• 블레이즈 가루 (Blaze Powder) · 50% · 1~2개
+• 꼬시개열매 (Passho Berry) · 10% · 1개"
+480,초염몽 | (Infernape),generic,Infernape,"• 가죽 (Leather) · 100% · 1~3개
+• 블레이즈 막대기 (Blaze Rod) · 50% · 1~2개
+• 꼬시개열매 (Passho Berry) · 30% · 1~2개
+• 럭키펀치 (Lucky Punch) · 10% · 1~2개"
+481,팽도리 | (Piplup) | 스타팅,generic,Piplup,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~2개
+• 초나열매 (Wacan Berry) · 10% · 1개"
+482,팽태자 | (Prinplup),generic,Prinplup,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~3개
+• 얼음 (Ice) · 50% · 1~2개
+• 초나열매 (Wacan Berry) · 10% · 1개"
+483,엠페르트 | (Empoleon),generic,Empoleon,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~3개
+• 얼음 (Ice) · 50% · 1~2개
+• 초나열매 (Wacan Berry) · 30% · 1~2개
+• 삼지창 (Trident) · 10% · 1개"
+484,찌르꼬 | (Starly),generic,Starly,"• 깃털 (Feather) · 100% · 1~2개
+• 달걀 (Egg) · 50% · 1개"
+485,찌르버드 | (Staravia),generic,Staravia,"• 깃털 (Feather) · 100% · 1~3개
+• 달걀 (Egg) · 50% · 1~2개
+• 고초열매 (Touga Berry) · 10% · 1개"
+486,찌르호크 | (Staraptor),generic,Staraptor,"• 깃털 (Feather) · 100% · 1~4개
+• 체력날개 (Health Feather) · 50% · 1~2개
+• 비행주얼 (Flying Gem) · 30% · 1개
+• 예리한부리 (Sharp Beak) · 10% · 1개"
+487,비버니 | (Bidoof),generic,Bidoof,"• 참나무 원목 (Oak Log) · 100% · 1~2개
+• 로플열매 (Chople Berry) · 50% · 1개"
+488,비버니 | (Bidoof) | Sirdoofusiii,cosmetic_form_inherits_generic,Bidoof,"• 참나무 원목 (Oak Log) · 100% · 1~2개
+• 로플열매 (Chople Berry) · 50% · 1개"
+489,비버통 | (Bibarel),generic,Bibarel,"• 참나무 원목 (Oak Log) · 100% · 1~3개
+• 초나열매 (Wacan Berry) · 50% · 1~2개
+• 노말주얼 (Normal Gem) · 10% · 1개"
+490,귀뚤뚜기 | (Kricketot),generic,Kricketot,"• 실 (String) · 100% · 1~2개
+• 거미 눈 (Spider Eye) · 50% · 1개"
+491,귀뚤톡크 | (Kricketune),generic,Kricketune,"• 실 (String) · 100% · 1~3개
+• 거미 눈 (Spider Eye) · 50% · 1~2개
+• 발효된 거미 눈 (Fermented Spider Eye) · 30% · 1개
+• 은빛가루 (Silver Powder) · 10% · 1개"
+492,꼬링크 | (Shinx),generic,Shinx,"• 레드스톤 가루 (Redstone Dust) · 100% · 1~2개
+• 발광석 가루 (Glowstone Dust) · 50% · 1개"
+493,럭시오 | (Luxio),generic,Luxio,"• 레드스톤 가루 (Redstone Dust) · 100% · 1~3개
+• 발광석 가루 (Glowstone Dust) · 50% · 1~2개"
+494,렌트라 | (Luxray),generic,Luxray,"• 레드스톤 가루 (Redstone Dust) · 100% · 1~4개
+• 발광석 가루 (Glowstone Dust) · 50% · 1~3개
+• 전기주얼 (Electric Gem) · 10% · 1개"
+495,꼬몽울 | (Budew),generic,Budew,"• 밀 씨앗 (Wheat Seeds) · 100% · 1~2개
+• 양귀비 (Poppy) · 50% · 1개"
+496,로즈레이드 | (Roserade),generic,Roserade,"• 장미 덤불 (Rose Bush) · 100% · 1~3개
+• 야파열매 (Payapa Berry) · 50% · 1~2개
+• 위더 장미 (Wither Rose) · 30% · 1~2개
+• 빛의돌 (Shiny Stone) · 10% · 1개"
+497,두개도스 | (Cranidos),generic,Cranidos,"• 안산암 (Andesite) · 100% · 1~2개
+• 섬록암 (Diorite) · 50% · 1개
+• 가공되지 않은 검은 텀블스톤 (Raw Black Tumblestone) · 30% · 1개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+498,램펄드 | (Rampardos),generic,Rampardos,"• 안산암 (Andesite) · 100% · 1~3개
+• 섬록암 (Diorite) · 50% · 1~3개
+• 가공되지 않은 검은 텀블스톤 (Raw Black Tumblestone) · 30% · 1~3개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+499,방패톱스 | (Shieldon),generic,Shieldon,"• 돌 (Stone) · 100% · 1~2개
+• 철 원석 (Raw Iron) · 50% · 1개
+• 가공되지 않은 검은 텀블스톤 (Raw Black Tumblestone) · 30% · 1개
+• 돌격조끼 (Assault Vest) · 10% · 1개"
+500,바리톱스 | (Bastiodon),generic,Bastiodon,"• 돌 (Stone) · 100% · 1~3개
+• 철 원석 (Raw Iron) · 50% · 1~3개
+• 가공되지 않은 검은 텀블스톤 (Raw Black Tumblestone) · 30% · 1~3개
+• 돌격조끼 (Assault Vest) · 10% · 1개"
+501,도롱충이 | (Burmy) | Plant,exact_form,Burmy form:plant,"• 실 (String) · 100% · 1~2개
+• 참나무 잎 (Oak Leaves) · 50% · 1개"
+502,도롱충이 | (Burmy) | Sandy,exact_form,Burmy form:sandy,"• 실 (String) · 100% · 1~2개
+• 모래 (Sand) · 50% · 1개"
+503,도롱충이 | (Burmy) | Trash,exact_form,Burmy form:trash,"• 실 (String) · 100% · 1~2개
+• 철 원석 (Raw Iron) · 50% · 1개"
+504,도롱마담 | (Wormadam) | Plant,exact_form,Wormadam form:plant,"• 실 (String) · 100% · 1~3개
+• 참나무 잎 (Oak Leaves) · 50% · 1~2개
+• 은빛가루 (Silver Powder) · 10% · 1개"
+505,도롱마담 | (Wormadam) | Sandy,exact_form,Wormadam form:sandy,"• 실 (String) · 100% · 1~3개
+• 모래 (Sand) · 50% · 1~2개
+• 은빛가루 (Silver Powder) · 10% · 1개"
+506,도롱마담 | (Wormadam) | Trash,exact_form,Wormadam form:trash,"• 실 (String) · 100% · 1~3개
+• 철 원석 (Raw Iron) · 50% · 1~2개
+• 은빛가루 (Silver Powder) · 10% · 1개"
+507,나메일 | (Mothim),generic,Mothim,"• 거미 눈 (Spider Eye) · 100% · 1~3개
+• 카리열매 (Chilan Berry) · 50% · 1~2개
+• 벌레주얼 (Bug Gem) · 10% · 1개"
+508,세꿀버리 | (Combee),generic,Combee,"• 실 (String) · 100% · 1~2개
+• 벌집 조각 (Honeycomb) · 50% · 1개"
+509,비퀸 | (Vespiquen),generic,Vespiquen,"• 실 (String) · 100% · 1~3개
+• 벌집 조각 (Honeycomb) · 50% · 1~2개
+• 꿀이 든 병 (Honey Bottle) · 30% · 1개
+• 벌레주얼 (Bug Gem) · 10% · 1개"
+510,파치리스 | (Pachirisu),generic,Pachirisu,"• 토끼 가죽 (Rabbit Hide) · 100% · 1~2개
+• 슈캐열매 (Shuca Berry) · 50% · 1~2개
+• 반짝메일 (Glitter Mail) · 10% · 1개"
+511,브이젤 | (Buizel),generic,Buizel,"• 익히지 않은 연어 (Raw Salmon) · 100% · 1~2개
+• 가벼운돌 (Float Stone) · 10% · 1개"
+512,플로젤 | (Floatzel),generic,Floatzel,"• 익히지 않은 연어 (Raw Salmon) · 100% · 1~3개
+• 가벼운돌 (Float Stone) · 50% · 1~2개
+• 잔물결향로 (Wave Incense) · 10% · 1개"
+513,체리버 | (Cherubi),generic,Cherubi,"• 버치열매 (Cheri Berry) · 100% · 1~2개
+• 벚나무 잎 (Cherry Leaves) · 50% · 1~2개"
+514,체리꼬 | (Cherrim) | Overcast,cosmetic_form_inherits_generic,Cherrim,"• 버치열매 (Cheri Berry) · 100% · 1~3개
+• 벚나무 잎 (Cherry Leaves) · 50% · 1~2개
+• 기적의씨 (Miracle Seed) · 10% · 1개"
+515,체리꼬 | (Cherrim) | Sunshine,cosmetic_form_inherits_generic,Cherrim,"• 버치열매 (Cheri Berry) · 100% · 1~3개
+• 벚나무 잎 (Cherry Leaves) · 50% · 1~2개
+• 기적의씨 (Miracle Seed) · 10% · 1개"
+516,깝질무 | (Shellos) | East,cosmetic_form_inherits_generic,Shellos,"• 슬라임볼 (Slimeball) · 100% · 1~2개
+• 위키열매 (Wiki Berry) · 50% · 1~2개"
+517,깝질무 | (Shellos) | West,cosmetic_form_inherits_generic,Shellos,"• 슬라임볼 (Slimeball) · 100% · 1~2개
+• 위키열매 (Wiki Berry) · 50% · 1~2개"
+518,트리토돈 | (Gastrodon) | East,cosmetic_form_inherits_generic,Gastrodon,"• 슬라임볼 (Slimeball) · 100% · 1~3개
+• 위키열매 (Wiki Berry) · 50% · 1~2개
+• 아름다운 허물 (Shed Shell) · 10% · 1개"
+519,트리토돈 | (Gastrodon) | West,cosmetic_form_inherits_generic,Gastrodon,"• 슬라임볼 (Slimeball) · 100% · 1~3개
+• 위키열매 (Wiki Berry) · 50% · 1~2개
+• 아름다운 허물 (Shed Shell) · 10% · 1개"
+520,겟핸보숭 | (Ambipom),generic,Ambipom,"• 가죽 (Leather) · 100% · 1~3개
+• 나나열매 (Nanab Berry) · 50% · 1~2개
+• 마고열매 (Mago Berry) · 30% · 1~2개
+• 에나비꼬리 (Fluffy Tail) · 10% · 1~2개"
+521,흔들풍손 | (Drifloon),generic,Drifloon,"• 가스트 눈물 (Ghast Tear) · 100% · 1~2개
+• 가벼운돌 (Float Stone) · 50% · 1개
+• 풍선 (Air Balloon) · 10% · 1개"
+522,둥실라이드 | (Drifblim),generic,Drifblim,"• 가스트 눈물 (Ghast Tear) · 100% · 1~3개
+• 가벼운돌 (Float Stone) · 50% · 1~2개
+• 풍선 (Air Balloon) · 10% · 1개"
+523,이어롤 | (Buneary),generic,Buneary,"• 익히지 않은 토끼고기 (Raw Rabbit) · 100% · 1~2개
+• 토끼 가죽 (Rabbit Hide) · 50% · 1개
+• 토끼발 (Rabbit's Foot) · 10% · 1개"
+524,이어롭 | (Lopunny),generic,Lopunny,"• 익히지 않은 토끼고기 (Raw Rabbit) · 100% · 1~3개
+• 토끼 가죽 (Rabbit Hide) · 50% · 1~2개
+• 토끼발 (Rabbit's Foot) · 10% · 1~2개"
+525,무우마직 | (Mismagius),generic,Mismagius,"• 가스트 눈물 (Ghast Tear) · 100% · 1~3개
+• 엔더 진주 (Ender Pearl) · 50% · 1~2개
+• 연막탄 (Smoke Ball) · 30% · 1개
+• 어둠의 돌 (Dusk Stone) · 10% · 1개"
+526,돈크로우 | (Honchkrow),generic,Honchkrow,"• 깃털 (Feather) · 100% · 1~3개
+• 빛의돌 조각 (Shiny Stone Shard) · 50% · 1~2개
+• 체력날개 (Health Feather) · 30% · 1개
+• 빛의돌 (Shiny Stone) · 10% · 1개"
+527,나옹마 | (Glameow),generic,Glameow,"• 익히지 않은 연어 (Raw Salmon) · 100% · 1~2개
+• 실 (String) · 50% · 1~2개"
+528,몬냥이 | (Purugly),generic,Purugly,"• 익히지 않은 연어 (Raw Salmon) · 100% · 1~4개
+• 실 (String) · 50% · 2~3개
+• 빨간실 (Destiny Knot) · 10% · 1개"
+529,랑딸랑 | (Chingling),generic,Chingling,"• 철 조각 (Iron Nugget) · 100% · 1~2개
+• 평온의 방울 (Soothe Bell) · 50% · 1개
+• 가공되지 않은 하늘 텀블스톤 (Raw Sky Tumblestone) · 10% · 1개"
+530,스컹뿡 | (Stunky),generic,Stunky,"• 뼈다귀 (Bone) · 100% · 1~2개
+• 연막탄 (Smoke Ball) · 50% · 1개"
+531,스컹탱크 | (Skuntank),generic,Skuntank,"• 뼈다귀 (Bone) · 100% · 1~3개
+• 연막탄 (Smoke Ball) · 50% · 1~2개
+• 독주얼 (Poison Gem) · 30% · 1개
+• 맹독구슬 (Toxic Orb) · 10% · 1개"
+532,동미러 | (Bronzor),generic,Bronzor,"• 철반석 (Bauxite Ore) · 100% · 1~2개
+• 알루미늄 주괴 (Aluminum Ingot) · 50% · 1개
+• 은 주괴 (Silver Ingot) · 10% · 1개"
+533,동탁군 | (Bronzong),generic,Bronzong,"• 알루미늄 주괴 (Aluminum Ingot) · 100% · 1~4개
+• 은 주괴 (Silver Ingot) · 50% · 1~2개
+• 평온의 방울 (Soothe Bell) · 30% · 1개
+• 에스퍼주얼 (Psychic Gem) · 10% · 1개"
+534,꼬지지 | (Bonsly),generic,Bonsly,"• 막대기 (Stick) · 100% · 1~2개
+• 참나무 잎 (Oak Leaves) · 50% · 1개
+• 가공되지 않은 검은 텀블스톤 (Raw Black Tumblestone) · 10% · 1개"
+535,흉내내 | (MimeJr),generic,MimeJr,"• 설탕 (Sugar) · 100% · 1~2개
+• 빛의점토 (Light Clay) · 50% · 1개"
+536,핑복 | (Happiny),generic,Happiny,"• 설탕 (Sugar) · 100% · 1~2개
+• 동글동글돌 (Oval Stone) · 50% · 1개"
+537,페라페 | (Chatot),generic,Chatot,"• 깃털 (Feather) · 100% · 1~3개
+• 수박씨 (Melon Seeds) · 50% · 1~2개
+• 지력날개 (Genius Feather) · 10% · 1개"
+538,화강돌 | (Spiritomb),generic,Spiritomb,"• 가스트 눈물 (Ghast Tear) · 100% · 1~3개
+• 팬텀 막 (Phantom Membrane) · 50% · 1~2개
+• 고스트주얼 (Ghost Gem) · 30% · 1개
+• 생명의구슬 (Life Orb) · 10% · 1개"
+539,딥상어동 | (Gible),generic,Gible,"• 거친 흙 (Coarse Dirt) · 100% · 1~2개
+• 석탄 (Coal) · 50% · 1개"
+540,한바이트 | (Gabite),generic,Gabite,"• 거친 흙 (Coarse Dirt) · 100% · 1~3개
+• 크리스탈 (Crystal) · 50% · 1~2개
+• 용의비늘 (Dragon Scale) · 10% · 1개"
+541,한카리아스 | (Garchomp),generic,Garchomp,"• 거친 흙 (Coarse Dirt) · 100% · 2~4개
+• 크리스탈 (Crystal) · 50% · 1~2개
+• 다이아몬드 (Diamond) · 30% · 1~2개
+• 용의이빨 (Dragon Fang) · 10% · 1개"
+542,먹고자 | (Munchlax),generic,Munchlax,"• 사과 (Apple) · 100% · 1~2개
+• 먹다남은음식 (Leftovers) · 50% · 1개"
+543,리오르 | (Riolu),generic,Riolu,"• 뼈다귀 (Bone) · 100% · 1~2개
+• 철 조각 (Iron Nugget) · 50% · 1개"
+544,루카리오 | (Lucario),generic,Lucario,"• 뼈다귀 (Bone) · 100% · 1~3개
+• 철 원석 (Raw Iron) · 50% · 1~3개
+• 럭키펀치 (Lucky Punch) · 10% · 1개"
+545,히포포타스 | (Hippopotas),generic,Hippopotas,"• 익히지 않은 소고기 (Raw Beef) · 100% · 1~2개
+• 모래 (Sand) · 50% · 1~2개"
+546,하마돈 | (Hippowdon),generic,Hippowdon,"• 익히지 않은 소고기 (Raw Beef) · 100% · 1~4개
+• 모래 (Sand) · 50% · 1~3개
+• 사암 (Sandstone) · 30% · 1~2개
+• 고운모래 (Soft Sand) · 10% · 1개"
+547,스콜피 | (Skorupi),generic,Skorupi,"• 모래 (Sand) · 100% · 1~2개
+• 오카열매 (Occa Berry) · 50% · 1개
+• 가공되지 않은 검은 텀블스톤 (Raw Black Tumblestone) · 30% · 1개
+• 독바늘 (Poison Barb) · 10% · 1개"
+548,드래피온 | (Drapion),generic,Drapion,"• 모래 (Sand) · 100% · 1~3개
+• 오카열매 (Occa Berry) · 50% · 1~2개
+• 가공되지 않은 검은 텀블스톤 (Raw Black Tumblestone) · 30% · 1~2개
+• 독바늘 (Poison Barb) · 10% · 1개"
+549,삐딱구리 | (Croagunk),generic,Croagunk,"• 슬라임볼 (Slimeball) · 100% · 1~2개
+• 수련잎 (Lily Pad) · 50% · 1개
+• 가공되지 않은 텀블스톤 (Raw Tumblestone) · 10% · 1개"
+550,독개굴 | (Toxicroak),generic,Toxicroak,"• 슬라임볼 (Slimeball) · 100% · 1~3개
+• 수련잎 (Lily Pad) · 50% · 1~2개
+• 가공되지 않은 텀블스톤 (Raw Tumblestone) · 30% · 1~2개
+• 검은진흙 (Black Sludge) · 10% · 1개"
+551,무스틈니 | (Carnivine),generic,Carnivine,"• 덩굴 (Vines) · 100% · 1~3개
+• 뒤틀린 덩굴 (Twisting Vines) · 50% · 1개
+• 늘어진 덩굴 (Weeping Vines) · 30% · 1개
+• 큰뿌리 (Big Root) · 10% · 1개"
+552,형광어 | (Finneon),generic,Finneon,"• 열대어 (Tropical Fish) · 100% · 1~2개
+• 프리즈머린 조각 (Prismarine Shard) · 50% · 1~2개"
+553,네오라이트 | (Lumineon),generic,Lumineon,"• 열대어 (Tropical Fish) · 100% · 1~3개
+• 바다 랜턴 (Sea Lantern) · 50% · 1개
+• 바닷물향로 (Sea Incense) · 10% · 1개"
+554,타만타 | (Mantyke),generic,Mantyke,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~2개
+• 물주얼 (Water Gem) · 50% · 1개
+• 가공되지 않은 하늘 텀블스톤 (Raw Sky Tumblestone) · 10% · 1개"
+555,눈쓰개 | (Snover),generic,Snover,"• 눈덩이 (Snowball) · 100% · 1~2개
+• 가문비나무 잎 (Spruce Leaves) · 50% · 1개
+• 차가운바위 (Icy Rock) · 10% · 1개"
+556,눈설왕 | (Abomasnow),generic,Abomasnow,"• 눈덩이 (Snowball) · 100% · 1~3개
+• 가문비나무 잎 (Spruce Leaves) · 50% · 1~2개
+• 차가운바위 (Icy Rock) · 30% · 1개
+• 녹지않는얼음 (Never-Melt Ice) · 10% · 1개"
+557,포푸니라 | (Weavile),generic,Weavile,"• 눈 블록 (Snow Block) · 100% · 1~3개
+• 꽁꽁 언 얼음 (Packed Ice) · 50% · 1~2개
+• 예리한 손톱 (Razor Claw) · 10% · 1개"
+558,자포코일 | (Magnezone),generic,Magnezone,"• 알루미늄 주괴 (Aluminum Ingot) · 100% · 2~4개
+• 레드스톤 가루 (Redstone Dust) · 50% · 1~3개
+• 은 주괴 (Silver Ingot) · 30% · 1~2개
+• 자석 (Magnet) · 10% · 1개"
+559,내룸벨트 | (Lickilicky),generic,Lickilicky,"• 가죽 (Leather) · 100% · 2~4개
+• 사과 (Apple) · 50% · 1~3개
+• 먹다남은음식 (Leftovers) · 10% · 1개"
+560,거대코뿌리 | (Rhyperior),generic,Rhyperior,"• 화강암 (Granite) · 100% · 2~4개
+• 가공되지 않은 검은 텀블스톤 (Raw Black Tumblestone) · 50% · 1~3개
+• 돌격조끼 (Assault Vest) · 30% · 1개
+• 프로텍터 (Protector) · 10% · 1개"
+561,덩쿠림보 | (Tangrowth),generic,Tangrowth,"• 덩굴 (Vines) · 100% · 2~4개
+• 뒤틀린 덩굴 (Twisting Vines) · 50% · 1~2개
+• 힘의 뿌리 (Energy Root) · 30% · 1~2개
+• 조임밴드 (Binding Band) · 10% · 1개"
+562,에레키블 | (Electivire),generic,Electivire,"• 발광석 가루 (Glowstone Dust) · 100% · 2~4개
+• 발광석 (Glowstone) · 50% · 1~2개
+• 천둥의 돌 (Thunder Stone) · 30% · 1~2개
+• 에레키부스터 (Electirizer) · 10% · 1개"
+563,마그마번 | (Magmortar),generic,Magmortar,"• 블레이즈 가루 (Blaze Powder) · 100% · 2~4개
+• 마그마 블록 (Magma Block) · 50% · 1~2개
+• 불꽃의 돌 (Fire Stone) · 30% · 1~2개
+• 마그마부스터 (Magmarizer) · 10% · 1개"
+564,토게키스 | (Togekiss),generic,Togekiss,"• 깃털 (Feather) · 100% · 2~4개
+• 달걀 (Egg) · 50% · 1~3개
+• 페어리주얼 (Fairy Gem) · 30% · 1~2개
+• 행복의 알 (Lucky Egg) · 10% · 1개"
+565,메가자리 | (Yanmega),generic,Yanmega,"• 거미 눈 (Spider Eye) · 100% · 2~3개
+• 슬라임볼 (Slimeball) · 50% · 1~2개
+• 캄라열매 (Salac Berry) · 30% · 1~2개
+• 바위주얼 (Rock Gem) · 10% · 1개"
+566,리피아 | (Leafeon),generic,Leafeon,"• 자작나무 잎 (Birch Leaves) · 100% · 1~2개
+• 풀주얼 (Grass Gem) · 50% · 1개
+• 리프의 돌 조각 (Leaf Stone Shard) · 30% · 1~2개
+• 리프의 돌 (Leaf Stone) · 10% · 1개"
+567,글레이시아 | (Glaceon),generic,Glaceon,"• 푸른얼음 (Blue Ice) · 100% · 1~2개
+• 얼음주얼 (Ice Gem) · 50% · 1개
+• 얼음의돌 조각 (Ice Stone Shard) · 30% · 1~2개
+• 얼음의 돌 (Ice Stone) · 10% · 1개"
+568,글라이온 | (Gliscor),generic,Gliscor,"• 돌 (Stone) · 100% · 1~3개
+• 슈캐열매 (Shuca Berry) · 50% · 1~2개
+• 비행주얼 (Flying Gem) · 30% · 1개
+• 예리한이빨 (Razor Fang) · 10% · 1개"
+569,맘모꾸리 | (Mamoswine),generic,Mamoswine,"• 익히지 않은 돼지고기 (Raw Porkchop) · 100% · 2~4개
+• 눈 블록 (Snow Block) · 50% · 1~2개
+• 푸른얼음 (Blue Ice) · 30% · 1~2개
+• 땅주얼 (Ground Gem) · 10% · 1개"
+570,폴리곤Z | (Porygon-Z),generic,Porygon-Z,"• 실리콘 (Silicon) · 100% · 2~4개
+• 노말주얼 (Normal Gem) · 50% · 1개
+• 괴상한패치 (Dubious Disc) · 30% · 1~2개
+• 레드 PC (Red PC) · 10% · 1개"
+571,엘레이드 | (Gallade),generic,Gallade,"• 엔더 진주 (Ender Pearl) · 100% · 1~3개
+• 각성의 돌 조각 (Dawn Stone Shard) · 50% · 1~2개
+• 격투주얼 (Fighting Gem) · 30% · 1개
+• 각성의 돌 (Dawn Stone) · 10% · 1개"
+572,대코파스 | (Probopass),generic,Probopass,"• 화강암 (Granite) · 100% · 2~4개
+• 백금 광석 (Platinum Ore) · 50% · 1~2개
+• 바위주얼 (Rock Gem) · 30% · 1개
+• 자석 (Magnet) · 10% · 1개"
+573,야느와르몽 | (Dusknoir),generic,Dusknoir,"• 가스트 눈물 (Ghast Tear) · 100% · 2~4개
+• 팬텀 막 (Phantom Membrane) · 50% · 1~2개
+• 영혼 랜턴 (Soul Lantern) · 30% · 1~2개
+• 영계의천 (Reaper Cloth) · 10% · 1개"
+574,눈여아 | (Froslass),generic,Froslass,"• 가스트 눈물 (Ghast Tear) · 100% · 1~3개
+• 푸른얼음 (Blue Ice) · 50% · 1~2개
+• 각성의 돌 (Dawn Stone) · 10% · 1개"
+575,로토무 | (Rotom),generic,Rotom,"• 레드스톤 가루 (Redstone Dust) · 100% · 1~3개
+• 충전지 (Cell Battery) · 50% · 1개
+• 고스트주얼 (Ghost Gem) · 30% · 1개
+• 작은 TV (Small TV) · 10% · 1개"
+576,로토무 | (Rotom) | Heat,exact_form,Rotom form:heat,"• 레드스톤 가루 (Redstone Dust) · 100% · 1~3개
+• 충전지 (Cell Battery) · 50% · 1개
+• 불꽃주얼 (Fire Gem) · 30% · 1개
+• 화로 (Furnace) · 10% · 1개"
+577,로토무 | (Rotom) | Wash,exact_form,Rotom form:wash,"• 레드스톤 가루 (Redstone Dust) · 100% · 1~3개
+• 충전지 (Cell Battery) · 50% · 1개
+• 물주얼 (Water Gem) · 30% · 1개
+• 세탁기 (Washing Machine) · 10% · 1개"
+578,로토무 | (Rotom) | Frost,exact_form,Rotom form:frost,"• 레드스톤 가루 (Redstone Dust) · 100% · 1~3개
+• 충전지 (Cell Battery) · 50% · 1개
+• 얼음주얼 (Ice Gem) · 30% · 1개
+• 냉장고 (Fridge) · 10% · 1개"
+579,로토무 | (Rotom) | Fan,exact_form,Rotom form:fan,"• 레드스톤 가루 (Redstone Dust) · 100% · 1~3개
+• 충전지 (Cell Battery) · 50% · 1개
+• 비행주얼 (Flying Gem) · 30% · 1개
+• 선풍기 (Fan) · 10% · 1개"
+580,로토무 | (Rotom) | Mow,exact_form,Rotom form:mow,"• 레드스톤 가루 (Redstone Dust) · 100% · 1~3개
+• 충전지 (Cell Battery) · 50% · 1개
+• 풀주얼 (Grass Gem) · 30% · 1개
+• 잔디깎이 (Mower) · 10% · 1개"
+581,유크시 | (Uxie) | 전설,generic,Uxie,"• 루비 (Ruby) · 100% · 1~3개
+• 프리즈머린 조각 (Prismarine Shard) · 50% · 1~2개
+• 엔더의 눈 (Eye of Ender) · 30% · 1개
+• 에스퍼주얼 (Psychic Gem) · 10% · 1개"
+582,엠라이트 | (Mesprit) | 전설,generic,Mesprit,"• 루비 (Ruby) · 100% · 1~3개
+• 프리즈머린 조각 (Prismarine Shard) · 50% · 1~2개
+• 엔더의 눈 (Eye of Ender) · 30% · 1개
+• 에스퍼주얼 (Psychic Gem) · 10% · 1개"
+583,아그놈 | (Azelf) | 전설,generic,Azelf,"• 루비 (Ruby) · 100% · 1~3개
+• 프리즈머린 조각 (Prismarine Shard) · 50% · 1~2개
+• 엔더의 눈 (Eye of Ender) · 30% · 1개
+• 에스퍼주얼 (Psychic Gem) · 10% · 1개"
+584,디아루가 | (Dialga) | 전설,generic,Dialga,"• 구슬 (Orb) · 100% · 1개
+• 네더라이트 파편 (Netherite Scrap) · 50% · 1~3개
+• 강철주얼 (Steel Gem) · 30% · 1~2개
+• 금강옥 (Adamant Orb) · 10% · 1개"
+585,디아루가 | (Dialga) | 전설 · Origin,cosmetic_form_inherits_generic,Dialga,"• 구슬 (Orb) · 100% · 1개
+• 네더라이트 파편 (Netherite Scrap) · 50% · 1~3개
+• 강철주얼 (Steel Gem) · 30% · 1~2개
+• 금강옥 (Adamant Orb) · 10% · 1개"
+586,펄기아 | (Palkia) | 전설,generic,Palkia,"• 구슬 (Orb) · 100% · 1개
+• 네더라이트 파편 (Netherite Scrap) · 50% · 1~3개
+• 물주얼 (Water Gem) · 30% · 1~2개
+• 백옥 (Lustrous Orb) · 10% · 1개"
+587,펄기아 | (Palkia) | 전설 · Origin,cosmetic_form_inherits_generic,Palkia,"• 구슬 (Orb) · 100% · 1개
+• 네더라이트 파편 (Netherite Scrap) · 50% · 1~3개
+• 물주얼 (Water Gem) · 30% · 1~2개
+• 백옥 (Lustrous Orb) · 10% · 1개"
+588,히드런 | (Heatran) | 전설,generic,Heatran,"• 백금 주괴 (Platinum Ingot) · 100% · 2~4개
+• 용암 양동이 (Lava Bucket) · 50% · 1~2개
+• 강철주얼 (Steel Gem) · 30% · 1~2개
+• 마그마 블록 (Magma Block) · 10% · 1개"
+589,레지기가스 | (Regigigas) | 전설,generic,Regigigas,"• 붉은 사암 (Red Sandstone) · 100% · 1~2개
+• 푸른얼음 (Blue Ice) · 50% · 1~2개
+• 철 블록 (Block of Iron) · 30% · 1~2개
+• 노말주얼 (Normal Gem) · 10% · 1개"
+590,기라티나 | (Giratina) | 전설 · Altered,cosmetic_form_inherits_generic,Giratina,"• 구슬 (Orb) · 100% · 1개
+• 네더라이트 파편 (Netherite Scrap) · 50% · 1~3개
+• 고스트주얼 (Ghost Gem) · 30% · 1~2개
+• 백금옥 (Griseous Orb) · 10% · 1개"
+591,기라티나 | (Giratina) | 전설 · Origin,cosmetic_form_inherits_generic,Giratina,"• 구슬 (Orb) · 100% · 1개
+• 네더라이트 파편 (Netherite Scrap) · 50% · 1~3개
+• 고스트주얼 (Ghost Gem) · 30% · 1~2개
+• 백금옥 (Griseous Orb) · 10% · 1개"
+592,크레세리아 | (Cresselia) | 전설,generic,Cresselia,"• 체력날개 (Health Feather) · 100% · 2개
+• 에스퍼주얼 (Psychic Gem) · 50% · 1~2개
+• 달의 돌 (Moon Stone) · 30% · 1개
+• 네더의 별 (Nether Star) · 10% · 1개"
+593,피오네 | (Phione) | 환상,generic,Phione,"• 프리즈머린 조각 (Prismarine Shard) · 100% · 1~3개
+• 물주얼 (Water Gem) · 50% · 1개"
+594,마나피 | (Manaphy) | 환상,generic,Manaphy,"• 프리즈머린 조각 (Prismarine Shard) · 100% · 2~5개
+• 잔물결향로 (Wave Incense) · 50% · 1개
+• 바닷물향로 (Sea Incense) · 30% · 1개
+• 물주얼 (Water Gem) · 10% · 1개"
+595,다크라이 | (Darkrai) | 환상,generic,Darkrai,"• 네더라이트 주괴 (Netherite Ingot) · 100% · 1~2개
+• 악주얼 (Dark Gem) · 50% · 1~2개
+• 어둠의 돌 (Dusk Stone) · 30% · 1개
+• 네더의 별 (Nether Star) · 10% · 1개"
+596,쉐이미 | (Shaymin) | 환상 · Land,cosmetic_form_inherits_generic,Shaymin,"• 수레국화 (Cornflower) · 100% · 1~3개
+• 짧은 잔디 (Short Grass) · 50% · 1~2개
+• 그라시데아꽃 (Gracidea) · 10% · 1개"
+597,쉐이미 | (Shaymin) | 환상 · Sky,cosmetic_form_inherits_generic,Shaymin,"• 수레국화 (Cornflower) · 100% · 1~3개
+• 짧은 잔디 (Short Grass) · 50% · 1~2개
+• 그라시데아꽃 (Gracidea) · 10% · 1개"
+598,아르세우스 | (Arceus) | 환상,generic,Arceus,"• 금 원석 (Raw Gold) · 100% · 2~5개
+• 학습장치 (Exp. Share) · 50% · 1개
+• 겉날개 (Elytra) · 30% · 1개
+• 마스터 학습장치 (Exp. All) · 10% · 1개
+• 레전드플레이트 (Legend Plate) · 100% · 1개"
+599,아르세우스 | (Arceus) | 환상 · Grass,cosmetic_form_inherits_generic,Arceus,"• 금 원석 (Raw Gold) · 100% · 2~5개
+• 학습장치 (Exp. Share) · 50% · 1개
+• 겉날개 (Elytra) · 30% · 1개
+• 마스터 학습장치 (Exp. All) · 10% · 1개
+• 레전드플레이트 (Legend Plate) · 100% · 1개"
+600,아르세우스 | (Arceus) | 환상 · Fire,cosmetic_form_inherits_generic,Arceus,"• 금 원석 (Raw Gold) · 100% · 2~5개
+• 학습장치 (Exp. Share) · 50% · 1개
+• 겉날개 (Elytra) · 30% · 1개
+• 마스터 학습장치 (Exp. All) · 10% · 1개
+• 레전드플레이트 (Legend Plate) · 100% · 1개"
+601,아르세우스 | (Arceus) | 환상 · Water,cosmetic_form_inherits_generic,Arceus,"• 금 원석 (Raw Gold) · 100% · 2~5개
+• 학습장치 (Exp. Share) · 50% · 1개
+• 겉날개 (Elytra) · 30% · 1개
+• 마스터 학습장치 (Exp. All) · 10% · 1개
+• 레전드플레이트 (Legend Plate) · 100% · 1개"
+602,아르세우스 | (Arceus) | 환상 · Flying,cosmetic_form_inherits_generic,Arceus,"• 금 원석 (Raw Gold) · 100% · 2~5개
+• 학습장치 (Exp. Share) · 50% · 1개
+• 겉날개 (Elytra) · 30% · 1개
+• 마스터 학습장치 (Exp. All) · 10% · 1개
+• 레전드플레이트 (Legend Plate) · 100% · 1개"
+603,아르세우스 | (Arceus) | 환상 · Bug,cosmetic_form_inherits_generic,Arceus,"• 금 원석 (Raw Gold) · 100% · 2~5개
+• 학습장치 (Exp. Share) · 50% · 1개
+• 겉날개 (Elytra) · 30% · 1개
+• 마스터 학습장치 (Exp. All) · 10% · 1개
+• 레전드플레이트 (Legend Plate) · 100% · 1개"
+604,아르세우스 | (Arceus) | 환상 · Poison,cosmetic_form_inherits_generic,Arceus,"• 금 원석 (Raw Gold) · 100% · 2~5개
+• 학습장치 (Exp. Share) · 50% · 1개
+• 겉날개 (Elytra) · 30% · 1개
+• 마스터 학습장치 (Exp. All) · 10% · 1개
+• 레전드플레이트 (Legend Plate) · 100% · 1개"
+605,아르세우스 | (Arceus) | 환상 · Electric,cosmetic_form_inherits_generic,Arceus,"• 금 원석 (Raw Gold) · 100% · 2~5개
+• 학습장치 (Exp. Share) · 50% · 1개
+• 겉날개 (Elytra) · 30% · 1개
+• 마스터 학습장치 (Exp. All) · 10% · 1개
+• 레전드플레이트 (Legend Plate) · 100% · 1개"
+606,아르세우스 | (Arceus) | 환상 · Psychic,cosmetic_form_inherits_generic,Arceus,"• 금 원석 (Raw Gold) · 100% · 2~5개
+• 학습장치 (Exp. Share) · 50% · 1개
+• 겉날개 (Elytra) · 30% · 1개
+• 마스터 학습장치 (Exp. All) · 10% · 1개
+• 레전드플레이트 (Legend Plate) · 100% · 1개"
+607,아르세우스 | (Arceus) | 환상 · Rock,cosmetic_form_inherits_generic,Arceus,"• 금 원석 (Raw Gold) · 100% · 2~5개
+• 학습장치 (Exp. Share) · 50% · 1개
+• 겉날개 (Elytra) · 30% · 1개
+• 마스터 학습장치 (Exp. All) · 10% · 1개
+• 레전드플레이트 (Legend Plate) · 100% · 1개"
+608,아르세우스 | (Arceus) | 환상 · Ground,cosmetic_form_inherits_generic,Arceus,"• 금 원석 (Raw Gold) · 100% · 2~5개
+• 학습장치 (Exp. Share) · 50% · 1개
+• 겉날개 (Elytra) · 30% · 1개
+• 마스터 학습장치 (Exp. All) · 10% · 1개
+• 레전드플레이트 (Legend Plate) · 100% · 1개"
+609,아르세우스 | (Arceus) | 환상 · Dark,cosmetic_form_inherits_generic,Arceus,"• 금 원석 (Raw Gold) · 100% · 2~5개
+• 학습장치 (Exp. Share) · 50% · 1개
+• 겉날개 (Elytra) · 30% · 1개
+• 마스터 학습장치 (Exp. All) · 10% · 1개
+• 레전드플레이트 (Legend Plate) · 100% · 1개"
+610,아르세우스 | (Arceus) | 환상 · Ghost,cosmetic_form_inherits_generic,Arceus,"• 금 원석 (Raw Gold) · 100% · 2~5개
+• 학습장치 (Exp. Share) · 50% · 1개
+• 겉날개 (Elytra) · 30% · 1개
+• 마스터 학습장치 (Exp. All) · 10% · 1개
+• 레전드플레이트 (Legend Plate) · 100% · 1개"
+611,아르세우스 | (Arceus) | 환상 · Steel,cosmetic_form_inherits_generic,Arceus,"• 금 원석 (Raw Gold) · 100% · 2~5개
+• 학습장치 (Exp. Share) · 50% · 1개
+• 겉날개 (Elytra) · 30% · 1개
+• 마스터 학습장치 (Exp. All) · 10% · 1개
+• 레전드플레이트 (Legend Plate) · 100% · 1개"
+612,아르세우스 | (Arceus) | 환상 · Fighting,cosmetic_form_inherits_generic,Arceus,"• 금 원석 (Raw Gold) · 100% · 2~5개
+• 학습장치 (Exp. Share) · 50% · 1개
+• 겉날개 (Elytra) · 30% · 1개
+• 마스터 학습장치 (Exp. All) · 10% · 1개
+• 레전드플레이트 (Legend Plate) · 100% · 1개"
+613,아르세우스 | (Arceus) | 환상 · 설원,cosmetic_form_inherits_generic,Arceus,"• 금 원석 (Raw Gold) · 100% · 2~5개
+• 학습장치 (Exp. Share) · 50% · 1개
+• 겉날개 (Elytra) · 30% · 1개
+• 마스터 학습장치 (Exp. All) · 10% · 1개
+• 레전드플레이트 (Legend Plate) · 100% · 1개"
+614,아르세우스 | (Arceus) | 환상 · Dragon,cosmetic_form_inherits_generic,Arceus,"• 금 원석 (Raw Gold) · 100% · 2~5개
+• 학습장치 (Exp. Share) · 50% · 1개
+• 겉날개 (Elytra) · 30% · 1개
+• 마스터 학습장치 (Exp. All) · 10% · 1개
+• 레전드플레이트 (Legend Plate) · 100% · 1개"
+615,아르세우스 | (Arceus) | 환상 · Fairy,cosmetic_form_inherits_generic,Arceus,"• 금 원석 (Raw Gold) · 100% · 2~5개
+• 학습장치 (Exp. Share) · 50% · 1개
+• 겉날개 (Elytra) · 30% · 1개
+• 마스터 학습장치 (Exp. All) · 10% · 1개
+• 레전드플레이트 (Legend Plate) · 100% · 1개"
+616,비크티니 | (Victini) | 환상,generic,Victini,"• 화염구슬 (Flame Orb) · 100% · 1개
+• 불꽃주얼 (Fire Gem) · 50% · 1~2개
+• 이상한향로 (Odd Incense) · 30% · 1개
+• 네더의 별 (Nether Star) · 10% · 1개"
+617,주리비얀 | (Snivy) | 스타팅,generic,Snivy,"• 참나무 잎 (Oak Leaves) · 100% · 1~2개
+• 뼛가루 (Bone Meal) · 50% · 1개
+• 뒤틀린 덩굴 (Twisting Vines) · 10% · 1개"
+618,샤비 | (Servine),generic,Servine,"• 참나무 잎 (Oak Leaves) · 100% · 1~3개
+• 뼛가루 (Bone Meal) · 50% · 1~2개
+• 뒤틀린 덩굴 (Twisting Vines) · 10% · 1개"
+619,샤로다 | (Serperior),generic,Serperior,"• 참나무 잎 (Oak Leaves) · 100% · 1~3개
+• 뼛가루 (Bone Meal) · 50% · 1~2개
+• 뒤틀린 덩굴 (Twisting Vines) · 30% · 1~2개
+• 아름다운 허물 (Shed Shell) · 10% · 1~2개"
+620,뚜꾸리 | (Tepig) | 스타팅,generic,Tepig,"• 익히지 않은 돼지고기 (Raw Porkchop) · 100% · 1~2개
+• 블레이즈 가루 (Blaze Powder) · 50% · 1개
+• 화약 (Gunpowder) · 10% · 1개"
+621,차오꿀 | (Pignite),generic,Pignite,"• 익히지 않은 돼지고기 (Raw Porkchop) · 100% · 1~3개
+• 블레이즈 가루 (Blaze Powder) · 50% · 1~2개
+• 화약 (Gunpowder) · 10% · 1개"
+622,염무왕 | (Emboar),generic,Emboar,"• 익히지 않은 돼지고기 (Raw Porkchop) · 100% · 1~3개
+• 블레이즈 가루 (Blaze Powder) · 50% · 1~2개
+• 블레이즈 막대기 (Blaze Rod) · 30% · 1~2개
+• 검은띠 (Black Belt) · 10% · 1개"
+623,수댕이 | (Oshawott) | 스타팅,generic,Oshawott,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~2개
+• 여울조개껍질 (Shoal Shell) · 50% · 1개
+• 진주 (Pearl) · 10% · 1개"
+624,쌍검자비 | (Dewott),generic,Dewott,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~3개
+• 여울조개껍질 (Shoal Shell) · 50% · 1~2개
+• 진주 (Pearl) · 10% · 1개"
+625,대검귀 | (Samurott),base_form,Samurott form:base,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~3개
+• 여울조개껍질 (Shoal Shell) · 50% · 1~2개
+• 진주 (Pearl) · 30% · 1~2개
+• 조개껍질방울 (Shell Bell) · 10% · 1~2개"
+626,대검귀 | (Samurott) | 히스이,exact_form,Samurott form:hisuian,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~3개
+• 여울조개껍질 (Shoal Shell) · 50% · 1~2개
+• 진주 (Pearl) · 30% · 1~2개
+• 조개껍질방울 (Shell Bell) · 10% · 1~2개"
+627,보르쥐 | (Patrat),generic,Patrat,"• 밀 씨앗 (Wheat Seeds) · 100% · 1~2개
+• 빨간 규토리 (Red Apricorn) · 50% · 1개"
+628,보르그 | (Watchog),generic,Watchog,"• 밀 씨앗 (Wheat Seeds) · 100% · 1~3개
+• 빨간 규토리 (Red Apricorn) · 50% · 1~2개
+• 검은 규토리 (Black Apricorn) · 30% · 1개"
+629,요테리 | (Lillipup),generic,Lillipup,"• 뼈다귀 (Bone) · 100% · 1~2개
+• 익히지 않은 소고기 (Raw Beef) · 50% · 1개"
+630,하데리어 | (Herdier),generic,Herdier,"• 뼈다귀 (Bone) · 100% · 1~3개
+• 익히지 않은 소고기 (Raw Beef) · 50% · 1~2개
+• 익히지 않은 양고기 (Raw Mutton) · 30% · 1개"
+631,바랜드 | (Stoutland),generic,Stoutland,"• 뼈다귀 (Bone) · 100% · 1~3개
+• 가죽 (Leather) · 50% · 1~2개
+• 익히지 않은 양고기 (Raw Mutton) · 30% · 1~2개
+• 노말주얼 (Normal Gem) · 10% · 1~2개"
+632,쌔비냥 | (Purrloin),generic,Purrloin,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~3개
+• 실 (String) · 50% · 1~2개"
+633,레파르다스 | (Liepard),generic,Liepard,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~3개
+• 실 (String) · 50% · 1~3개
+• 악주얼 (Dark Gem) · 10% · 1개"
+634,야나프 | (Pansage),generic,Pansage,"• 수박씨 (Melon Seeds) · 100% · 1~2개
+• 정글나무 잎 (Jungle Leaves) · 50% · 1개
+• 나나열매 (Nanab Berry) · 30% · 1개
+• 리프의 돌 조각 (Leaf Stone Shard) · 10% · 1개"
+635,야나키 | (Simisage),generic,Simisage,"• 수박씨 (Melon Seeds) · 100% · 1~3개
+• 정글나무 잎 (Jungle Leaves) · 50% · 1~2개
+• 풀주얼 (Grass Gem) · 30% · 1개
+• 리프의 돌 (Leaf Stone) · 10% · 1개"
+636,바오프 | (Pansear),generic,Pansear,"• 블레이즈 가루 (Blaze Powder) · 100% · 1~2개
+• 마그마 크림 (Magma Cream) · 50% · 1개
+• 나나열매 (Nanab Berry) · 30% · 1개
+• 불의 돌 조각 (Fire Stone Shard) · 10% · 1개"
+637,바오키 | (Simisear),generic,Simisear,"• 블레이즈 가루 (Blaze Powder) · 100% · 1~3개
+• 마그마 크림 (Magma Cream) · 50% · 1~2개
+• 불꽃주얼 (Fire Gem) · 30% · 1개
+• 불꽃의 돌 (Fire Stone) · 10% · 1개"
+638,앗차프 | (Panpour),generic,Panpour,"• 작은 흘림잎 (Small Dripleaf) · 100% · 1~2개
+• 맛있는물 (Fresh Water) · 50% · 1개
+• 나나열매 (Nanab Berry) · 30% · 1개
+• 물의 돌 조각 (Water Stone Shard) · 10% · 1개"
+639,앗차키 | (Simipour),generic,Simipour,"• 큰 흘림잎 (Big Dripleaf) · 100% · 1~3개
+• 맛있는물 (Fresh Water) · 50% · 1~2개
+• 물주얼 (Water Gem) · 30% · 1개
+• 물의 돌 (Water Stone) · 10% · 1개"
+640,몽나 | (Munna),generic,Munna,"• 익히지 않은 돼지고기 (Raw Porkchop) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개
+• 달의 돌 조각 (Moon Stone Shard) · 10% · 1개"
+641,몽얌나 | (Musharna),generic,Musharna,"• 익히지 않은 돼지고기 (Raw Porkchop) · 100% · 2~3개
+• 엔더 진주 (Ender Pearl) · 50% · 1~2개
+• 에스퍼주얼 (Psychic Gem) · 30% · 1개
+• 달의 돌 (Moon Stone) · 10% · 1개"
+642,콩둘기 | (Pidove),generic,Pidove,"• 깃털 (Feather) · 100% · 1~2개
+• 익히지 않은 닭고기 (Raw Chicken) · 50% · 1개"
+643,유토브 | (Tranquill),generic,Tranquill,"• 깃털 (Feather) · 100% · 1~3개
+• 달걀 (Egg) · 50% · 1~2개
+• 익히지 않은 닭고기 (Raw Chicken) · 30% · 1~2개"
+644,켄호로우 | (Unfezant),generic,Unfezant,"• 깃털 (Feather) · 100% · 2~4개
+• 달걀 (Egg) · 50% · 1~3개
+• 익히지 않은 닭고기 (Raw Chicken) · 30% · 1~3개
+• 저항력날개 (Resist Feather) · 10% · 1~2개"
+645,줄뮤마 | (Blitzle),generic,Blitzle,"• 가죽 (Leather) · 100% · 1~2개
+• 발광석 가루 (Glowstone Dust) · 50% · 1~2개"
+646,제브라이카 | (Zebstrika),generic,Zebstrika,"• 가죽 (Leather) · 100% · 1~3개
+• 발광석 가루 (Glowstone Dust) · 50% · 1~3개
+• 전기주얼 (Electric Gem) · 10% · 1개"
+647,단굴 | (Roggenrola),generic,Roggenrola,"• 돌 (Stone) · 100% · 1~2개
+• 화강암 (Granite) · 50% · 1개
+• 딱딱한돌 (Hard Stone) · 10% · 1개"
+648,암트르 | (Boldore),generic,Boldore,"• 화강암 (Granite) · 100% · 1~3개
+• 루비 (Ruby) · 50% · 1개
+• 은 광석 (Silver Ore) · 30% · 1개
+• 딱딱한돌 (Hard Stone) · 10% · 1개"
+649,기가이어스 | (Gigalith),generic,Gigalith,"• 화강암 (Granite) · 100% · 2~4개
+• 루비 (Ruby) · 50% · 1~2개
+• 백금 광석 (Platinum Ore) · 30% · 1~2개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+650,또르박쥐 | (Woobat),generic,Woobat,"• 하늘색 양털 (Light Blue Wool) · 100% · 1~2개
+• 썩은 살점 (Rotten Flesh) · 50% · 1개
+• 엔더 진주 (Ender Pearl) · 30% · 1개
+• 메아리 조각 (Echo Shard) · 10% · 1개"
+651,맘박쥐 | (Swoobat),generic,Swoobat,"• 하늘색 양털 (Light Blue Wool) · 100% · 2~3개
+• 엔더 진주 (Ender Pearl) · 50% · 1~2개
+• 메아리 조각 (Echo Shard) · 30% · 1~2개
+• 비행주얼 (Flying Gem) · 10% · 1개"
+652,두더류 | (Drilbur),generic,Drilbur,"• 흙 (Dirt) · 100% · 1~2개
+• 돌 (Stone) · 50% · 1개
+• 선제공격손톱 (Quick Claw) · 10% · 1개"
+653,몰드류 | (Excadrill),generic,Excadrill,"• 흙 (Dirt) · 100% · 1~3개
+• 철반석 (Bauxite Ore) · 50% · 1~2개
+• 은 광석 (Silver Ore) · 30% · 1~2개
+• 금속파우더 (Metal Powder) · 10% · 1개"
+654,다부니 | (Audino),generic,Audino,"• 사과 (Apple) · 100% · 1~2개
+• 루베열매 (Belue Berry) · 50% · 1~2개
+• 순결의향로 (Pure Incense) · 10% · 1개"
+655,으랏차 | (Timburr),generic,Timburr,"• 참나무 판자 (Oak Planks) · 100% · 1~2개
+• 참나무 원목 (Oak Log) · 50% · 1개"
+656,토쇠골 | (Gurdurr),generic,Gurdurr,"• 철 창살 (Iron Bars) · 100% · 1~2개
+• 철 원석 (Raw Iron) · 50% · 1~2개
+• 힘의머리띠 (Muscle Band) · 10% · 1개"
+657,노보청 | (Conkeldurr),generic,Conkeldurr,"• 돌 (Stone) · 100% · 2~4개
+• 안산암 (Andesite) · 50% · 1~2개
+• 격투주얼 (Fighting Gem) · 30% · 1개
+• 힘의머리띠 (Muscle Band) · 10% · 1개"
+658,동챙이 | (Tympole),generic,Tympole,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~2개
+• 수련잎 (Lily Pad) · 50% · 1개"
+659,두까비 | (Palpitoad),generic,Palpitoad,"• 거친 흙 (Coarse Dirt) · 100% · 1~3개
+• 진흙 (Mud) · 50% · 1~2개
+• 수련잎 (Lily Pad) · 30% · 1~2개"
+660,두빅굴 | (Seismitoad),generic,Seismitoad,"• 거친 흙 (Coarse Dirt) · 100% · 2~3개
+• 진흙 (Mud) · 50% · 1~3개
+• 수련잎 (Lily Pad) · 30% · 1~3개
+• 땅주얼 (Ground Gem) · 10% · 1개"
+661,던지미 | (Throh),generic,Throh,"• 벽돌 (Brick) · 100% · 1~3개
+• 검은띠 (Black Belt) · 50% · 1개
+• 기합의머리띠 (Focus Band) · 10% · 1개"
+662,타격귀 | (Sawk),generic,Sawk,"• 벽돌 (Brick) · 100% · 1~3개
+• 검은띠 (Black Belt) · 50% · 1개
+• 기합의띠 (Focus Sash) · 10% · 1개"
+663,두르보 | (Sewaddle),generic,Sewaddle,"• 실 (String) · 100% · 1~2개
+• 참나무 잎 (Oak Leaves) · 50% · 1개"
+664,두르쿤 | (Swadloon),generic,Swadloon,"• 실 (String) · 100% · 1~3개
+• 참나무 잎 (Oak Leaves) · 50% · 1~2개
+• 바코열매 (Coba Berry) · 10% · 1개"
+665,모아머 | (Leavanny),generic,Leavanny,"• 실 (String) · 100% · 1~3개
+• 참나무 잎 (Oak Leaves) · 50% · 1~2개
+• 바코열매 (Coba Berry) · 30% · 1~2개
+• 벌레주얼 (Bug Gem) · 10% · 1~2개"
+666,마디네 | (Venipede),generic,Venipede,"• 실 (String) · 100% · 1~2개
+• 거미 눈 (Spider Eye) · 50% · 1개"
+667,휠구 | (Whirlipede),generic,Whirlipede,"• 실 (String) · 100% · 1~3개
+• 거미 눈 (Spider Eye) · 50% · 1~2개
+• 독바늘 (Poison Barb) · 10% · 1개"
+668,펜드라 | (Scolipede),generic,Scolipede,"• 실 (String) · 100% · 1~3개
+• 거미 눈 (Spider Eye) · 50% · 1~2개
+• 독바늘 (Poison Barb) · 30% · 1~2개
+• 은빛가루 (Silver Powder) · 10% · 1개"
+669,소미안 | (Cottonee),generic,Cottonee,"• 하얀색 양털 (White Wool) · 100% · 1~2개
+• 선애기별꽃 (Azure Bluet) · 50% · 1~2개"
+670,엘풍 | (Whimsicott),generic,Whimsicott,"• 하얀색 양털 (White Wool) · 100% · 1~3개
+• 선애기별꽃 (Azure Bluet) · 50% · 1~3개
+• 으름열매 (Kebia Berry) · 50% · 1개"
+671,치릴리 | (Petilil),generic,Petilil,"• 수박씨 (Melon Seeds) · 100% · 1~2개
+• 양귀비 (Poppy) · 50% · 1~2개"
+672,드레디어 | (Lilligant),base_form,Lilligant form:base,"• 수박씨 (Melon Seeds) · 100% · 1~3개
+• 양귀비 (Poppy) · 50% · 1~3개
+• 유석열매 (Pomeg Berry) · 50% · 1개"
+673,드레디어 | (Lilligant) | 히스이,exact_form,Lilligant form:hisuian,"• 수박씨 (Melon Seeds) · 100% · 1~3개
+• 알리움 (Allium) · 50% · 1~3개
+• 유석열매 (Pomeg Berry) · 50% · 1개"
+674,배쓰나이 | (Basculin) | Red,cosmetic_form_inherits_generic,Basculin,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~2개
+• 익히지 않은 연어 (Raw Salmon) · 50% · 1개"
+675,배쓰나이 | (Basculin) | Blue,cosmetic_form_inherits_generic,Basculin,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~2개
+• 익히지 않은 연어 (Raw Salmon) · 50% · 1개"
+676,배쓰나이 | (Basculin) | 히스이,cosmetic_form_inherits_generic,Basculin,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~2개
+• 익히지 않은 연어 (Raw Salmon) · 50% · 1개"
+677,깜눈크 | (Sandile),generic,Sandile,"• 모래 (Sand) · 100% · 1~2개
+• 가죽 (Leather) · 50% · 1개"
+678,악비르 | (Krokorok),generic,Krokorok,"• 모래 (Sand) · 100% · 1~3개
+• 가죽 (Leather) · 50% · 1~2개
+• 사암 (Sandstone) · 30% · 1~2개"
+679,악비아르 | (Krookodile),generic,Krookodile,"• 붉은 모래 (Red Sand) · 100% · 2~4개
+• 붉은 사암 (Red Sandstone) · 50% · 1~3개
+• 땅주얼 (Ground Gem) · 30% · 1개
+• 검은안경 (Black Glasses) · 10% · 1개"
+680,달막화 | (Darumaka),base_form,Darumaka form:base,"• 블레이즈 가루 (Blaze Powder) · 100% · 1~2개
+• 모래 (Sand) · 50% · 1개
+• 불의 돌 조각 (Fire Stone Shard) · 10% · 1개"
+681,달막화 | (Darumaka) | 가라르,exact_form,Darumaka form:galarian,"• 눈덩이 (Snowball) · 100% · 1~2개
+• 얼음 (Ice) · 50% · 1개
+• 얼음의돌 조각 (Ice Stone Shard) · 10% · 1개"
+682,불비달마 | (Darmanitan),base_form,Darmanitan form:base,"• 블레이즈 가루 (Blaze Powder) · 100% · 1~3개
+• 모래 (Sand) · 50% · 1~2개
+• 블레이즈 막대기 (Blaze Rod) · 30% · 1~2개
+• 불꽃의 돌 (Fire Stone) · 10% · 1개"
+683,불비달마 | (Darmanitan) | 가라르,exact_form,Darmanitan form:galarian,"• 눈덩이 (Snowball) · 100% · 1~3개
+• 얼음 (Ice) · 50% · 1~2개
+• 눈덩이 (Snowball) · 30% · 1~2개
+• 얼음의 돌 (Ice Stone) · 10% · 1개"
+684,마라카치 | (Maractus),generic,Maractus,"• 선인장 (Cactus) · 100% · 1~2개
+• 비트 씨앗 (Beetroot Seeds) · 50% · 1~2개
+• 오카열매 (Occa Berry) · 10% · 1개"
+685,돌살이 | (Dwebble),generic,Dwebble,"• 돌 (Stone) · 100% · 1~2개
+• 거미 눈 (Spider Eye) · 50% · 1개"
+686,암팰리스 | (Crustle),generic,Crustle,"• 돌 (Stone) · 100% · 1~3개
+• 화강암 (Granite) · 50% · 1~2개
+• 거미 눈 (Spider Eye) · 30% · 1~2개
+• 바위주얼 (Rock Gem) · 10% · 1개"
+687,곤율랭 | (Scraggy),generic,Scraggy,"• 가죽 (Leather) · 100% · 1~2개
+• 벽돌 (Brick) · 50% · 1개
+• 아름다운 허물 (Shed Shell) · 10% · 1개"
+688,곤율거니 | (Scrafty),generic,Scrafty,"• 가죽 (Leather) · 100% · 2~3개
+• 벽돌 (Brick) · 50% · 1~2개
+• 아름다운 허물 (Shed Shell) · 10% · 1개"
+689,심보러 | (Sigilyph),generic,Sigilyph,"• 엔더 진주 (Ender Pearl) · 100% · 1~3개
+• 초나열매 (Wacan Berry) · 50% · 1~2개
+• 에스퍼주얼 (Psychic Gem) · 10% · 1개"
+690,데스마스 | (Yamask),base_form,Yamask form:base,"• 금 조각 (Gold Nugget) · 100% · 1~2개
+• 영혼 모래 (Soul Sand) · 50% · 1개"
+691,데스마스 | (Yamask) | 가라르,exact_form,Yamask form:galarian,"• 조각된 사암 (Chiseled Sandstone) · 100% · 1~2개
+• 영혼 모래 (Soul Sand) · 50% · 1개"
+692,데스니칸 | (Cofagrigus),generic,Cofagrigus,"• 금 원석 (Raw Gold) · 100% · 1~3개
+• 영혼 모래 (Soul Sand) · 50% · 1~2개
+• 팬텀 막 (Phantom Membrane) · 30% · 1개
+• 금 블록 (Block of Gold) · 10% · 1개"
+693,프로토가 | (Tirtouga),generic,Tirtouga,"• 화강암 (Granite) · 100% · 1~2개
+• 거북 인갑 (Turtle Scute) · 50% · 1개"
+694,늑골라 | (Carracosta),generic,Carracosta,"• 화강암 (Granite) · 100% · 1~3개
+• 거북 인갑 (Turtle Scute) · 50% · 1~2개
+• 축축한바위 (Damp Rock) · 10% · 1개"
+695,아켄 | (Archen),generic,Archen,"• 섬록암 (Diorite) · 100% · 1~2개
+• 깃털 (Feather) · 50% · 1개"
+696,아케오스 | (Archeops),generic,Archeops,"• 섬록암 (Diorite) · 100% · 1~3개
+• 깃털 (Feather) · 50% · 1~2개
+• 선제공격손톱 (Quick Claw) · 10% · 1개"
+697,깨봉이 | (Trubbish),generic,Trubbish,"• 썩은 살점 (Rotten Flesh) · 100% · 1~2개
+• 슬라임볼 (Slimeball) · 50% · 1개
+• 먹다남은음식 (Leftovers) · 10% · 1개"
+698,더스트나 | (Garbodor),generic,Garbodor,"• 썩은 살점 (Rotten Flesh) · 100% · 1~3개
+• 슬라임볼 (Slimeball) · 50% · 1~2개
+• 뼈다귀 (Bone) · 30% · 1~2개
+• 먹다남은음식 (Leftovers) · 10% · 1개"
+699,조로아 | (Zorua),base_form,Zorua form:base,"• 뼈다귀 (Bone) · 100% · 1~2개
+• 익히지 않은 닭고기 (Raw Chicken) · 50% · 1개
+• 어둠의 돌 조각 (Dusk Stone Shard) · 10% · 1개"
+700,조로아 | (Zorua) | 히스이,exact_form,Zorua form:hisuian,"• 뼈다귀 (Bone) · 100% · 1~2개
+• 가스트 눈물 (Ghast Tear) · 50% · 1개
+• 어둠의 돌 조각 (Dusk Stone Shard) · 10% · 1개"
+701,조로아크 | (Zoroark),base_form,Zoroark form:base,"• 뼈다귀 (Bone) · 100% · 2~3개
+• 악주얼 (Dark Gem) · 50% · 1개
+• 어둠의 돌 (Dusk Stone) · 30% · 1개
+• 검은안경 (Black Glasses) · 10% · 1개"
+702,조로아크 | (Zoroark) | 히스이,exact_form,Zoroark form:hisuian,"• 뼈다귀 (Bone) · 100% · 2~3개
+• 고스트주얼 (Ghost Gem) · 50% · 1개
+• 어둠의 돌 (Dusk Stone) · 30% · 1개
+• 저주의부적 (Spell Tag) · 10% · 1개"
+703,치라미 | (Minccino),generic,Minccino,"• 토끼 가죽 (Rabbit Hide) · 100% · 1~2개
+• 익히지 않은 토끼고기 (Raw Rabbit) · 50% · 1개
+• 답장메일 (Reply Mail) · 10% · 1개
+• 속임수주사위 (Loaded Dice) · 10% · 1개"
+704,치라치노 | (Cinccino),generic,Cinccino,"• 토끼 가죽 (Rabbit Hide) · 100% · 1~3개
+• 토끼발 (Rabbit's Foot) · 50% · 1~2개
+• 답장메일 (Reply Mail) · 30% · 1개
+• 실크스카프 (Silk Scarf) · 10% · 1개
+• 속임수주사위 (Loaded Dice) · 30% · 1개"
+705,고디탱 | (Gothita),generic,Gothita,"• 엔더 진주 (Ender Pearl) · 100% · 1~2개
+• 책 (Book) · 50% · 1개"
+706,고디보미 | (Gothorita),generic,Gothorita,"• 엔더 진주 (Ender Pearl) · 100% · 1~3개
+• 책 (Book) · 50% · 1~2개
+• 저주의부적 (Spell Tag) · 10% · 1개"
+707,고디모아젤 | (Gothitelle),generic,Gothitelle,"• 엔더 진주 (Ender Pearl) · 100% · 2~3개
+• 책 (Book) · 50% · 1~2개
+• 저주의부적 (Spell Tag) · 30% · 1개
+• 에스퍼주얼 (Psychic Gem) · 10% · 1개"
+708,유니란 | (Solosis),generic,Solosis,"• 슬라임볼 (Slimeball) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개"
+709,듀란 | (Duosion),generic,Duosion,"• 슬라임볼 (Slimeball) · 100% · 1~3개
+• 엔더 진주 (Ender Pearl) · 50% · 1~2개
+• 리체열매 (Tanga Berry) · 10% · 1개"
+710,란쿨루스 | (Reuniclus),generic,Reuniclus,"• 슬라임볼 (Slimeball) · 100% · 2~3개
+• 엔더 진주 (Ender Pearl) · 50% · 1~2개
+• 리체열매 (Tanga Berry) · 30% · 1개
+• 에스퍼주얼 (Psychic Gem) · 10% · 1개"
+711,꼬지보리 | (Ducklett),generic,Ducklett,"• 깃털 (Feather) · 100% · 1~2개
+• 달걀 (Egg) · 50% · 1개
+• 맛있는물 (Fresh Water) · 10% · 1개"
+712,스완나 | (Swanna),generic,Swanna,"• 깃털 (Feather) · 100% · 1~3개
+• 달걀 (Egg) · 50% · 1~2개
+• 맛있는물 (Fresh Water) · 30% · 1개
+• 순발력날개 (Swift Feather) · 10% · 1개"
+713,바닐프티 | (Vanillite),generic,Vanillite,"• 눈덩이 (Snowball) · 100% · 1~2개
+• 얼음 (Ice) · 50% · 1개
+• 구름아이스 (Casteliacone) · 10% · 1개"
+714,바닐리치 | (Vanillish),generic,Vanillish,"• 눈덩이 (Snowball) · 100% · 1~3개
+• 얼음 (Ice) · 50% · 1~2개
+• 꽁꽁 언 얼음 (Packed Ice) · 30% · 1개
+• 구름아이스 (Casteliacone) · 10% · 1개"
+715,배바닐라 | (Vanilluxe),generic,Vanilluxe,"• 눈덩이 (Snowball) · 100% · 2~3개
+• 푸른얼음 (Blue Ice) · 50% · 1~2개
+• 차가운바위 (Icy Rock) · 30% · 1개
+• 구름아이스 (Casteliacone) · 10% · 1개"
+716,사철록 | (Deerling) | Spring,cosmetic_form_inherits_generic,Deerling,"• 익히지 않은 소고기 (Raw Beef) · 100% · 1~2개
+• 당근 (Carrot) · 50% · 1개"
+717,사철록 | (Deerling) | Summer,cosmetic_form_inherits_generic,Deerling,"• 익히지 않은 소고기 (Raw Beef) · 100% · 1~2개
+• 당근 (Carrot) · 50% · 1개"
+718,사철록 | (Deerling) | Autumn,cosmetic_form_inherits_generic,Deerling,"• 익히지 않은 소고기 (Raw Beef) · 100% · 1~2개
+• 당근 (Carrot) · 50% · 1개"
+719,사철록 | (Deerling) | Winter,cosmetic_form_inherits_generic,Deerling,"• 익히지 않은 소고기 (Raw Beef) · 100% · 1~2개
+• 당근 (Carrot) · 50% · 1개"
+720,바라철록 | (Sawsbuck) | Spring,cosmetic_form_inherits_generic,Sawsbuck,"• 익히지 않은 소고기 (Raw Beef) · 100% · 2~3개
+• 당근 (Carrot) · 50% · 1~2개
+• 가죽 (Leather) · 30% · 1~2개"
+721,바라철록 | (Sawsbuck) | Summer,cosmetic_form_inherits_generic,Sawsbuck,"• 익히지 않은 소고기 (Raw Beef) · 100% · 2~3개
+• 당근 (Carrot) · 50% · 1~2개
+• 가죽 (Leather) · 30% · 1~2개"
+722,바라철록 | (Sawsbuck) | Autumn,cosmetic_form_inherits_generic,Sawsbuck,"• 익히지 않은 소고기 (Raw Beef) · 100% · 2~3개
+• 당근 (Carrot) · 50% · 1~2개
+• 가죽 (Leather) · 30% · 1~2개"
+723,바라철록 | (Sawsbuck) | Winter,cosmetic_form_inherits_generic,Sawsbuck,"• 익히지 않은 소고기 (Raw Beef) · 100% · 2~3개
+• 당근 (Carrot) · 50% · 1~2개
+• 가죽 (Leather) · 30% · 1~2개"
+724,에몽가 | (Emolga),generic,Emolga,"• 토끼 가죽 (Rabbit Hide) · 100% · 1~2개
+• 발광석 가루 (Glowstone Dust) · 50% · 1~2개"
+725,딱정곤 | (Karrablast),generic,Karrablast,"• 실 (String) · 100% · 1~2개
+• 슬라임볼 (Slimeball) · 50% · 1개"
+726,슈바르고 | (Escavalier),generic,Escavalier,"• 철 원석 (Raw Iron) · 100% · 1~3개
+• 슬라임볼 (Slimeball) · 50% · 1~3개
+• 철 투구 (Iron Helmet) · 10% · 1개"
+727,깜놀버슬 | (Foongus),generic,Foongus,"• 빨간색 버섯 (Red Mushroom) · 100% · 1~2개
+• 갈색 버섯 (Brown Mushroom) · 50% · 1개
+• 진홍빛 균 (Crimson Fungus) · 10% · 1개"
+728,뽀록나 | (Amoonguss),generic,Amoonguss,"• 빨간색 버섯 (Red Mushroom) · 100% · 2~4개
+• 갈색 버섯 (Brown Mushroom) · 50% · 1~2개
+• 진홍빛 균 (Crimson Fungus) · 30% · 1~2개
+• 큰뿌리 (Big Root) · 10% · 1개"
+729,탱그릴 | (Frillish),generic,Frillish,"• 먹물 주머니 (Ink Sac) · 100% · 1~2개
+• 슬라임볼 (Slimeball) · 50% · 1개"
+730,탱탱겔 | (Jellicent),generic,Jellicent,"• 먹물 주머니 (Ink Sac) · 100% · 1~3개
+• 슬라임볼 (Slimeball) · 50% · 1~3개
+• 가스트 눈물 (Ghast Tear) · 30% · 1~3개
+• 신비의물방울 (Mystic Water) · 10% · 1개"
+731,맘복치 | (Alomomola),generic,Alomomola,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~3개
+• 열대어 (Tropical Fish) · 50% · 1~2개"
+732,파쪼옥 | (Joltik),generic,Joltik,"• 거미줄 (Cobweb) · 100% · 1~2개
+• 거미 눈 (Spider Eye) · 50% · 1~2개
+• 발광석 가루 (Glowstone Dust) · 30% · 1개"
+733,전툴라 | (Galvantula),generic,Galvantula,"• 거미줄 (Cobweb) · 100% · 1~3개
+• 거미 눈 (Spider Eye) · 50% · 1~3개
+• 발광석 가루 (Glowstone Dust) · 30% · 1~3개
+• 광각렌즈 (Wide Lens) · 30% · 1개"
+734,철시드 | (Ferroseed),generic,Ferroseed,"• 매달린 뿌리 (Hanging Roots) · 100% · 1~2개
+• 철 조각 (Iron Nugget) · 50% · 1~2개
+• 끈적끈적바늘 (Sticky Barb) · 10% · 1개"
+735,너트령 | (Ferrothorn),generic,Ferrothorn,"• 매달린 뿌리 (Hanging Roots) · 100% · 2~4개
+• 철 원석 (Raw Iron) · 50% · 1~3개
+• 구근 (Absorb Bulb) · 30% · 1개
+• 끈적끈적바늘 (Sticky Barb) · 10% · 1개"
+736,기어르 | (Klink),generic,Klink,"• 알루미늄 주괴 (Aluminum Ingot) · 100% · 1~2개
+• 철 조각 (Iron Nugget) · 50% · 1~3개
+• 은 주괴 (Silver Ingot) · 30% · 1개"
+737,기기어르 | (Klang),generic,Klang,"• 알루미늄 주괴 (Aluminum Ingot) · 100% · 1~3개
+• 은 주괴 (Silver Ingot) · 50% · 1~3개
+• 충전지 (Cell Battery) · 30% · 1개"
+738,기기기어르 | (Klinklang),generic,Klinklang,"• 알루미늄 주괴 (Aluminum Ingot) · 100% · 2~4개
+• 백금 주괴 (Platinum Ingot) · 50% · 1~3개
+• 충전지 (Cell Battery) · 30% · 1~2개
+• 금속파우더 (Metal Powder) · 30% · 1개"
+739,저리어 | (Tynamo),generic,Tynamo,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~2개
+• 발광석 가루 (Glowstone Dust) · 50% · 1개"
+740,저리릴 | (Eelektrik),generic,Eelektrik,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~3개
+• 발광석 가루 (Glowstone Dust) · 50% · 1~2개
+• 레드스톤 가루 (Redstone Dust) · 30% · 1~2개"
+741,저리더프 | (Eelektross),generic,Eelektross,"• 익히지 않은 대구 (Raw Cod) · 100% · 2~4개
+• 발광석 가루 (Glowstone Dust) · 50% · 1~3개
+• 레드스톤 가루 (Redstone Dust) · 30% · 1~3개
+• 전기주얼 (Electric Gem) · 10% · 1개"
+742,리그레 | (Elgyem),generic,Elgyem,"• 점토 덩이 (Clay Ball) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개"
+743,벰크 | (Beheeyem),generic,Beheeyem,"• 점토 (Clay) · 100% · 2~4개
+• 엔더 진주 (Ender Pearl) · 50% · 1~2개
+• 테라코타 (Terracotta) · 30% · 1~2개
+• 에스퍼주얼 (Psychic Gem) · 10% · 1개"
+744,불켜미 | (Litwick),generic,Litwick,"• 하얀색 초 (White Candle) · 100% · 1~2개
+• 횃불 (Torch) · 50% · 1개
+• 영혼 횃불 (Soul Torch) · 10% · 1개"
+745,램프라 | (Lampent),generic,Lampent,"• 하얀색 초 (White Candle) · 100% · 1~3개
+• 영혼 횃불 (Soul Torch) · 50% · 1~2개
+• 영혼 랜턴 (Soul Lantern) · 30% · 1개
+• 블레이즈 막대기 (Blaze Rod) · 10% · 1개"
+746,샹델라 | (Chandelure),generic,Chandelure,"• 하얀색 초 (White Candle) · 100% · 2~4개
+• 영혼 랜턴 (Soul Lantern) · 50% · 1~2개
+• 블레이즈 막대기 (Blaze Rod) · 30% · 1~2개
+• 저주의부적 (Spell Tag) · 10% · 1개"
+747,터검니 | (Axew),generic,Axew,"• 금 조각 (Gold Nugget) · 100% · 1~2개
+• 가죽 (Leather) · 50% · 1개
+• 하반열매 (Haban Berry) · 10% · 1개"
+748,액슨도 | (Fraxure),generic,Fraxure,"• 금 원석 (Raw Gold) · 100% · 1~2개
+• 가죽 (Leather) · 50% · 1~2개
+• 하반열매 (Haban Berry) · 10% · 1개"
+749,액스라이즈 | (Haxorus),generic,Haxorus,"• 금 원석 (Raw Gold) · 100% · 2~4개
+• 하반열매 (Haban Berry) · 50% · 1~2개
+• 드래곤주얼 (Dragon Gem) · 30% · 1개
+• 왕의징표석 (King's Rock) · 10% · 1개"
+750,코고미 | (Cubchoo),generic,Cubchoo,"• 얼음 (Ice) · 100% · 1~2개
+• 익히지 않은 대구 (Raw Cod) · 50% · 1~2개"
+751,툰베어 | (Beartic),generic,Beartic,"• 얼음 (Ice) · 100% · 2~4개
+• 익히지 않은 대구 (Raw Cod) · 50% · 1~3개
+• 가죽 (Leather) · 30% · 1~3개
+• 선제공격손톱 (Quick Claw) · 10% · 1개"
+752,프리지오 | (Cryogonal),generic,Cryogonal,"• 꽁꽁 언 얼음 (Packed Ice) · 100% · 1~4개
+• 푸른얼음 (Blue Ice) · 50% · 1~3개
+• 얼음주얼 (Ice Gem) · 30% · 1개
+• 녹지않는얼음 (Never-Melt Ice) · 10% · 1개"
+753,쪼마리 | (Shelmet),generic,Shelmet,"• 철 조각 (Iron Nugget) · 100% · 1~2개
+• 거미 눈 (Spider Eye) · 50% · 1개"
+754,어지리더 | (Accelgor),generic,Accelgor,"• 실 (String) · 100% · 1~3개
+• 발효된 거미 눈 (Fermented Spider Eye) · 50% · 1~3개
+• 벌레주얼 (Bug Gem) · 10% · 1개
+• 속임수주사위 (Loaded Dice) · 30% · 1개"
+755,메더 | (Stunfisk),base_form,Stunfisk form:base,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~3개
+• 진흙 (Mud) · 50% · 1~2개
+• 발광석 가루 (Glowstone Dust) · 30% · 1~2개"
+756,메더 | (Stunfisk) | 가라르,exact_form,Stunfisk form:galarian,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~3개
+• 진흙 (Mud) · 50% · 1~2개
+• 철 원석 (Raw Iron) · 30% · 1~2개"
+757,비조푸 | (Mienfoo),generic,Mienfoo,"• 가죽 (Leather) · 100% · 1~2개
+• 벽돌 (Brick) · 50% · 1개"
+758,비조도 | (Mienshao),generic,Mienshao,"• 가죽 (Leather) · 100% · 2~3개
+• 벽돌 (Brick) · 50% · 1~2개
+• 기합의띠 (Focus Sash) · 10% · 1개"
+759,크리만 | (Druddigon),generic,Druddigon,"• 가죽 (Leather) · 100% · 2~4개
+• 금 원석 (Raw Gold) · 50% · 1~2개
+• 네더라이트 파편 (Netherite Scrap) · 30% · 1~2개
+• 용의비늘 (Dragon Scale) · 10% · 1개"
+760,골비람 | (Golett),generic,Golett,"• 가스트 눈물 (Ghast Tear) · 100% · 1~2개
+• 영혼 흙 (Soul Soil) · 50% · 1~2개
+• 만세 도자기 조각 (Arms Up Pottery Sherd) · 10% · 1개
+• 궁수 도자기 조각 (Archer Pottery Sherd) · 10% · 1개
+• 해골 도자기 조각 (Skull Pottery Sherd) · 10% · 1개
+• 위험 도자기 조각 (Danger Pottery Sherd) · 10% · 1개
+• 다발 도자기 조각 (Sheaf Pottery Sherd) · 10% · 1개"
+761,골루그 | (Golurk),generic,Golurk,"• 가스트 눈물 (Ghast Tear) · 100% · 2~4개
+• 영혼 흙 (Soul Soil) · 50% · 1~4개
+• 고운모래 (Soft Sand) · 30% · 1개
+• 칼날 도자기 조각 (Blade Pottery Sherd) · 10% · 1개
+• 울음 도자기 조각 (Howl Pottery Sherd) · 10% · 1개
+• 보금자리 도자기 조각 (Shelter Pottery Sherd) · 10% · 1개
+• 낚시꾼 도자기 조각 (Angler Pottery Sherd) · 10% · 1개
+• 풍요 도자기 조각 (Plenty Pottery Sherd) · 10% · 1개"
+762,자망칼 | (Pawniard),generic,Pawniard,"• 철 원석 (Raw Iron) · 100% · 1~2개
+• 알루미늄 주괴 (Aluminum Ingot) · 50% · 1~2개"
+763,절각참 | (Bisharp),generic,Bisharp,"• 철 원석 (Raw Iron) · 100% · 2~4개
+• 알루미늄 주괴 (Aluminum Ingot) · 50% · 1~3개
+• 금속코트 (Metal Coat) · 10% · 1개"
+764,버프론 | (Bouffalant),generic,Bouffalant,"• 익히지 않은 소고기 (Raw Beef) · 100% · 2~4개
+• 가죽 (Leather) · 50% · 1~3개
+• 실크스카프 (Silk Scarf) · 10% · 1개"
+765,수리둥보 | (Rufflet),generic,Rufflet,"• 깃털 (Feather) · 100% · 1~3개
+• 익히지 않은 닭고기 (Raw Chicken) · 50% · 1개"
+766,워글 | (Braviary),base_form,Braviary form:base,"• 깃털 (Feather) · 100% · 2~4개
+• 익히지 않은 닭고기 (Raw Chicken) · 50% · 1~3개
+• 예리한부리 (Sharp Beak) · 30% · 1개
+• 근력날개 (Muscle Feather) · 10% · 1개"
+767,워글 | (Braviary) | 히스이,exact_form,Braviary form:hisuian,"• 깃털 (Feather) · 100% · 2~4개
+• 익히지 않은 닭고기 (Raw Chicken) · 50% · 1~3개
+• 예리한부리 (Sharp Beak) · 30% · 1개
+• 지력날개 (Genius Feather) · 10% · 1개"
+768,벌차이 | (Vullaby),generic,Vullaby,"• 깃털 (Feather) · 100% · 1~3개
+• 뼈다귀 (Bone) · 50% · 1개"
+769,버랜지나 | (Mandibuzz),generic,Mandibuzz,"• 깃털 (Feather) · 100% · 2~4개
+• 뼈다귀 (Bone) · 50% · 1~3개
+• 예리한부리 (Sharp Beak) · 30% · 1개
+• 저항력날개 (Resist Feather) · 10% · 1개"
+770,앤티골 | (Heatmor),generic,Heatmor,"• 블레이즈 가루 (Blaze Powder) · 100% · 1~3개
+• 블레이즈 막대기 (Blaze Rod) · 50% · 1~2개
+• 화염구슬 (Flame Orb) · 10% · 1개"
+771,아이앤트 | (Durant),generic,Durant,"• 거미 눈 (Spider Eye) · 100% · 1~3개
+• 철 원석 (Raw Iron) · 50% · 1~2개
+• 맹독구슬 (Toxic Orb) · 10% · 1개"
+772,모노두 | (Deino),generic,Deino,"• 현무암 (Basalt) · 100% · 1~2개
+• 가죽 (Leather) · 50% · 1개"
+773,디헤드 | (Zweilous),generic,Zweilous,"• 현무암 (Basalt) · 100% · 1~3개
+• 가죽 (Leather) · 50% · 1~2개
+• 금 원석 (Raw Gold) · 10% · 1개"
+774,삼삼드래 | (Hydreigon),generic,Hydreigon,"• 현무암 (Basalt) · 100% · 2~4개
+• 가죽 (Leather) · 50% · 1~3개
+• 금 원석 (Raw Gold) · 30% · 1~3개
+• 용의이빨 (Dragon Fang) · 10% · 1개"
+775,활화르바 | (Larvesta),generic,Larvesta,"• 실 (String) · 100% · 1~3개
+• 블레이즈 가루 (Blaze Powder) · 50% · 1~2개"
+776,불카모스 | (Volcarona),generic,Volcarona,"• 실 (String) · 100% · 2~4개
+• 거미 눈 (Spider Eye) · 50% · 1~3개
+• 불꽃주얼 (Fire Gem) · 30% · 1개
+• 화염구슬 (Flame Orb) · 10% · 1개"
+777,코바르온 | (Cobalion) | 전설,generic,Cobalion,"• 철 검 (Iron Sword) · 100% · 1개
+• 철 원석 (Raw Iron) · 50% · 1~4개
+• 강철주얼 (Steel Gem) · 10% · 1개"
+778,테라키온 | (Terrakion) | 전설,generic,Terrakion,"• 돌 검 (Stone Sword) · 100% · 1개
+• 화강암 (Granite) · 50% · 1~4개
+• 바위주얼 (Rock Gem) · 10% · 1개"
+779,비리디온 | (Virizion) | 전설,generic,Virizion,"• 나무 검 (Wooden Sword) · 100% · 1개
+• 참나무 원목 (Oak Log) · 50% · 1~4개
+• 풀주얼 (Grass Gem) · 10% · 1개"
+780,토네로스 | (Tornadus) | 전설 · Incarnate,cosmetic_form_inherits_generic,Tornadus,"• 초록색 테라코타 (Green Terracotta) · 100% · 1~3개
+• 브리즈 막대기 (Breeze Rod) · 50% · 1개
+• 깃털 (Feather) · 50% · 1~3개
+• 비행주얼 (Flying Gem) · 10% · 1개"
+781,토네로스 | (Tornadus) | 전설 · Therian,cosmetic_form_inherits_generic,Tornadus,"• 초록색 테라코타 (Green Terracotta) · 100% · 1~3개
+• 브리즈 막대기 (Breeze Rod) · 50% · 1개
+• 깃털 (Feather) · 50% · 1~3개
+• 비행주얼 (Flying Gem) · 10% · 1개"
+782,볼트로스 | (Thundurus) | 전설 · Incarnate,cosmetic_form_inherits_generic,Thundurus,"• 하늘색 테라코타 (Light Blue Terracotta) · 100% · 1~3개
+• 브리즈 막대기 (Breeze Rod) · 50% · 1개
+• 발광석 가루 (Glowstone Dust) · 50% · 1~3개
+• 전기주얼 (Electric Gem) · 10% · 1개"
+783,볼트로스 | (Thundurus) | 전설 · Therian,cosmetic_form_inherits_generic,Thundurus,"• 하늘색 테라코타 (Light Blue Terracotta) · 100% · 1~3개
+• 브리즈 막대기 (Breeze Rod) · 50% · 1개
+• 발광석 가루 (Glowstone Dust) · 50% · 1~3개
+• 전기주얼 (Electric Gem) · 10% · 1개"
+784,레시라무 | (Reshiram) | 전설,generic,Reshiram,"• 마그마 블록 (Magma Block) · 100% · 2~3개
+• 화염구슬 (Flame Orb) · 50% · 1개
+• 불꽃주얼 (Fire Gem) · 30% · 1~2개
+• 드래곤주얼 (Dragon Gem) · 10% · 1개"
+785,제크로무 | (Zekrom) | 전설,generic,Zekrom,"• 발광석 (Glowstone) · 100% · 2~3개
+• 생명의구슬 (Life Orb) · 50% · 1개
+• 전기주얼 (Electric Gem) · 30% · 1~2개
+• 드래곤주얼 (Dragon Gem) · 10% · 1개"
+786,랜드로스 | (Landorus) | 전설 · Incarnate,cosmetic_form_inherits_generic,Landorus,"• 주황색 테라코타 (Orange Terracotta) · 100% · 1~3개
+• 브리즈 막대기 (Breeze Rod) · 50% · 1개
+• 붉은 사암 (Red Sandstone) · 50% · 1~3개
+• 땅주얼 (Ground Gem) · 10% · 1개"
+787,랜드로스 | (Landorus) | 전설 · Therian,cosmetic_form_inherits_generic,Landorus,"• 주황색 테라코타 (Orange Terracotta) · 100% · 1~3개
+• 브리즈 막대기 (Breeze Rod) · 50% · 1개
+• 붉은 사암 (Red Sandstone) · 50% · 1~3개
+• 땅주얼 (Ground Gem) · 10% · 1개"
+788,큐레무 | (Kyurem) | 전설,generic,Kyurem,"• 푸른얼음 (Blue Ice) · 100% · 2~3개
+• 녹지않는얼음 (Never-Melt Ice) · 50% · 1개
+• 얼음주얼 (Ice Gem) · 30% · 1~2개
+• 드래곤주얼 (Dragon Gem) · 10% · 1개"
+789,큐레무 | (Kyurem) | 전설 · Black,cosmetic_form_inherits_generic,Kyurem,"• 푸른얼음 (Blue Ice) · 100% · 2~3개
+• 녹지않는얼음 (Never-Melt Ice) · 50% · 1개
+• 얼음주얼 (Ice Gem) · 30% · 1~2개
+• 드래곤주얼 (Dragon Gem) · 10% · 1개"
+790,큐레무 | (Kyurem) | 전설 · White,cosmetic_form_inherits_generic,Kyurem,"• 푸른얼음 (Blue Ice) · 100% · 2~3개
+• 녹지않는얼음 (Never-Melt Ice) · 50% · 1개
+• 얼음주얼 (Ice Gem) · 30% · 1~2개
+• 드래곤주얼 (Dragon Gem) · 10% · 1개"
+791,케르디오 | (Keldeo) | 환상,generic,Keldeo,"• 다이아몬드 검 (Diamond Sword) · 100% · 1개
+• 짙은 프리즈머린 (Dark Prismarine) · 50% · 1~4개
+• 물주얼 (Water Gem) · 10% · 1개"
+792,케르디오 | (Keldeo) | 환상 · Resolute,cosmetic_form_inherits_generic,Keldeo,"• 다이아몬드 검 (Diamond Sword) · 100% · 1개
+• 짙은 프리즈머린 (Dark Prismarine) · 50% · 1~4개
+• 물주얼 (Water Gem) · 10% · 1개"
+793,메로엣타 | (Meloetta) | 환상 · Aria,cosmetic_form_inherits_generic,Meloetta,"• 위더 장미 (Wither Rose) · 100% · 2~3개
+• 소리 블록 (Note Block) · 50% · 1~2개
+• 에스퍼주얼 (Psychic Gem) · 10% · 1개"
+794,게노세크트 | (Genesect) | 환상,generic,Genesect,"• 거미 눈 (Spider Eye) · 100% · 3~5개
+• 철 원석 (Raw Iron) · 50% · 1~3개
+• 자수정 조각 (Amethyst Shard) · 30% · 1~2개
+• 루비 (Ruby) · 10% · 1~2개"
+795,게노세크트 | (Genesect) | 환상 · Burn,cosmetic_form_inherits_generic,Genesect,"• 거미 눈 (Spider Eye) · 100% · 3~5개
+• 철 원석 (Raw Iron) · 50% · 1~3개
+• 자수정 조각 (Amethyst Shard) · 30% · 1~2개
+• 루비 (Ruby) · 10% · 1~2개"
+796,게노세크트 | (Genesect) | 환상 · Chill,cosmetic_form_inherits_generic,Genesect,"• 거미 눈 (Spider Eye) · 100% · 3~5개
+• 철 원석 (Raw Iron) · 50% · 1~3개
+• 자수정 조각 (Amethyst Shard) · 30% · 1~2개
+• 루비 (Ruby) · 10% · 1~2개"
+797,게노세크트 | (Genesect) | 환상 · Douse,cosmetic_form_inherits_generic,Genesect,"• 거미 눈 (Spider Eye) · 100% · 3~5개
+• 철 원석 (Raw Iron) · 50% · 1~3개
+• 자수정 조각 (Amethyst Shard) · 30% · 1~2개
+• 루비 (Ruby) · 10% · 1~2개"
+798,게노세크트 | (Genesect) | 환상 · Shock,cosmetic_form_inherits_generic,Genesect,"• 거미 눈 (Spider Eye) · 100% · 3~5개
+• 철 원석 (Raw Iron) · 50% · 1~3개
+• 자수정 조각 (Amethyst Shard) · 30% · 1~2개
+• 루비 (Ruby) · 10% · 1~2개"
+799,도치마론 | (Chespin) | 스타팅,generic,Chespin,"• 가문비나무 잎 (Spruce Leaves) · 100% · 1~2개
+• 시마열매 (Kelpsy Berry) · 10% · 1개"
+800,도치보구 | (Quilladin),generic,Quilladin,"• 가문비나무 잎 (Spruce Leaves) · 100% · 1~3개
+• 호박씨 (Pumpkin Seeds) · 50% · 1~2개
+• 풀주얼 (Grass Gem) · 10% · 1개"
+801,브리가론 | (Chesnaught),generic,Chesnaught,"• 가문비나무 잎 (Spruce Leaves) · 100% · 2~4개
+• 호박씨 (Pumpkin Seeds) · 50% · 1~2개
+• 시마열매 (Kelpsy Berry) · 30% · 1~2개
+• 구애머리띠 (Choice Band) · 10% · 1개"
+802,푸호꼬 | (Fennekin) | 스타팅,generic,Fennekin,"• 블레이즈 가루 (Blaze Powder) · 100% · 1~2개
+• 로매열매 (Hondew Berry) · 10% · 1개"
+803,테르나 | (Braixen),generic,Braixen,"• 블레이즈 가루 (Blaze Powder) · 100% · 1~3개
+• 막대기 (Stick) · 50% · 1~2개
+• 불꽃주얼 (Fire Gem) · 10% · 1개"
+804,마폭시 | (Delphox),generic,Delphox,"• 블레이즈 가루 (Blaze Powder) · 100% · 2~4개
+• 막대기 (Stick) · 50% · 1~2개
+• 로매열매 (Hondew Berry) · 30% · 1~2개
+• 구애안경 (Choice Specs) · 10% · 1개"
+805,개구마르 | (Froakie) | 스타팅,generic,Froakie,"• 수련잎 (Lily Pad) · 100% · 1~2개
+• 토망열매 (Tamato Berry) · 10% · 1개"
+806,개굴반장 | (Frogadier),generic,Frogadier,"• 수련잎 (Lily Pad) · 100% · 1~3개
+• 슬라임볼 (Slimeball) · 50% · 1~2개
+• 물주얼 (Water Gem) · 10% · 1개
+• 속임수주사위 (Loaded Dice) · 5% · 1개"
+807,개굴닌자 | (Greninja),generic,Greninja,"• 수련잎 (Lily Pad) · 100% · 2~4개
+• 슬라임볼 (Slimeball) · 50% · 1~2개
+• 토망열매 (Tamato Berry) · 30% · 1~2개
+• 구애스카프 (Choice Scarf) · 10% · 1개
+• 속임수주사위 (Loaded Dice) · 30% · 1개"
+808,개굴닌자 | (Greninja) | Battle Bond,cosmetic_form_inherits_generic,Greninja,"• 수련잎 (Lily Pad) · 100% · 2~4개
+• 슬라임볼 (Slimeball) · 50% · 1~2개
+• 토망열매 (Tamato Berry) · 30% · 1~2개
+• 구애스카프 (Choice Scarf) · 10% · 1개
+• 속임수주사위 (Loaded Dice) · 30% · 1개"
+809,파르빗 | (Bunnelby),generic,Bunnelby,"• 점토 덩이 (Clay Ball) · 100% · 1~3개
+• 크리스탈 (Crystal) · 50% · 1개"
+810,파르토 | (Diggersby),generic,Diggersby,"• 점토 (Clay) · 100% · 2~4개
+• 크리스탈 (Crystal) · 50% · 1~2개
+• 땅주얼 (Ground Gem) · 10% · 1개"
+811,화살꼬빈 | (Fletchling),generic,Fletchling,"• 깃털 (Feather) · 100% · 1~2개
+• 익히지 않은 닭고기 (Raw Chicken) · 50% · 1개"
+812,불화살빈 | (Fletchinder),generic,Fletchinder,"• 깃털 (Feather) · 100% · 1~3개
+• 익히지 않은 닭고기 (Raw Chicken) · 50% · 1~2개
+• 블레이즈 가루 (Blaze Powder) · 30% · 1~2개"
+813,파이어로 | (Talonflame),generic,Talonflame,"• 깃털 (Feather) · 100% · 2~4개
+• 익히지 않은 닭고기 (Raw Chicken) · 50% · 1~3개
+• 블레이즈 가루 (Blaze Powder) · 30% · 1~3개
+• 순발력날개 (Swift Feather) · 10% · 1개"
+814,분이벌레 | (Scatterbug),generic,Scatterbug,"• 실 (String) · 100% · 1~2개
+• 거미 눈 (Spider Eye) · 50% · 1개"
+815,분떠도리 | (Spewpa),generic,Spewpa,"• 깃털 (Feather) · 100% · 1~3개
+• 익히지 않은 닭고기 (Raw Chicken) · 50% · 1~2개
+• 하얀색 양털 (White Wool) · 30% · 1개"
+816,비비용 | (Vivillon),generic,Vivillon,"• 깃털 (Feather) · 100% · 2~4개
+• 하얀색 양털 (White Wool) · 50% · 1~2개
+• 은빛가루 (Silver Powder) · 10% · 1개"
+817,레오꼬 | (Litleo),generic,Litleo,"• 가죽 (Leather) · 100% · 1~2개
+• 뼈다귀 (Bone) · 50% · 1개
+• 블레이즈 가루 (Blaze Powder) · 30% · 1개"
+818,화염레오 | (Pyroar),generic,Pyroar,"• 가죽 (Leather) · 100% · 1~3개
+• 뼈다귀 (Bone) · 50% · 1~2개
+• 블레이즈 가루 (Blaze Powder) · 30% · 1~2개
+• 예리한이빨 (Razor Fang) · 10% · 1개"
+819,플라베베 | (Flabebe),all_standard_color_palettes,Flabebe palette:red | Flabebe palette:yellow | Flabebe palette:orange | Flabebe palette:blue | Flabebe palette:white,"【빨강 (red)】
+• 양귀비 (Poppy) · 100% · 1~2개
+• 뼛가루 (Bone Meal) · 50% · 1개
+• 으름열매 (Kebia Berry) · 10% · 1개
+
+【노랑 (yellow)】
+• 민들레 (Dandelion) · 100% · 1~2개
+• 뼛가루 (Bone Meal) · 50% · 1개
+• 으름열매 (Kebia Berry) · 10% · 1개
+
+【주황 (orange)】
+• 주황색 튤립 (Orange Tulip) · 100% · 1~2개
+• 뼛가루 (Bone Meal) · 50% · 1개
+• 으름열매 (Kebia Berry) · 10% · 1개
+
+【파랑 (blue)】
+• 수레국화 (Cornflower) · 100% · 1~2개
+• 뼛가루 (Bone Meal) · 50% · 1개
+• 으름열매 (Kebia Berry) · 10% · 1개
+
+【하양 (white)】
+• 데이지 (Oxeye Daisy) · 100% · 1~2개
+• 뼛가루 (Bone Meal) · 50% · 1개
+• 으름열매 (Kebia Berry) · 10% · 1개"
+820,플라엣테 | (Floette),all_standard_color_palettes,Floette palette:red | Floette palette:yellow | Floette palette:orange | Floette palette:blue | Floette palette:white,"【빨강 (red)】
+• 양귀비 (Poppy) · 100% · 1~3개
+• 뼛가루 (Bone Meal) · 50% · 1~2개
+• 으름열매 (Kebia Berry) · 10% · 1개
+
+【노랑 (yellow)】
+• 민들레 (Dandelion) · 100% · 1~3개
+• 뼛가루 (Bone Meal) · 50% · 1~2개
+• 으름열매 (Kebia Berry) · 10% · 1개
+
+【주황 (orange)】
+• 주황색 튤립 (Orange Tulip) · 100% · 1~3개
+• 뼛가루 (Bone Meal) · 50% · 1~2개
+• 으름열매 (Kebia Berry) · 10% · 1개
+
+【파랑 (blue)】
+• 수레국화 (Cornflower) · 100% · 1~3개
+• 뼛가루 (Bone Meal) · 50% · 1~2개
+• 으름열매 (Kebia Berry) · 10% · 1개
+
+【하양 (white)】
+• 데이지 (Oxeye Daisy) · 100% · 1~3개
+• 뼛가루 (Bone Meal) · 50% · 1~2개
+• 으름열매 (Kebia Berry) · 10% · 1개"
+821,플라엣테 | (Floette) | Az,exact_form,Floette form:az,"• 위더 장미 (Wither Rose) · 100% · 1~3개
+• 뼛가루 (Bone Meal) · 50% · 1~2개
+• 으름열매 (Kebia Berry) · 10% · 1개"
+822,플라제스 | (Florges),all_standard_color_palettes,Florges palette:red | Florges palette:yellow | Florges palette:orange | Florges palette:blue | Florges palette:white,"【빨강 (red)】
+• 양귀비 (Poppy) · 100% · 2~4개
+• 뼛가루 (Bone Meal) · 50% · 1~3개
+• 으름열매 (Kebia Berry) · 30% · 1~2개
+• 꽃향로 (Rose Incense) · 10% · 1개
+
+【노랑 (yellow)】
+• 민들레 (Dandelion) · 100% · 2~4개
+• 뼛가루 (Bone Meal) · 50% · 1~3개
+• 으름열매 (Kebia Berry) · 30% · 1~2개
+• 꽃향로 (Rose Incense) · 10% · 1개
+
+【주황 (orange)】
+• 주황색 튤립 (Orange Tulip) · 100% · 2~4개
+• 뼛가루 (Bone Meal) · 50% · 1~3개
+• 으름열매 (Kebia Berry) · 30% · 1~2개
+• 꽃향로 (Rose Incense) · 10% · 1개
+
+【파랑 (blue)】
+• 수레국화 (Cornflower) · 100% · 2~4개
+• 뼛가루 (Bone Meal) · 50% · 1~3개
+• 으름열매 (Kebia Berry) · 30% · 1~2개
+• 꽃향로 (Rose Incense) · 10% · 1개
+
+【하양 (white)】
+• 데이지 (Oxeye Daisy) · 100% · 2~4개
+• 뼛가루 (Bone Meal) · 50% · 1~3개
+• 으름열매 (Kebia Berry) · 30% · 1~2개
+• 꽃향로 (Rose Incense) · 10% · 1개"
+823,메이클 | (Skiddo),generic,Skiddo,"• 익히지 않은 양고기 (Raw Mutton) · 100% · 1~2개
+• 짧은 잔디 (Short Grass) · 50% · 1~2개
+• 염소 뿔 (Goat Horn) · 10% · 1개"
+824,고고트 | (Gogoat),generic,Gogoat,"• 익히지 않은 양고기 (Raw Mutton) · 100% · 2~3개
+• 짧은 잔디 (Short Grass) · 50% · 1~3개
+• 염소 뿔 (Goat Horn) · 30% · 1~2개
+• 리체열매 (Tanga Berry) · 10% · 1개"
+825,판짱 | (Pancham),generic,Pancham,"• 대나무 (Bamboo) · 100% · 1~2개
+• 정글나무 잎 (Jungle Leaves) · 50% · 1개"
+826,부란다 | (Pangoro),generic,Pangoro,"• 대나무 (Bamboo) · 100% · 1~3개
+• 정글나무 잎 (Jungle Leaves) · 50% · 1~2개
+• 악주얼 (Dark Gem) · 10% · 1개"
+827,트리미앙 | (Furfrou) | Natural,cosmetic_form_inherits_generic,Furfrou,"• 하얀색 양털 (White Wool) · 100% · 1~2개
+• 뼈다귀 (Bone) · 50% · 1~2개
+• 가위 (Shears) · 10% · 1개"
+828,트리미앙 | (Furfrou) | Dandy,cosmetic_form_inherits_generic,Furfrou,"• 하얀색 양털 (White Wool) · 100% · 1~2개
+• 뼈다귀 (Bone) · 50% · 1~2개
+• 가위 (Shears) · 10% · 1개"
+829,트리미앙 | (Furfrou) | Debutante,cosmetic_form_inherits_generic,Furfrou,"• 하얀색 양털 (White Wool) · 100% · 1~2개
+• 뼈다귀 (Bone) · 50% · 1~2개
+• 가위 (Shears) · 10% · 1개"
+830,트리미앙 | (Furfrou) | Heart,cosmetic_form_inherits_generic,Furfrou,"• 하얀색 양털 (White Wool) · 100% · 1~2개
+• 뼈다귀 (Bone) · 50% · 1~2개
+• 가위 (Shears) · 10% · 1개"
+831,트리미앙 | (Furfrou) | Matron,cosmetic_form_inherits_generic,Furfrou,"• 하얀색 양털 (White Wool) · 100% · 1~2개
+• 뼈다귀 (Bone) · 50% · 1~2개
+• 가위 (Shears) · 10% · 1개"
+832,트리미앙 | (Furfrou) | Star,cosmetic_form_inherits_generic,Furfrou,"• 하얀색 양털 (White Wool) · 100% · 1~2개
+• 뼈다귀 (Bone) · 50% · 1~2개
+• 가위 (Shears) · 10% · 1개"
+833,냐스퍼 | (Espurr),generic,Espurr,"• 엔더 진주 (Ender Pearl) · 100% · 1~2개
+• 실 (String) · 50% · 1개
+• 마코열매 (Colbur Berry) · 10% · 1개"
+834,냐오닉스 | (Meowstic),generic,Meowstic,"• 엔더 진주 (Ender Pearl) · 100% · 1~3개
+• 실 (String) · 50% · 1~2개
+• 에나비꼬리 (Fluffy Tail) · 30% · 1개
+• 에스퍼주얼 (Psychic Gem) · 10% · 1개"
+835,단칼빙 | (Honedge),generic,Honedge,"• 철 원석 (Raw Iron) · 100% · 1~2개
+• 가스트 눈물 (Ghast Tear) · 50% · 1개
+• 알루미늄 주괴 (Aluminum Ingot) · 10% · 1개"
+836,쌍검킬 | (Doublade),generic,Doublade,"• 철 원석 (Raw Iron) · 100% · 1~3개
+• 가스트 눈물 (Ghast Tear) · 50% · 1~2개
+• 알루미늄 주괴 (Aluminum Ingot) · 30% · 1~2개
+• 은 주괴 (Silver Ingot) · 10% · 1~2개"
+837,킬가르도 | (Aegislash) | Shield,cosmetic_form_inherits_generic,Aegislash,"• 철 원석 (Raw Iron) · 100% · 2~4개
+• 가스트 눈물 (Ghast Tear) · 50% · 1~3개
+• 백금 주괴 (Platinum Ingot) · 30% · 1~3개
+• 저주의부적 (Spell Tag) · 10% · 1개"
+838,슈쁘 | (Spritzee),generic,Spritzee,"• 설탕 (Sugar) · 100% · 1~2개
+• 으름열매 (Kebia Berry) · 50% · 1개"
+839,프레프티르 | (Aromatisse),generic,Aromatisse,"• 타버린 향로 (Incense Burner) · 100% · 1~2개
+• 으름열매 (Kebia Berry) · 50% · 1~2개
+• 향기주머니 (Sachet) · 10% · 1개"
+840,나룸퍼프 | (Swirlix),generic,Swirlix,"• 설탕 (Sugar) · 100% · 1~2개
+• 자뭉열매 (Sitrus Berry) · 50% · 1개"
+841,나루림 | (Slurpuff),generic,Slurpuff,"• 케이크 (Cake) · 100% · 1~2개
+• 자뭉열매 (Sitrus Berry) · 50% · 1~2개
+• 휘핑팝 (Whipped Dream) · 10% · 1개"
+842,오케이징 | (Inkay),generic,Inkay,"• 발광 먹물 주머니 (Glow Ink Sac) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개"
+843,칼라마네로 | (Malamar),generic,Malamar,"• 발광 먹물 주머니 (Glow Ink Sac) · 100% · 1~3개
+• 엔더 진주 (Ender Pearl) · 50% · 1~3개
+• 악주얼 (Dark Gem) · 10% · 1개"
+844,거북손손 | (Binacle),generic,Binacle,"• 조약돌 (Cobblestone) · 100% · 1~2개
+• 여울소금 (Shoal Salt) · 50% · 1개"
+845,거북손데스 | (Barbaracle),generic,Barbaracle,"• 조약돌 (Cobblestone) · 100% · 2~3개
+• 여울소금 (Shoal Salt) · 50% · 1~2개
+• 안산암 (Andesite) · 30% · 1~2개
+• 딱딱한돌 (Hard Stone) · 10% · 1개"
+846,수레기 | (Skrelp),generic,Skrelp,"• 켈프 (Kelp) · 100% · 1~2개
+• 불 산호 (Fire Coral) · 50% · 1개"
+847,드래캄 | (Dragalge),generic,Dragalge,"• 켈프 (Kelp) · 100% · 2~4개
+• 불 산호 (Fire Coral) · 50% · 1~2개
+• 독주얼 (Poison Gem) · 30% · 1개
+• 용의비늘 (Dragon Scale) · 10% · 1개"
+848,완철포 | (Clauncher),generic,Clauncher,"• 해초 (Seagrass) · 100% · 1~2개
+• 켈프 (Kelp) · 50% · 1개"
+849,블로스터 | (Clawitzer),generic,Clawitzer,"• 해초 (Seagrass) · 100% · 2~4개
+• 켈프 (Kelp) · 50% · 1~2개
+• 셜커 껍데기 (Shulker Shell) · 30% · 1~2개
+• 물주얼 (Water Gem) · 10% · 1개"
+850,목도리키텔 | (Helioptile),generic,Helioptile,"• 모래 (Sand) · 100% · 1~2개
+• 발광석 가루 (Glowstone Dust) · 50% · 1개
+• 천둥의 돌 조각 (Thunder Stone Shard) · 10% · 1개"
+851,일레도리자드 | (Heliolisk),generic,Heliolisk,"• 모래 (Sand) · 100% · 2~3개
+• 발광석 가루 (Glowstone Dust) · 50% · 1~3개
+• 천둥의 돌 조각 (Thunder Stone Shard) · 10% · 1~2개"
+852,티고라스 | (Tyrunt),generic,Tyrunt,"• 돌 (Stone) · 100% · 1~2개
+• 화강암 (Granite) · 50% · 1개"
+853,견고라스 | (Tyrantrum),generic,Tyrantrum,"• 돌 (Stone) · 100% · 2~4개
+• 화강암 (Granite) · 50% · 1~3개
+• 드래곤주얼 (Dragon Gem) · 10% · 1개"
+854,아마루스 | (Amaura),generic,Amaura,"• 돌 (Stone) · 100% · 1~2개
+• 푸른얼음 (Blue Ice) · 50% · 1개"
+855,아마루르가 | (Aurorus),generic,Aurorus,"• 돌 (Stone) · 100% · 2~4개
+• 푸른얼음 (Blue Ice) · 50% · 1~3개
+• 얼음주얼 (Ice Gem) · 10% · 1개"
+856,님피아 | (Sylveon),generic,Sylveon,"• 설탕 (Sugar) · 100% · 1~2개
+• 페어리주얼 (Fairy Gem) · 50% · 1개
+• 빛의돌 조각 (Shiny Stone Shard) · 30% · 1~2개
+• 빛의돌 (Shiny Stone) · 10% · 1개"
+857,루차불 | (Hawlucha),generic,Hawlucha,"• 깃털 (Feather) · 100% · 1~3개
+• 달걀 (Egg) · 50% · 1~2개
+• 순발력날개 (Swift Feather) · 30% · 1~2개
+• 힘의머리띠 (Muscle Band) · 10% · 1개"
+858,데덴네 | (Dedenne),generic,Dedenne,"• 레드스톤 가루 (Redstone Dust) · 100% · 2~3개
+• 발광석 가루 (Glowstone Dust) · 50% · 1~2개"
+859,멜리시 | (Carbink),generic,Carbink,"• 크리스탈 (Crystal) · 100% · 1~3개
+• 안산암 (Andesite) · 50% · 1~2개
+• 자수정 조각 (Amethyst Shard) · 10% · 1개"
+860,미끄메라 | (Goomy),generic,Goomy,"• 슬라임볼 (Slimeball) · 100% · 1~2개
+• 참나무 잎 (Oak Leaves) · 50% · 1개
+• 로셀열매 (Roseli Berry) · 10% · 1개"
+861,미끄네일 | (Sliggoo),base_form,Sliggoo form:base,"• 슬라임볼 (Slimeball) · 100% · 1~3개
+• 참나무 잎 (Oak Leaves) · 50% · 1~2개
+• 로셀열매 (Roseli Berry) · 10% · 1개"
+862,미끄네일 | (Sliggoo) | 히스이,exact_form,Sliggoo form:hisuian,"• 슬라임볼 (Slimeball) · 100% · 1~3개
+• 은 주괴 (Silver Ingot) · 50% · 1~2개
+• 로셀열매 (Roseli Berry) · 10% · 1개"
+863,미끄래곤 | (Goodra),base_form,Goodra form:base,"• 슬라임볼 (Slimeball) · 100% · 2~4개
+• 참나무 잎 (Oak Leaves) · 50% · 1~3개
+• 로셀열매 (Roseli Berry) · 30% · 1~3개
+• 드래곤주얼 (Dragon Gem) · 10% · 1개"
+864,미끄래곤 | (Goodra) | 히스이,exact_form,Goodra form:hisuian,"• 슬라임볼 (Slimeball) · 100% · 2~4개
+• 은 주괴 (Silver Ingot) · 50% · 1~3개
+• 로셀열매 (Roseli Berry) · 30% · 1~3개
+• 드래곤주얼 (Dragon Gem) · 10% · 1개"
+865,클레피 | (Klefki),generic,Klefki,"• 알루미늄 주괴 (Aluminum Ingot) · 100% · 1~3개
+• 은 주괴 (Silver Ingot) · 50% · 1~2개
+• 페어리주얼 (Fairy Gem) · 30% · 1개
+• 불길한 시련 열쇠 (Ominous Trial Key) · 10% · 1개"
+866,나목령 | (Phantump),generic,Phantump,"• 막대기 (Stick) · 100% · 1~2개
+• 짙은 참나무 원목 (Dark Oak Log) · 50% · 1개
+• 진홍빛 뿌리 (Crimson Roots) · 10% · 1개"
+867,대로트 | (Trevenant),generic,Trevenant,"• 막대기 (Stick) · 100% · 2~3개
+• 짙은 참나무 원목 (Dark Oak Log) · 50% · 1~2개
+• 진홍빛 뿌리 (Crimson Roots) · 30% · 1~2개
+• 큰뿌리 (Big Root) · 10% · 1개"
+868,호바귀 | (Pumpkaboo),generic,Pumpkaboo,"• 호박씨 (Pumpkin Seeds) · 100% · 1~2개
+• 호박 (Pumpkin) · 50% · 1개
+• 조각된 호박 (Carved Pumpkin) · 10% · 1개"
+869,펌킨인 | (Gourgeist),generic,Gourgeist,"• 호박씨 (Pumpkin Seeds) · 100% · 2~3개
+• 호박 (Pumpkin) · 50% · 1~2개
+• 잭오랜턴 (Jack o'Lantern) · 30% · 1~2개
+• 큰뿌리 (Big Root) · 10% · 1개"
+870,꽁어름 | (Bergmite),generic,Bergmite,"• 눈덩이 (Snowball) · 100% · 1~2개
+• 얼음 (Ice) · 50% · 1~2개
+• 푸른얼음 (Blue Ice) · 10% · 1개"
+871,크레베이스 | (Avalugg),base_form,Avalugg form:base,"• 꽁꽁 언 얼음 (Packed Ice) · 100% · 2~4개
+• 푸른얼음 (Blue Ice) · 50% · 1~3개
+• 녹지않는얼음 (Never-Melt Ice) · 10% · 1개"
+872,크레베이스 | (Avalugg) | 히스이,exact_form,Avalugg form:hisuian,"• 꽁꽁 언 얼음 (Packed Ice) · 100% · 2~4개
+• 화강암 (Granite) · 50% · 1~3개
+• 녹지않는얼음 (Never-Melt Ice) · 10% · 1개"
+873,음뱃 | (Noibat),generic,Noibat,"• 썩은 살점 (Rotten Flesh) · 100% · 1~2개
+• 플카열매 (Yache Berry) · 50% · 1개
+• 메아리 조각 (Echo Shard) · 10% · 1개"
+874,음번 | (Noivern),generic,Noivern,"• 썩은 살점 (Rotten Flesh) · 100% · 2~4개
+• 플카열매 (Yache Berry) · 50% · 1~2개
+• 메아리 조각 (Echo Shard) · 30% · 1~2개
+• 비행주얼 (Flying Gem) · 10% · 1개"
+875,제르네아스 | (Xerneas) | 전설 · Neutral,cosmetic_form_inherits_generic,Xerneas,"• 짙은 참나무 잎 (Dark Oak Leaves) · 100% · 2~4개
+• 으름열매 (Kebia Berry) · 50% · 1~2개
+• 페어리주얼 (Fairy Gem) · 30% · 1개
+• 네더의 별 (Nether Star) · 10% · 1개"
+876,제르네아스 | (Xerneas) | 전설 · Active,cosmetic_form_inherits_generic,Xerneas,"• 짙은 참나무 잎 (Dark Oak Leaves) · 100% · 2~4개
+• 으름열매 (Kebia Berry) · 50% · 1~2개
+• 페어리주얼 (Fairy Gem) · 30% · 1개
+• 네더의 별 (Nether Star) · 10% · 1개"
+877,이벨타르 | (Yveltal) | 전설,generic,Yveltal,"• 팬텀 막 (Phantom Membrane) · 100% · 2~4개
+• 로셀열매 (Roseli Berry) · 50% · 1~2개
+• 악주얼 (Dark Gem) · 30% · 1개
+• 네더의 별 (Nether Star) · 10% · 1개"
+878,지가르데 | (Zygarde) | 전설 · Fifty Percent,cosmetic_form_inherits_generic,Zygarde,"• 영혼 흙 (Soul Soil) · 100% · 2~4개
+• 플카열매 (Yache Berry) · 50% · 1~2개
+• 땅주얼 (Ground Gem) · 30% · 1개
+• 네더의 별 (Nether Star) · 10% · 1개"
+879,지가르데 | (Zygarde) | 전설 · Ten Percent,cosmetic_form_inherits_generic,Zygarde,"• 영혼 흙 (Soul Soil) · 100% · 2~4개
+• 플카열매 (Yache Berry) · 50% · 1~2개
+• 땅주얼 (Ground Gem) · 30% · 1개
+• 네더의 별 (Nether Star) · 10% · 1개"
+880,디안시 | (Diancie) | 환상,generic,Diancie,"• 크리스탈 (Crystal) · 100% · 2~4개
+• 자수정 조각 (Amethyst Shard) · 50% · 1~3개
+• 안산암 (Andesite) · 50% · 1~3개
+• 다이아몬드 (Diamond) · 30% · 1~3개
+• 페어리주얼 (Fairy Gem) · 10% · 1개"
+881,후파 | (Hoopa) | 환상 · Confined,cosmetic_form_inherits_generic,Hoopa,"• 금 원석 (Raw Gold) · 100% · 2~4개
+• 엔더 진주 (Ender Pearl) · 50% · 1~3개
+• 네더라이트 파편 (Netherite Scrap) · 30% · 1~2개
+• 특성캡슐 (Ability Capsule) · 10% · 1개"
+882,후파 | (Hoopa) | 환상 · Unbound,cosmetic_form_inherits_generic,Hoopa,"• 금 원석 (Raw Gold) · 100% · 2~4개
+• 엔더 진주 (Ender Pearl) · 50% · 1~3개
+• 네더라이트 파편 (Netherite Scrap) · 30% · 1~2개
+• 특성캡슐 (Ability Capsule) · 10% · 1개"
+883,볼케니온 | (Volcanion) | 환상,generic,Volcanion,"• 마그마 블록 (Magma Block) · 100% · 2~4개
+• 불꽃주얼 (Fire Gem) · 50% · 1~2개
+• 물주얼 (Water Gem) · 30% · 1~2개
+• 돌격조끼 (Assault Vest) · 10% · 1개"
+884,나몰빼미 | (Rowlet) | 스타팅,generic,Rowlet,"• 깃털 (Feather) · 100% · 1~2개
+• 달걀 (Egg) · 50% · 1개"
+885,빼미스로우 | (Dartrix),generic,Dartrix,"• 깃털 (Feather) · 100% · 1~3개
+• 달걀 (Egg) · 50% · 1~2개
+• 풀주얼 (Grass Gem) · 10% · 1개"
+886,모크나이퍼 | (Decidueye),base_form,Decidueye form:base,"• 깃털 (Feather) · 100% · 2~4개
+• 화살 (Arrow) · 50% · 1~3개
+• 고스트주얼 (Ghost Gem) · 30% · 1개
+• 모크나이퍼Z (Decidium Z) · 10% · 1개"
+887,모크나이퍼 | (Decidueye) | 히스이,exact_form,Decidueye form:hisuian,"• 깃털 (Feather) · 100% · 2~4개
+• 화살 (Arrow) · 50% · 1~3개
+• 격투주얼 (Fighting Gem) · 30% · 1개
+• 모크나이퍼Z (Decidium Z) · 10% · 1개"
+888,냐오불 | (Litten) | 스타팅,generic,Litten,"• 실 (String) · 100% · 1~2개
+• 블레이즈 가루 (Blaze Powder) · 50% · 1개"
+889,냐오히트 | (Torracat),generic,Torracat,"• 실 (String) · 100% · 1~3개
+• 블레이즈 가루 (Blaze Powder) · 50% · 1~2개
+• 불꽃주얼 (Fire Gem) · 10% · 1개"
+890,어흥염 | (Incineroar),generic,Incineroar,"• 실 (String) · 100% · 2~4개
+• 블레이즈 가루 (Blaze Powder) · 50% · 1~3개
+• 악주얼 (Dark Gem) · 30% · 1개
+• 어흥염Z (Incinium Z) · 10% · 1개"
+891,누리공 | (Popplio) | 스타팅,generic,Popplio,"• 열대어 (Tropical Fish) · 100% · 1~2개
+• 여울조개껍질 (Shoal Shell) · 50% · 1개"
+892,키요공 | (Brionne),generic,Brionne,"• 열대어 (Tropical Fish) · 100% · 1~3개
+• 여울조개껍질 (Shoal Shell) · 50% · 1~2개
+• 물주얼 (Water Gem) · 10% · 1개"
+893,누리레느 | (Primarina),generic,Primarina,"• 열대어 (Tropical Fish) · 100% · 2~4개
+• 여울조개껍질 (Shoal Shell) · 50% · 1~3개
+• 페어리주얼 (Fairy Gem) · 30% · 1개
+• 누리레느Z (Primarium Z) · 10% · 1개"
+894,콕코구리 | (Pikipek),generic,Pikipek,"• 깃털 (Feather) · 100% · 1~2개
+• 익히지 않은 닭고기 (Raw Chicken) · 50% · 1개"
+895,크라파 | (Trumbeak),generic,Trumbeak,"• 깃털 (Feather) · 100% · 1~3개
+• 익히지 않은 닭고기 (Raw Chicken) · 50% · 1~2개
+• 코코아 콩 (Cocoa Beans) · 30% · 1~2개"
+896,왕큰부리 | (Toucannon),generic,Toucannon,"• 깃털 (Feather) · 100% · 2~4개
+• 익히지 않은 닭고기 (Raw Chicken) · 50% · 1~3개
+• 코코아 콩 (Cocoa Beans) · 30% · 1~3개
+• 체력날개 (Health Feather) · 10% · 1개"
+897,영구스 | (Yungoos),generic,Yungoos,"• 썩은 살점 (Rotten Flesh) · 100% · 1~2개
+• 익힌 양고기 (Cooked Mutton) · 50% · 1개"
+898,형사구스 | (Gumshoos),generic,Gumshoos,"• 썩은 살점 (Rotten Flesh) · 100% · 2~3개
+• 익힌 양고기 (Cooked Mutton) · 50% · 1~2개
+• 노말주얼 (Normal Gem) · 10% · 1개"
+899,턱지충이 | (Grubbin),generic,Grubbin,"• 실 (String) · 100% · 1~2개
+• 흙 (Dirt) · 50% · 1개"
+900,전지충이 | (Charjabug),generic,Charjabug,"• 실 (String) · 100% · 1~3개
+• 발광석 가루 (Glowstone Dust) · 50% · 1~2개
+• 오카열매 (Occa Berry) · 10% · 1개"
+901,투구뿌논 | (Vikavolt),generic,Vikavolt,"• 실 (String) · 100% · 2~4개
+• 발광석 가루 (Glowstone Dust) · 50% · 1~3개
+• 오카열매 (Occa Berry) · 30% · 1~2개
+• 전기주얼 (Electric Gem) · 10% · 1개"
+902,오기지게 | (Crabrawler),generic,Crabrawler,"• 코코아 콩 (Cocoa Beans) · 100% · 1~2개
+• 오랭열매 (Oran Berry) · 50% · 1~2개
+• 펀치글러브 (Punching Glove) · 10% · 1개"
+903,모단단게 | (Crabominable),generic,Crabominable,"• 눈덩이 (Snowball) · 100% · 1~3개
+• 자뭉열매 (Sitrus Berry) · 50% · 1~3개
+• 검은띠 (Black Belt) · 30% · 1개
+• 얼음주얼 (Ice Gem) · 10% · 1개
+• 펀치글러브 (Punching Glove) · 30% · 1개"
+904,춤추새 | (Oricorio) | Baile,exact_form,Oricorio form:baile,"• 깃털 (Feather) · 100% · 1~2개
+• 양귀비 (Poppy) · 50% · 1~3개"
+905,춤추새 | (Oricorio) | Pompom,exact_form,Oricorio form:pompom,"• 깃털 (Feather) · 100% · 1~2개
+• 민들레 (Dandelion) · 50% · 1~3개"
+906,춤추새 | (Oricorio) | Pau,exact_form,Oricorio form:pau,"• 깃털 (Feather) · 100% · 1~2개
+• 분홍색 튤립 (Pink Tulip) · 50% · 1~3개"
+907,춤추새 | (Oricorio) | Sensu,exact_form,Oricorio form:sensu,"• 깃털 (Feather) · 100% · 1~2개
+• 알리움 (Allium) · 50% · 1~3개"
+908,에블리 | (Cutiefly),generic,Cutiefly,"• 실 (String) · 100% · 1~2개
+• 설탕 (Sugar) · 50% · 1개
+• 벌집 조각 (Honeycomb) · 10% · 1개"
+909,에리본 | (Ribombee),generic,Ribombee,"• 실 (String) · 100% · 1~3개
+• 벌집 조각 (Honeycomb) · 50% · 1~2개
+• 꿀이 든 병 (Honey Bottle) · 30% · 1개
+• 페어리주얼 (Fairy Gem) · 10% · 1개"
+910,암멍이 | (Rockruff),generic,Rockruff,"• 섬록암 (Diorite) · 100% · 1~2개
+• 뼈다귀 (Bone) · 50% · 1개"
+911,루가루암 | (Lycanroc) | Midday,exact_form,Lycanroc form:midday,"• 섬록암 (Diorite) · 100% · 1~3개
+• 뼈다귀 (Bone) · 50% · 1~2개
+• 암석향로 (Rock Incense) · 30% · 1개
+• 루가루암Z (Lycanium Z) · 10% · 1개"
+912,루가루암 | (Lycanroc) | Midnight,exact_form,Lycanroc form:midnight,"• 섬록암 (Diorite) · 100% · 1~3개
+• 뼈다귀 (Bone) · 50% · 1~2개
+• 암석향로 (Rock Incense) · 30% · 1개
+• 루가루암Z (Lycanium Z) · 10% · 1개"
+913,루가루암 | (Lycanroc) | Dusk,exact_form,Lycanroc form:dusk,"• 섬록암 (Diorite) · 100% · 1~3개
+• 뼈다귀 (Bone) · 50% · 1~2개
+• 암석향로 (Rock Incense) · 30% · 1개
+• 루가루암Z (Lycanium Z) · 10% · 1개"
+914,약어리 | (Wishiwashi) | 단독,cosmetic_form_inherits_generic,Wishiwashi,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~2개
+• 익히지 않은 연어 (Raw Salmon) · 50% · 1개"
+915,약어리 | (Wishiwashi) | 군집,cosmetic_form_inherits_generic,Wishiwashi,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~2개
+• 익히지 않은 연어 (Raw Salmon) · 50% · 1개"
+916,시마사리 | (Mareanie),generic,Mareanie,"• 복어 (Pufferfish) · 100% · 1~2개
+• 뿔 산호 (Horn Coral) · 50% · 1개
+• 독바늘 (Poison Barb) · 10% · 1개"
+917,더시마사리 | (Toxapex),generic,Toxapex,"• 복어 (Pufferfish) · 100% · 1~3개
+• 뿔 산호 (Horn Coral) · 50% · 1~2개
+• 독바늘 (Poison Barb) · 30% · 1개
+• 검은진흙 (Black Sludge) · 10% · 1개"
+918,머드나기 | (Mudbray),generic,Mudbray,"• 가죽 (Leather) · 100% · 1~2개
+• 단단한 진흙 (Packed Mud) · 50% · 1개
+• 안장 (Saddle) · 10% · 1개"
+919,만마드 | (Mudsdale),generic,Mudsdale,"• 가죽 (Leather) · 100% · 2~4개
+• 단단한 진흙 (Packed Mud) · 50% · 1~3개
+• 안장 (Saddle) · 30% · 1개
+• 땅주얼 (Ground Gem) · 10% · 1개"
+920,물거미 | (Dewpider),generic,Dewpider,"• 실 (String) · 100% · 1~2개
+• 해초 (Seagrass) · 50% · 1개"
+921,깨비물거미 | (Araquanid),generic,Araquanid,"• 실 (String) · 100% · 1~3개
+• 해초 (Seagrass) · 50% · 1~2개
+• 벌레주얼 (Bug Gem) · 10% · 1개"
+922,짜랑랑 | (Fomantis),generic,Fomantis,"• 거미 눈 (Spider Eye) · 100% · 1~2개
+• 파란색 난초 (Blue Orchid) · 50% · 1개"
+923,라란티스 | (Lurantis),generic,Lurantis,"• 거미 눈 (Spider Eye) · 100% · 1~3개
+• 파란색 난초 (Blue Orchid) · 50% · 1~3개
+• 벌레주얼 (Bug Gem) · 30% · 1개
+• 기적의씨 (Miracle Seed) · 10% · 1개"
+924,자마슈 | (Morelull),generic,Morelull,"• 갈색 버섯 (Brown Mushroom) · 100% · 1~2개
+• 발광 이끼 (Glow Lichen) · 50% · 1개
+• 버섯불 (Shroomlight) · 10% · 1개"
+925,마셰이드 | (Shiinotic),generic,Shiinotic,"• 발광 이끼 (Glow Lichen) · 100% · 2~4개
+• 뒤틀린 균 (Warped Fungus) · 50% · 1~2개
+• 버섯불 (Shroomlight) · 30% · 1~2개
+• 큰뿌리 (Big Root) · 10% · 1개"
+926,야도뇽 | (Salandit),generic,Salandit,"• 블레이즈 가루 (Blaze Powder) · 100% · 1~2개
+• 슈캐열매 (Shuca Berry) · 50% · 1개"
+927,염뉴트 | (Salazzle),generic,Salazzle,"• 블레이즈 가루 (Blaze Powder) · 100% · 2~4개
+• 슈캐열매 (Shuca Berry) · 50% · 1~2개
+• 맹독구슬 (Toxic Orb) · 30% · 1개
+• 독주얼 (Poison Gem) · 10% · 1개"
+928,포곰곰 | (Stufful),generic,Stufful,"• 벌집 조각 (Honeycomb) · 100% · 1~2개
+• 가죽 (Leather) · 50% · 1개"
+929,이븐곰 | (Bewear),generic,Bewear,"• 벌집 조각 (Honeycomb) · 100% · 2~3개
+• 가죽 (Leather) · 50% · 1~3개
+• 꿀이 든 병 (Honey Bottle) · 30% · 1개
+• 끈기갈고리손톱 (Grip Claw) · 10% · 1개"
+930,달콤아 | (Bounsweet),generic,Bounsweet,"• 비트 씨앗 (Beetroot Seeds) · 100% · 1~2개
+• 자작나무 잎 (Birch Leaves) · 50% · 1개
+• 고스티열매 (Magost Berry) · 10% · 1개"
+931,달무리나 | (Steenee),generic,Steenee,"• 비트 씨앗 (Beetroot Seeds) · 100% · 1~3개
+• 자작나무 잎 (Birch Leaves) · 50% · 1~2개
+• 고스티열매 (Magost Berry) · 10% · 1개"
+932,달코퀸 | (Tsareena),generic,Tsareena,"• 비트 씨앗 (Beetroot Seeds) · 100% · 2~4개
+• 자작나무 잎 (Birch Leaves) · 50% · 1~3개
+• 고스티열매 (Magost Berry) · 30% · 1~2개
+• 큰뿌리 (Big Root) · 10% · 1개"
+933,큐아링 | (Comfey),generic,Comfey,"• 양귀비 (Poppy) · 100% · 1~2개
+• 민들레 (Dandelion) · 50% · 1~2개
+• 은방울꽃 (Lily of the Valley) · 10% · 1개"
+934,하랑우탄 | (Oranguru),generic,Oranguru,"• 코코아 콩 (Cocoa Beans) · 100% · 1~3개
+• 파인열매 (Pinap Berry) · 50% · 1~2개
+• 휘어진스푼 (Twisted Spoon) · 10% · 1개"
+935,내던숭이 | (Passimian),generic,Passimian,"• 코코아 콩 (Cocoa Beans) · 100% · 1~3개
+• 나나열매 (Nanab Berry) · 50% · 1~2개
+• 레드카드 (Red Card) · 10% · 1개"
+936,꼬시레 | (Wimpod),generic,Wimpod,"• 실 (String) · 100% · 1~2개
+• 프리즈머린 수정 (Prismarine Crystals) · 50% · 1~2개
+• 아름다운 허물 (Shed Shell) · 10% · 1개"
+937,갑주무사 | (Golisopod),generic,Golisopod,"• 실 (String) · 100% · 2~4개
+• 프리즈머린 조각 (Prismarine Shard) · 50% · 1~3개
+• 셜커 껍데기 (Shulker Shell) · 30% · 1~2개
+• 아름다운 허물 (Shed Shell) · 10% · 1개"
+938,모래꿍 | (Sandygast),generic,Sandygast,"• 모래 (Sand) · 100% · 1~2개
+• 가스트 눈물 (Ghast Tear) · 50% · 1개
+• 영혼 모래 (Soul Sand) · 10% · 1개"
+939,모래성이당 | (Palossand),generic,Palossand,"• 모래 (Sand) · 100% · 2~4개
+• 영혼 모래 (Soul Sand) · 50% · 1~3개
+• 가스트 눈물 (Ghast Tear) · 30% · 1~3개
+• 고운모래 (Soft Sand) · 10% · 1개"
+940,해무기 | (Pyukumuku),generic,Pyukumuku,"• 불우렁쉥이 (Sea Pickle) · 100% · 1~3개
+• 슬라임볼 (Slimeball) · 50% · 1~2개"
+941,타입:널 | (TypeNull) | 전설,generic,TypeNull,"• 네더라이트 파편 (Netherite Scrap) · 100% · 1~3개
+• 셜커 껍데기 (Shulker Shell) · 50% · 1개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+942,실버디 | (Silvally) | 전설,generic,Silvally,"• 네더라이트 주괴 (Netherite Ingot) · 100% · 2~4개
+• 셜커 껍데기 (Shulker Shell) · 50% · 1~2개
+• 노말주얼 (Normal Gem) · 30% · 1~2개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+943,실버디 | (Silvally) | 전설 · Grass,cosmetic_form_inherits_generic,Silvally,"• 네더라이트 주괴 (Netherite Ingot) · 100% · 2~4개
+• 셜커 껍데기 (Shulker Shell) · 50% · 1~2개
+• 노말주얼 (Normal Gem) · 30% · 1~2개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+944,실버디 | (Silvally) | 전설 · Fire,cosmetic_form_inherits_generic,Silvally,"• 네더라이트 주괴 (Netherite Ingot) · 100% · 2~4개
+• 셜커 껍데기 (Shulker Shell) · 50% · 1~2개
+• 노말주얼 (Normal Gem) · 30% · 1~2개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+945,실버디 | (Silvally) | 전설 · Water,cosmetic_form_inherits_generic,Silvally,"• 네더라이트 주괴 (Netherite Ingot) · 100% · 2~4개
+• 셜커 껍데기 (Shulker Shell) · 50% · 1~2개
+• 노말주얼 (Normal Gem) · 30% · 1~2개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+946,실버디 | (Silvally) | 전설 · Flying,cosmetic_form_inherits_generic,Silvally,"• 네더라이트 주괴 (Netherite Ingot) · 100% · 2~4개
+• 셜커 껍데기 (Shulker Shell) · 50% · 1~2개
+• 노말주얼 (Normal Gem) · 30% · 1~2개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+947,실버디 | (Silvally) | 전설 · Bug,cosmetic_form_inherits_generic,Silvally,"• 네더라이트 주괴 (Netherite Ingot) · 100% · 2~4개
+• 셜커 껍데기 (Shulker Shell) · 50% · 1~2개
+• 노말주얼 (Normal Gem) · 30% · 1~2개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+948,실버디 | (Silvally) | 전설 · Poison,cosmetic_form_inherits_generic,Silvally,"• 네더라이트 주괴 (Netherite Ingot) · 100% · 2~4개
+• 셜커 껍데기 (Shulker Shell) · 50% · 1~2개
+• 노말주얼 (Normal Gem) · 30% · 1~2개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+949,실버디 | (Silvally) | 전설 · Electric,cosmetic_form_inherits_generic,Silvally,"• 네더라이트 주괴 (Netherite Ingot) · 100% · 2~4개
+• 셜커 껍데기 (Shulker Shell) · 50% · 1~2개
+• 노말주얼 (Normal Gem) · 30% · 1~2개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+950,실버디 | (Silvally) | 전설 · Psychic,cosmetic_form_inherits_generic,Silvally,"• 네더라이트 주괴 (Netherite Ingot) · 100% · 2~4개
+• 셜커 껍데기 (Shulker Shell) · 50% · 1~2개
+• 노말주얼 (Normal Gem) · 30% · 1~2개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+951,실버디 | (Silvally) | 전설 · Rock,cosmetic_form_inherits_generic,Silvally,"• 네더라이트 주괴 (Netherite Ingot) · 100% · 2~4개
+• 셜커 껍데기 (Shulker Shell) · 50% · 1~2개
+• 노말주얼 (Normal Gem) · 30% · 1~2개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+952,실버디 | (Silvally) | 전설 · Ground,cosmetic_form_inherits_generic,Silvally,"• 네더라이트 주괴 (Netherite Ingot) · 100% · 2~4개
+• 셜커 껍데기 (Shulker Shell) · 50% · 1~2개
+• 노말주얼 (Normal Gem) · 30% · 1~2개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+953,실버디 | (Silvally) | 전설 · Dark,cosmetic_form_inherits_generic,Silvally,"• 네더라이트 주괴 (Netherite Ingot) · 100% · 2~4개
+• 셜커 껍데기 (Shulker Shell) · 50% · 1~2개
+• 노말주얼 (Normal Gem) · 30% · 1~2개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+954,실버디 | (Silvally) | 전설 · Ghost,cosmetic_form_inherits_generic,Silvally,"• 네더라이트 주괴 (Netherite Ingot) · 100% · 2~4개
+• 셜커 껍데기 (Shulker Shell) · 50% · 1~2개
+• 노말주얼 (Normal Gem) · 30% · 1~2개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+955,실버디 | (Silvally) | 전설 · Steel,cosmetic_form_inherits_generic,Silvally,"• 네더라이트 주괴 (Netherite Ingot) · 100% · 2~4개
+• 셜커 껍데기 (Shulker Shell) · 50% · 1~2개
+• 노말주얼 (Normal Gem) · 30% · 1~2개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+956,실버디 | (Silvally) | 전설 · Fighting,cosmetic_form_inherits_generic,Silvally,"• 네더라이트 주괴 (Netherite Ingot) · 100% · 2~4개
+• 셜커 껍데기 (Shulker Shell) · 50% · 1~2개
+• 노말주얼 (Normal Gem) · 30% · 1~2개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+957,실버디 | (Silvally) | 전설 · 설원,cosmetic_form_inherits_generic,Silvally,"• 네더라이트 주괴 (Netherite Ingot) · 100% · 2~4개
+• 셜커 껍데기 (Shulker Shell) · 50% · 1~2개
+• 노말주얼 (Normal Gem) · 30% · 1~2개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+958,실버디 | (Silvally) | 전설 · Dragon,cosmetic_form_inherits_generic,Silvally,"• 네더라이트 주괴 (Netherite Ingot) · 100% · 2~4개
+• 셜커 껍데기 (Shulker Shell) · 50% · 1~2개
+• 노말주얼 (Normal Gem) · 30% · 1~2개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+959,실버디 | (Silvally) | 전설 · Fairy,cosmetic_form_inherits_generic,Silvally,"• 네더라이트 주괴 (Netherite Ingot) · 100% · 2~4개
+• 셜커 껍데기 (Shulker Shell) · 50% · 1~2개
+• 노말주얼 (Normal Gem) · 30% · 1~2개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+960,메테노 | (Minior) | Meteor,cosmetic_form_inherits_generic,Minior,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 빛의돌 조각 (Shiny Stone Shard) · 50% · 1~2개
+• 별의모래 (Stardust) · 30% · 1개
+• 혜성조각 (Comet Shard) · 10% · 1개"
+961,메테노 | (Minior) | Core,cosmetic_form_inherits_generic,Minior,"• 엔드 돌 (End Stone) · 100% · 1~2개
+• 빛의돌 조각 (Shiny Stone Shard) · 50% · 1~2개
+• 별의모래 (Stardust) · 30% · 1개
+• 혜성조각 (Comet Shard) · 10% · 1개"
+962,자말라 | (Komala),generic,Komala,"• 아카시아나무 잎 (Acacia Leaves) · 100% · 1~3개
+• 가죽 (Leather) · 50% · 1개
+• 아카시아나무 원목 (Acacia Log) · 30% · 1개
+• 유루열매 (Chesto Berry) · 10% · 1개"
+963,폭거북스 | (Turtonator),generic,Turtonator,"• 블레이즈 막대기 (Blaze Rod) · 100% · 1~2개
+• 거북 인갑 (Turtle Scute) · 50% · 1~2개
+• 셜커 껍데기 (Shulker Shell) · 30% · 1~2개
+• 드래곤주얼 (Dragon Gem) · 10% · 1개"
+964,토게데마루 | (Togedemaru),generic,Togedemaru,"• 익히지 않은 토끼고기 (Raw Rabbit) · 100% · 1~3개
+• 발광석 가루 (Glowstone Dust) · 50% · 1~2개
+• 알루미늄 주괴 (Aluminum Ingot) · 10% · 1~2개"
+965,따라큐 | (Mimikyu) | Disguised,cosmetic_form_inherits_generic,Mimikyu,"• 가스트 눈물 (Ghast Tear) · 100% · 1~3개
+• 팬텀 막 (Phantom Membrane) · 50% · 1개
+• 영계의천 (Reaper Cloth) · 30% · 1~2개
+• 따라큐Z (Mimikium Z) · 10% · 1개"
+966,치갈기 | (Bruxish),generic,Bruxish,"• 열대어 (Tropical Fish) · 100% · 1~2개
+• 거품 산호 (Bubble Coral) · 50% · 1~2개
+• 에스퍼주얼 (Psychic Gem) · 10% · 1개"
+967,할비롱 | (Drampa),generic,Drampa,"• 에메랄드 (Emerald) · 100% · 1~3개
+• 시몬열매 (Persim Berry) · 50% · 1~2개
+• 실크스카프 (Silk Scarf) · 30% · 1개
+• 용의비늘 (Dragon Scale) · 10% · 1개"
+968,타타륜 | (Dhelmise),generic,Dhelmise,"• 해초 (Seagrass) · 100% · 1~2개
+• 철 주괴 (Iron Ingot) · 50% · 1~2개
+• 켈프 (Kelp) · 30% · 1~2개
+• 알루미늄 주괴 (Aluminum Ingot) · 10% · 1~2개"
+969,짜랑꼬 | (Jangmo-o),generic,Jangmo-o,"• 철 원석 (Raw Iron) · 100% · 1~2개
+• 사파이어 (Sapphire) · 50% · 1개"
+970,짜랑고우 | (Hakamo-o),generic,Hakamo-o,"• 철 원석 (Raw Iron) · 100% · 1~3개
+• 사파이어 (Sapphire) · 50% · 1~2개
+• 격투주얼 (Fighting Gem) · 10% · 1개"
+971,짜랑고우거 | (Kommo-o),generic,Kommo-o,"• 철 원석 (Raw Iron) · 100% · 2~4개
+• 사파이어 (Sapphire) · 50% · 1~3개
+• 용의비늘 (Dragon Scale) · 30% · 1개
+• 짜랑고우거Z (Kommonium Z) · 10% · 1개"
+972,카푸꼬꼬꼭 | (TapuKoko) | 전설,generic,TapuKoko,"• 발광석 가루 (Glowstone Dust) · 100% · 2~4개
+• 일렉트릭시드 (Electric Seed) · 50% · 1~2개
+• 전기주얼 (Electric Gem) · 10% · 1개"
+973,카푸나비나 | (TapuLele) | 전설,generic,TapuLele,"• 엔더 진주 (Ender Pearl) · 100% · 2~4개
+• 사이코시드 (Psychic Seed) · 50% · 1~2개
+• 에스퍼주얼 (Psychic Gem) · 10% · 1개"
+974,카푸브루루 | (TapuBulu) | 전설,generic,TapuBulu,"• 덩굴 (Vines) · 100% · 2~4개
+• 그래스시드 (Grassy Seed) · 50% · 1~2개
+• 풀주얼 (Grass Gem) · 10% · 1개"
+975,카푸느지느 | (TapuFini) | 전설,generic,TapuFini,"• 여울조개껍질 (Shoal Shell) · 100% · 2~4개
+• 미스트시드 (Misty Seed) · 50% · 1~2개
+• 물주얼 (Water Gem) · 10% · 1개"
+976,코스모그 | (Cosmog) | 전설,generic,Cosmog,• 별의모래 (Stardust) · 100% · 1~2개
+977,코스모움 | (Cosmoem) | 전설,generic,Cosmoem,"• 별의모래 (Stardust) · 100% · 2~3개
+• 태양의 돌 조각 (Sun Stone Shard) · 50% · 1~2개
+• 달의 돌 조각 (Moon Stone Shard) · 50% · 1~2개"
+978,솔가레오 | (Solgaleo) | 전설,generic,Solgaleo,"• 백금 주괴 (Platinum Ingot) · 100% · 2~4개
+• 태양의 돌 조각 (Sun Stone Shard) · 50% · 1~4개
+• 강철주얼 (Steel Gem) · 30% · 1개
+• 태양의 돌 (Sun Stone) · 10% · 1개"
+979,솔가레오 | (Solgaleo) | 전설 · Radiantsun,cosmetic_form_inherits_generic,Solgaleo,"• 백금 주괴 (Platinum Ingot) · 100% · 2~4개
+• 태양의 돌 조각 (Sun Stone Shard) · 50% · 1~4개
+• 강철주얼 (Steel Gem) · 30% · 1개
+• 태양의 돌 (Sun Stone) · 10% · 1개"
+980,루나아라 | (Lunala) | 전설,generic,Lunala,"• 가스트 눈물 (Ghast Tear) · 100% · 2~4개
+• 달의 돌 조각 (Moon Stone Shard) · 50% · 1~4개
+• 고스트주얼 (Ghost Gem) · 30% · 1개
+• 달의 돌 (Moon Stone) · 10% · 1개"
+981,루나아라 | (Lunala) | 전설 · Fullmoon,cosmetic_form_inherits_generic,Lunala,"• 가스트 눈물 (Ghast Tear) · 100% · 2~4개
+• 달의 돌 조각 (Moon Stone Shard) · 50% · 1~4개
+• 고스트주얼 (Ghost Gem) · 30% · 1개
+• 달의 돌 (Moon Stone) · 10% · 1개"
+982,텅비드 | (Nihilego) | 울트라비스트,generic,Nihilego,"• 조약돌 (Cobblestone) · 100% · 3~6개
+• 울트라볼 (Beast Ball) · 50% · 1~2개
+• 독주얼 (Poison Gem) · 10% · 1개"
+983,매시붕 | (Buzzwole) | 울트라비스트,generic,Buzzwole,"• 실 (String) · 100% · 3~6개
+• 울트라볼 (Beast Ball) · 50% · 1~2개
+• 격투주얼 (Fighting Gem) · 10% · 1개"
+984,페로코체 | (Pheromosa) | 울트라비스트,generic,Pheromosa,"• 실 (String) · 100% · 3~6개
+• 울트라볼 (Beast Ball) · 50% · 1~2개
+• 격투주얼 (Fighting Gem) · 10% · 1개"
+985,전수목 | (Xurkitree) | 울트라비스트,generic,Xurkitree,"• 레드스톤 가루 (Redstone Dust) · 100% · 3~6개
+• 울트라볼 (Beast Ball) · 50% · 1~2개
+• 전기주얼 (Electric Gem) · 10% · 1개"
+986,철화구야 | (Celesteela) | 울트라비스트,generic,Celesteela,"• 알루미늄 주괴 (Aluminum Ingot) · 100% · 3~6개
+• 울트라볼 (Beast Ball) · 50% · 1~2개
+• 비행주얼 (Flying Gem) · 10% · 1개"
+987,종이신도 | (Kartana) | 울트라비스트,generic,Kartana,"• 종이 (Paper) · 100% · 3~6개
+• 울트라볼 (Beast Ball) · 50% · 1~2개
+• 풀주얼 (Grass Gem) · 10% · 1개"
+988,악식킹 | (Guzzlord) | 울트라비스트,generic,Guzzlord,"• 흑암 (Blackstone) · 100% · 3~6개
+• 울트라볼 (Beast Ball) · 50% · 1~2개
+• 악주얼 (Dark Gem) · 10% · 1개"
+989,네크로즈마 | (Necrozma) | 전설,generic,Necrozma,"• 흑요석 (Obsidian) · 100% · 2~4개
+• 어둠의 돌 조각 (Dusk Stone Shard) · 50% · 1~4개
+• 에스퍼주얼 (Psychic Gem) · 30% · 1개
+• 어둠의 돌 (Dusk Stone) · 10% · 1개"
+990,네크로즈마 | (Necrozma) | 전설 · Dusk,cosmetic_form_inherits_generic,Necrozma,"• 흑요석 (Obsidian) · 100% · 2~4개
+• 어둠의 돌 조각 (Dusk Stone Shard) · 50% · 1~4개
+• 에스퍼주얼 (Psychic Gem) · 30% · 1개
+• 어둠의 돌 (Dusk Stone) · 10% · 1개"
+991,네크로즈마 | (Necrozma) | 전설 · Dawn,cosmetic_form_inherits_generic,Necrozma,"• 흑요석 (Obsidian) · 100% · 2~4개
+• 어둠의 돌 조각 (Dusk Stone Shard) · 50% · 1~4개
+• 에스퍼주얼 (Psychic Gem) · 30% · 1개
+• 어둠의 돌 (Dusk Stone) · 10% · 1개"
+992,마기아나 | (Magearna) | 환상,generic,Magearna,"• 백금 주괴 (Platinum Ingot) · 100% · 3~6개
+• 페어리주얼 (Fairy Gem) · 50% · 1~2개
+• 복합금속 (Metal Alloy) · 10% · 1개"
+993,마기아나 | (Magearna) | 환상 · Original Color,cosmetic_form_inherits_generic,Magearna,"• 백금 주괴 (Platinum Ingot) · 100% · 3~6개
+• 페어리주얼 (Fairy Gem) · 50% · 1~2개
+• 복합금속 (Metal Alloy) · 10% · 1개"
+994,마샤도 | (Marshadow) | 환상,generic,Marshadow,"• 가스트 눈물 (Ghast Tear) · 100% · 3~6개
+• 격투주얼 (Fighting Gem) · 50% · 1~2개
+• 저주의부적 (Spell Tag) · 10% · 1개"
+995,마샤도 | (Marshadow) | 환상 · Zenith,cosmetic_form_inherits_generic,Marshadow,"• 가스트 눈물 (Ghast Tear) · 100% · 3~6개
+• 격투주얼 (Fighting Gem) · 50% · 1~2개
+• 저주의부적 (Spell Tag) · 10% · 1개"
+996,베베놈 | (Poipole) | 울트라비스트,generic,Poipole,"• 슬라임볼 (Slimeball) · 100% · 2~4개
+• 독바늘 (Poison Barb) · 50% · 1개"
+997,아고용 | (Naganadel) | 울트라비스트,generic,Naganadel,"• 슬라임볼 (Slimeball) · 100% · 3~6개
+• 울트라볼 (Beast Ball) · 50% · 1~2개
+• 드래곤주얼 (Dragon Gem) · 10% · 1개"
+998,차곡차곡 | (Stakataka) | 울트라비스트,generic,Stakataka,"• 석재 벽돌 (Stone Bricks) · 100% · 3~6개
+• 울트라볼 (Beast Ball) · 50% · 1~2개
+• 강철주얼 (Steel Gem) · 10% · 1개"
+999,두파팡 | (Blacephalon) | 울트라비스트,generic,Blacephalon,"• 블레이즈 가루 (Blaze Powder) · 100% · 3~6개
+• 울트라볼 (Beast Ball) · 50% · 1~2개
+• 불꽃주얼 (Fire Gem) · 10% · 1개"
+1000,제라오라 | (Zeraora) | 환상,generic,Zeraora,"• 발광석 가루 (Glowstone Dust) · 100% · 3~6개
+• 전기주얼 (Electric Gem) · 50% · 1~2개
+• 선제공격손톱 (Quick Claw) · 10% · 1개"
+1001,멜탄 | (Meltan) | 환상,generic,Meltan,"• 알루미늄 주괴 (Aluminum Ingot) · 100% · 2~4개
+• 실리콘 (Silicon) · 50% · 1~2개"
+1002,멜메탈 | (Melmetal) | 환상,generic,Melmetal,"• 알루미늄 주괴 (Aluminum Ingot) · 100% · 4~6개
+• 실리콘 (Silicon) · 50% · 1~4개
+• 백금 주괴 (Platinum Ingot) · 30% · 1~3개
+• 철 블록 (Block of Iron) · 10% · 1개"
+1003,흥나숭 | (Grookey) | 스타팅,generic,Grookey,"• 막대기 (Stick) · 100% · 1~2개
+• 나나열매 (Nanab Berry) · 50% · 1개"
+1004,채키몽 | (Thwackey),generic,Thwackey,"• 막대기 (Stick) · 100% · 1~2개
+• 나나열매 (Nanab Berry) · 50% · 1~2개
+• 정글나무 원목 (Jungle Log) · 10% · 1개"
+1005,고릴타 | (Rillaboom),generic,Rillaboom,"• 막대기 (Stick) · 100% · 1~3개
+• 나나열매 (Nanab Berry) · 50% · 1~2개
+• 정글나무 원목 (Jungle Log) · 30% · 1~2개
+• 풀주얼 (Grass Gem) · 10% · 1개"
+1006,염버니 | (Scorbunny) | 스타팅,generic,Scorbunny,"• 익히지 않은 토끼고기 (Raw Rabbit) · 100% · 1~2개
+• 토끼 가죽 (Rabbit Hide) · 50% · 1개"
+1007,래비풋 | (Raboot),generic,Raboot,"• 익히지 않은 토끼고기 (Raw Rabbit) · 100% · 1~2개
+• 토끼 가죽 (Rabbit Hide) · 50% · 1~2개
+• 토끼발 (Rabbit's Foot) · 10% · 1개"
+1008,에이스번 | (Cinderace),generic,Cinderace,"• 익히지 않은 토끼고기 (Raw Rabbit) · 100% · 1~3개
+• 토끼 가죽 (Rabbit Hide) · 50% · 1~2개
+• 토끼발 (Rabbit's Foot) · 30% · 1~2개
+• 레드카드 (Red Card) · 10% · 1개"
+1009,울머기 | (Sobble) | 스타팅,generic,Sobble,"• 슬라임볼 (Slimeball) · 100% · 1~2개
+• 작은 흘림잎 (Small Dripleaf) · 50% · 1개"
+1010,누겔레온 | (Drizzile),generic,Drizzile,"• 슬라임볼 (Slimeball) · 100% · 1~2개
+• 작은 흘림잎 (Small Dripleaf) · 50% · 1~2개
+• 조임밴드 (Binding Band) · 10% · 1개"
+1011,인텔리레온 | (Inteleon),generic,Inteleon,"• 슬라임볼 (Slimeball) · 100% · 1~3개
+• 큰 흘림잎 (Big Dripleaf) · 50% · 1~2개
+• 조임밴드 (Binding Band) · 30% · 1~2개
+• 신비의물방울 (Mystic Water) · 10% · 1개"
+1012,탐리스 | (Skwovet),generic,Skwovet,"• 라즈열매 (Razz Berry) · 100% · 1~2개
+• 빨간 규토리 (Red Apricorn) · 50% · 1개"
+1013,요씽리스 | (Greedent),generic,Greedent,"• 라즈열매 (Razz Berry) · 100% · 1~2개
+• 빨간 규토리 (Red Apricorn) · 50% · 1~2개
+• 파란 규토리 (Blue Apricorn) · 30% · 1개
+• 카리열매 (Chilan Berry) · 10% · 1개"
+1014,파라꼬 | (Rookidee),generic,Rookidee,"• 깃털 (Feather) · 100% · 1~2개
+• 익히지 않은 닭고기 (Raw Chicken) · 50% · 1개"
+1015,파크로우 | (Corvisquire),generic,Corvisquire,"• 깃털 (Feather) · 100% · 1~3개
+• 익히지 않은 닭고기 (Raw Chicken) · 50% · 1~2개
+• 달걀 (Egg) · 30% · 1~2개"
+1016,아머까오 | (Corviknight),generic,Corviknight,"• 깃털 (Feather) · 100% · 2~4개
+• 익히지 않은 닭고기 (Raw Chicken) · 50% · 1~3개
+• 저항력날개 (Resist Feather) · 30% · 1~2개
+• 예리한부리 (Sharp Beak) · 10% · 1개"
+1017,두루지벌레 | (Blipbug),generic,Blipbug,"• 실 (String) · 100% · 1~2개
+• 거미 눈 (Spider Eye) · 50% · 1개"
+1018,레돔벌레 | (Dottler),generic,Dottler,"• 실 (String) · 100% · 1~3개
+• 거미 눈 (Spider Eye) · 50% · 1~2개
+• 엔더 진주 (Ender Pearl) · 10% · 1개"
+1019,이올브 | (Orbeetle),generic,Orbeetle,"• 실 (String) · 100% · 2~4개
+• 발효된 거미 눈 (Fermented Spider Eye) · 50% · 1~2개
+• 엔더 진주 (Ender Pearl) · 30% · 1~2개
+• 에스퍼주얼 (Psychic Gem) · 10% · 1개"
+1020,훔처우 | (Nickit),generic,Nickit,"• 익히지 않은 닭고기 (Raw Chicken) · 100% · 1~2개
+• 익히지 않은 토끼고기 (Raw Rabbit) · 50% · 1개"
+1021,폭슬라이 | (Thievul),generic,Thievul,"• 익히지 않은 닭고기 (Raw Chicken) · 100% · 1~3개
+• 익히지 않은 토끼고기 (Raw Rabbit) · 50% · 1~2개
+• 선제공격손톱 (Quick Claw) · 10% · 1개"
+1022,꼬모카 | (Gossifleur),generic,Gossifleur,"• 민들레 (Dandelion) · 100% · 1~2개
+• 알리움 (Allium) · 50% · 1개"
+1023,백솜모카 | (Eldegoss),generic,Eldegoss,"• 민들레 (Dandelion) · 100% · 1~3개
+• 선애기별꽃 (Azure Bluet) · 50% · 1~2개
+• 기적의씨 (Miracle Seed) · 10% · 1개"
+1024,우르 | (Wooloo),default_key,Wooloo palette:none,"• 하얀색 양털 (White Wool) · 100% · 1~3개
+• 익히지 않은 양고기 (Raw Mutton) · 50% · 1~4개"
+1025,우르 | (Wooloo) | Shorn,exact_form,Wooloo form:shorn,• 익히지 않은 양고기 (Raw Mutton) · 100% · 1~4개
+1026,배우르 | (Dubwool),default_key,Dubwool palette:none,"• 하얀색 양털 (White Wool) · 100% · 2~4개
+• 익히지 않은 양고기 (Raw Mutton) · 50% · 2~4개
+• 회색 양털 (Gray Wool) · 30% · 1~2개"
+1027,배우르 | (Dubwool) | Shorn,exact_form,Dubwool form:shorn,• 익히지 않은 양고기 (Raw Mutton) · 100% · 3~5개
+1028,깨물부기 | (Chewtle),generic,Chewtle,"• 익히지 않은 연어 (Raw Salmon) · 100% · 1~2개
+• 거북 인갑 (Turtle Scute) · 50% · 1개"
+1029,갈가부기 | (Drednaw),generic,Drednaw,"• 익히지 않은 연어 (Raw Salmon) · 100% · 1~3개
+• 거북 인갑 (Turtle Scute) · 50% · 1~2개
+• 화강암 (Granite) · 30% · 1~2개
+• 딱딱한돌 (Hard Stone) · 10% · 1개"
+1030,멍파치 | (Yamper),generic,Yamper,"• 뼈다귀 (Bone) · 100% · 1~2개
+• 발광석 가루 (Glowstone Dust) · 50% · 1개
+• 몬스터볼 (Poké Ball) · 10% · 1개"
+1031,펄스멍 | (Boltund),generic,Boltund,"• 뼈다귀 (Bone) · 100% · 1~3개
+• 발광석 가루 (Glowstone Dust) · 50% · 1~3개
+• 몬스터볼 (Poké Ball) · 30% · 1개
+• 수퍼볼 (Great Ball) · 10% · 1개"
+1032,탄동 | (Rolycoly),generic,Rolycoly,"• 석탄 (Coal) · 100% · 1~2개
+• 블레이즈 가루 (Blaze Powder) · 50% · 1개"
+1033,탄차곤 | (Carkol),generic,Carkol,"• 석탄 (Coal) · 100% · 1~3개
+• 블레이즈 가루 (Blaze Powder) · 50% · 1~2개
+• 딱딱한돌 (Hard Stone) · 10% · 1개"
+1034,석탄산 | (Coalossal),generic,Coalossal,"• 석탄 (Coal) · 100% · 2~4개
+• 블레이즈 가루 (Blaze Powder) · 50% · 1~3개
+• 다이아몬드 (Diamond) · 30% · 1개
+• 바위주얼 (Rock Gem) · 10% · 1개"
+1035,과사삭벌레 | (Applin),generic,Applin,"• 사과 (Apple) · 100% · 1개
+• 설탕 (Sugar) · 50% · 1~2개"
+1036,애프룡 | (Flapple),generic,Flapple,"• 사과 (Apple) · 100% · 1~2개
+• 설탕 (Sugar) · 50% · 1~4개
+• 풀주얼 (Grass Gem) · 30% · 1개
+• 황금 사과 (Golden Apple) · 10% · 1개"
+1037,단지래플 | (Appletun),generic,Appletun,"• 사과 (Apple) · 100% · 1~2개
+• 설탕 (Sugar) · 50% · 1~4개
+• 풀주얼 (Grass Gem) · 30% · 1개
+• 황금 사과 (Golden Apple) · 10% · 1개"
+1038,모래뱀 | (Silicobra),generic,Silicobra,"• 모래 (Sand) · 100% · 1~2개
+• 실리콘 (Silicon) · 50% · 1개
+• 아름다운 허물 (Shed Shell) · 10% · 1개"
+1039,사다이사 | (Sandaconda),generic,Sandaconda,"• 모래 (Sand) · 100% · 2~3개
+• 실리콘 (Silicon) · 50% · 1~3개
+• 아름다운 허물 (Shed Shell) · 30% · 1개
+• 고운모래 (Soft Sand) · 10% · 1개"
+1040,윽우지 | (Cramorant),generic,Cramorant,"• 깃털 (Feather) · 100% · 1~3개
+• 익히지 않은 대구 (Raw Cod) · 50% · 1~3개
+• 열대어 (Tropical Fish) · 30% · 1~2개
+• 정신력날개 (Clever Feather) · 10% · 1개"
+1041,찌로꼬치 | (Arrokuda),generic,Arrokuda,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~2개
+• 익히지 않은 연어 (Raw Salmon) · 50% · 1개"
+1042,꼬치조 | (Barraskewda),generic,Barraskewda,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~3개
+• 익히지 않은 연어 (Raw Salmon) · 50% · 1~2개
+• 예리한이빨 (Razor Fang) · 10% · 1개"
+1043,일레즌 | (Toxel),generic,Toxel,"• 슬라임볼 (Slimeball) · 100% · 1~2개
+• 발광석 가루 (Glowstone Dust) · 50% · 1개
+• 천둥의 돌 조각 (Thunder Stone Shard) · 10% · 1개"
+1044,스트린더 | (Toxtricity) | Amped,exact_form,Toxtricity form:amped,"• 슬라임볼 (Slimeball) · 100% · 1~3개
+• 발광석 가루 (Glowstone Dust) · 50% · 1~2개
+• 천둥의 돌 조각 (Thunder Stone Shard) · 30% · 1~2개
+• 전기주얼 (Electric Gem) · 10% · 1개"
+1045,스트린더 | (Toxtricity) | Lowkey,exact_form,Toxtricity form:lowkey,"• 슬라임볼 (Slimeball) · 100% · 1~3개
+• 발광석 가루 (Glowstone Dust) · 50% · 1~2개
+• 천둥의 돌 조각 (Thunder Stone Shard) · 30% · 1~2개
+• 독주얼 (Poison Gem) · 10% · 1개"
+1046,태우지네 | (Sizzlipede),generic,Sizzlipede,"• 실 (String) · 100% · 1~2개
+• 블레이즈 가루 (Blaze Powder) · 50% · 1개"
+1047,다태우지네 | (Centiskorch),generic,Centiskorch,"• 실 (String) · 100% · 1~3개
+• 블레이즈 가루 (Blaze Powder) · 50% · 1~2개
+• 블레이즈 막대기 (Blaze Rod) · 30% · 1개
+• 벌레주얼 (Bug Gem) · 10% · 1개"
+1048,때때무노 | (Clobbopus),generic,Clobbopus,"• 먹물 주머니 (Ink Sac) · 100% · 1~2개
+• 익히지 않은 대구 (Raw Cod) · 50% · 1개
+• 럭키펀치 (Lucky Punch) · 10% · 1개
+• 펀치글러브 (Punching Glove) · 10% · 1개"
+1049,케오퍼스 | (Grapploct),generic,Grapploct,"• 먹물 주머니 (Ink Sac) · 100% · 1~3개
+• 익히지 않은 대구 (Raw Cod) · 50% · 1~2개
+• 조임밴드 (Binding Band) · 10% · 1개"
+1050,데인차 | (Sinistea) | Phony,cosmetic_form_inherits_generic,Sinistea,"• 가스트 눈물 (Ghast Tear) · 100% · 1~2개
+• 설탕 (Sugar) · 50% · 1개
+• 하늘색 유광 테라코타 (Light Blue Glazed Terracotta) · 10% · 1개"
+1051,데인차 | (Sinistea) | Antique,cosmetic_form_inherits_generic,Sinistea,"• 가스트 눈물 (Ghast Tear) · 100% · 1~2개
+• 설탕 (Sugar) · 50% · 1개
+• 하늘색 유광 테라코타 (Light Blue Glazed Terracotta) · 10% · 1개"
+1052,포트데스 | (Polteageist) | Phony,cosmetic_form_inherits_generic,Polteageist,"• 가스트 눈물 (Ghast Tear) · 100% · 1~3개
+• 설탕 (Sugar) · 50% · 1~2개
+• 하늘색 유광 테라코타 (Light Blue Glazed Terracotta) · 30% · 1~2개
+• 저주의부적 (Spell Tag) · 10% · 1개"
+1053,포트데스 | (Polteageist) | Antique,cosmetic_form_inherits_generic,Polteageist,"• 가스트 눈물 (Ghast Tear) · 100% · 1~3개
+• 설탕 (Sugar) · 50% · 1~2개
+• 하늘색 유광 테라코타 (Light Blue Glazed Terracotta) · 30% · 1~2개
+• 저주의부적 (Spell Tag) · 10% · 1개"
+1054,몸지브림 | (Hatenna),generic,Hatenna,• 엔더 진주 (Ender Pearl) · 100% · 1~2개
+1055,손지브림 | (Hattrem),generic,Hattrem,"• 엔더 진주 (Ender Pearl) · 100% · 1~3개
+• 후렴과 (Chorus Fruit) · 50% · 1~2개
+• 에스퍼주얼 (Psychic Gem) · 10% · 1개"
+1056,브리무음 | (Hatterene),generic,Hatterene,"• 엔더 진주 (Ender Pearl) · 100% · 2~4개
+• 후렴과 (Chorus Fruit) · 50% · 1~3개
+• 페어리주얼 (Fairy Gem) · 10% · 1개"
+1057,메롱꿍 | (Impidimp),generic,Impidimp,• 가스트 눈물 (Ghast Tear) · 100% · 1~2개
+1058,쏘겨모 | (Morgrem),generic,Morgrem,"• 가스트 눈물 (Ghast Tear) · 100% · 1~3개
+• 후렴과 (Chorus Fruit) · 50% · 1~2개
+• 악주얼 (Dark Gem) · 10% · 1개"
+1059,오롱털 | (Grimmsnarl),generic,Grimmsnarl,"• 가스트 눈물 (Ghast Tear) · 100% · 2~4개
+• 후렴과 (Chorus Fruit) · 50% · 1~3개
+• 페어리주얼 (Fairy Gem) · 10% · 1개"
+1060,가로막구리 | (Obstagoon) | 표준,generic,Obstagoon,"• 뼈다귀 (Bone) · 100% · 2~4개
+• 권유메일 (RSVP Mail) · 50% · 1~2개
+• 예리한 손톱 (Razor Claw) · 10% · 1개"
+1061,나이킹 | (Perrserker) | 표준,generic,Perrserker,"• 철 조각 (Iron Nugget) · 100% · 1~3개
+• 알루미늄 주괴 (Aluminum Ingot) · 50% · 1개
+• 강철주얼 (Steel Gem) · 10% · 1개"
+1062,산호르곤 | (Cursola) | 표준,generic,Cursola,"• 죽은 뇌 산호 (Dead Brain Coral) · 100% · 1~3개
+• 죽은 뇌 산호 부채 (Dead Brain Coral Fan) · 50% · 1~3개
+• 가벼운돌 (Float Stone) · 30% · 1개
+• 어둠의 돌 (Dusk Stone) · 10% · 1개"
+1063,창파나이트 | (Sirfetchd) | 표준,generic,Sirfetchd,"• 깃털 (Feather) · 100% · 2~4개
+• 대파 (Large Leek) · 50% · 1~3개
+• 근력날개 (Muscle Feather) · 30% · 1개
+• 힘의머리띠 (Muscle Band) · 10% · 1개"
+1064,마임꽁꽁 | (MrRime) | 표준,generic,MrRime,"• 엔더 진주 (Ender Pearl) · 100% · 2~4개
+• 푸른얼음 (Blue Ice) · 50% · 1~3개
+• 녹지않는얼음 (Never-Melt Ice) · 10% · 1개"
+1065,데스판 | (Runerigus) | 표준,generic,Runerigus,"• 영혼 흙 (Soul Soil) · 100% · 1~3개
+• 조각된 붉은 사암 (Chiseled Red Sandstone) · 50% · 1~2개
+• 팬텀 막 (Phantom Membrane) · 30% · 1개
+• 철 블록 (Block of Iron) · 10% · 1개"
+1066,마빌크 | (Milcery),generic,Milcery,"• 설탕 (Sugar) · 100% · 1~2개
+• 쿠키 (Cookie) · 10% · 1개"
+1067,마휘핑 | (Alcremie),generic,Alcremie,"• 설탕 (Sugar) · 100% · 1~3개
+• 쿠키 (Cookie) · 50% · 1~2개
+• 케이크 (Cake) · 10% · 1개"
+1068,대여르 | (Falinks),generic,Falinks,"• 벽돌 (Brick) · 100% · 1~2개
+• 벽돌메일 (Brick Mail) · 50% · 1~2개
+• 방패 (Shield) · 30% · 1개
+• 울퉁불퉁멧 (Rocky Helmet) · 10% · 1개"
+1069,찌르성게 | (Pincurchin),generic,Pincurchin,"• 복어 (Pufferfish) · 100% · 1~2개
+• 끈적끈적바늘 (Sticky Barb) · 50% · 1개
+• 전기주얼 (Electric Gem) · 10% · 1개"
+1070,누니머기 | (Snom),generic,Snom,"• 실 (String) · 100% · 1~2개
+• 눈덩이 (Snowball) · 50% · 1개"
+1071,모스노우 | (Frosmoth),generic,Frosmoth,"• 실 (String) · 100% · 1~3개
+• 눈 블록 (Snow Block) · 50% · 1~2개
+• 발효된 거미 눈 (Fermented Spider Eye) · 30% · 1~2개
+• 은빛가루 (Silver Powder) · 10% · 1개"
+1072,돌헨진 | (Stonjourner),generic,Stonjourner,"• 화강암 (Granite) · 100% · 2~4개
+• 딱딱한돌 (Hard Stone) · 50% · 1개
+• 바위주얼 (Rock Gem) · 10% · 1개"
+1073,빙큐보 | (Eiscue) | Ice Face,cosmetic_form_inherits_generic,Eiscue,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~3개
+• 푸른얼음 (Blue Ice) · 50% · 1개
+• 눈덩이 (Snowball) · 10% · 1개"
+1074,에써르 | (Indeedee) | 수컷,cosmetic_form_inherits_generic,Indeedee,"• 사과 (Apple) · 100% · 1~2개
+• 노멜열매 (Nomel Berry) · 50% · 1~2개
+• 이상한향로 (Odd Incense) · 10% · 1개"
+1075,에써르 | (Indeedee) | 암컷,cosmetic_form_inherits_generic,Indeedee,"• 사과 (Apple) · 100% · 1~2개
+• 노멜열매 (Nomel Berry) · 50% · 1~2개
+• 이상한향로 (Odd Incense) · 10% · 1개"
+1076,모르페코 | (Morpeko) | Fullbelly,cosmetic_form_inherits_generic,Morpeko,"• 발광석 가루 (Glowstone Dust) · 100% · 1~2개
+• 레드스톤 가루 (Redstone Dust) · 50% · 1~2개
+• 악주얼 (Dark Gem) · 10% · 1개"
+1077,모르페코 | (Morpeko) | Hangry,cosmetic_form_inherits_generic,Morpeko,"• 발광석 가루 (Glowstone Dust) · 100% · 1~2개
+• 레드스톤 가루 (Redstone Dust) · 50% · 1~2개
+• 악주얼 (Dark Gem) · 10% · 1개"
+1078,끼리동 | (Cufant),generic,Cufant,"• 익히지 않은 소고기 (Raw Beef) · 100% · 1~2개
+• 구리 원석 (Raw Copper) · 50% · 1~2개"
+1079,대왕끼리동 | (Copperajah),generic,Copperajah,"• 익히지 않은 소고기 (Raw Beef) · 100% · 2~4개
+• 구리 원석 (Raw Copper) · 50% · 1~3개
+• 구리 블록 (Block of Copper) · 30% · 1개
+• 느림보꼬리 (Lagging Tail) · 10% · 1개"
+1080,파치래곤 | (Dracozolt),generic,Dracozolt,"• 레드스톤 가루 (Redstone Dust) · 100% · 1~2개
+• 금 원석 (Raw Gold) · 50% · 1~2개
+• 뼈 블록 (Bone Block) · 10% · 1개"
+1081,파치르돈 | (Arctozolt),generic,Arctozolt,"• 푸른얼음 (Blue Ice) · 100% · 1~2개
+• 레드스톤 가루 (Redstone Dust) · 50% · 1~2개
+• 뼈 블록 (Bone Block) · 10% · 1개"
+1082,어래곤 | (Dracovish),generic,Dracovish,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~2개
+• 금 원석 (Raw Gold) · 50% · 1~2개
+• 뼈 블록 (Bone Block) · 10% · 1개"
+1083,어치르돈 | (Arctovish),generic,Arctovish,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~2개
+• 푸른얼음 (Blue Ice) · 50% · 1~2개
+• 뼈 블록 (Bone Block) · 10% · 1개"
+1084,두랄루돈 | (Duraludon),generic,Duraludon,"• 은 주괴 (Silver Ingot) · 100% · 1~3개
+• 네더라이트 주괴 (Netherite Ingot) · 50% · 1~2개
+• 다이아몬드 (Diamond) · 30% · 1~2개
+• 드래곤주얼 (Dragon Gem) · 10% · 1개"
+1085,드라꼰 | (Dreepy),generic,Dreepy,"• 가스트 눈물 (Ghast Tear) · 100% · 1~2개
+• 썩은 살점 (Rotten Flesh) · 50% · 1개"
+1086,드래런치 | (Drakloak),generic,Drakloak,"• 가스트 눈물 (Ghast Tear) · 100% · 1~3개
+• 썩은 살점 (Rotten Flesh) · 50% · 1~2개
+• 겨냥표적 (Ring Target) · 10% · 1개"
+1087,드래펄트 | (Dragapult),generic,Dragapult,"• 가스트 눈물 (Ghast Tear) · 100% · 2~4개
+• 썩은 살점 (Rotten Flesh) · 50% · 1~3개
+• 겨냥표적 (Ring Target) · 30% · 1개
+• 고스트주얼 (Ghost Gem) · 10% · 1개"
+1088,자시안 | (Zacian) | 전설 · Hero,cosmetic_form_inherits_generic,Zacian,"• 철 검 (Iron Sword) · 100% · 1개
+• 다이아몬드 검 (Diamond Sword) · 50% · 1개
+• 페어리주얼 (Fairy Gem) · 10% · 1개"
+1089,자마젠타 | (Zamazenta) | 전설 · Hero,cosmetic_form_inherits_generic,Zamazenta,"• 방패 (Shield) · 100% · 1개
+• 다이아몬드 흉갑 (Diamond Chestplate) · 50% · 1개
+• 격투주얼 (Fighting Gem) · 10% · 1개"
+1090,무한다이노 | (Eternatus) | 전설,generic,Eternatus,"• 엔더의 눈 (Eye of Ender) · 100% · 1~3개
+• 울트라 심해 크리스탈 (Ultra Deep Sea Crystal) · 50% · 1~2개
+• 독주얼 (Poison Gem) · 30% · 1개
+• 드래곤의 숨결 (Dragon's Breath) · 10% · 1개"
+1091,치고마 | (Kubfu) | 전설,generic,Kubfu,"• 사탕수수 (Sugar Cane) · 100% · 1~2개
+• 대나무 (Bamboo) · 50% · 1개
+• 검은띠 (Black Belt) · 10% · 1개"
+1092,우라오스 | (Urshifu) | 전설 · Singlestrike,exact_form,Urshifu form:singlestrike,"• 사탕수수 (Sugar Cane) · 100% · 2~4개
+• 대나무 (Bamboo) · 50% · 1~3개
+• 악주얼 (Dark Gem) · 30% · 1개
+• 달인의띠 (Expert Belt) · 10% · 1개"
+1093,우라오스 | (Urshifu) | 전설 · Rapidstrike,exact_form,Urshifu form:rapidstrike,"• 사탕수수 (Sugar Cane) · 100% · 2~4개
+• 대나무 (Bamboo) · 50% · 1~3개
+• 물주얼 (Water Gem) · 30% · 1개
+• 달인의띠 (Expert Belt) · 10% · 1개"
+1094,자루도 | (Zarude) | 환상,generic,Zarude,"• 덩굴 (Vines) · 100% · 2~4개
+• 정글나무 잎 (Jungle Leaves) · 50% · 1~3개
+• 영계의천 (Reaper Cloth) · 30% · 1개
+• 악주얼 (Dark Gem) · 10% · 1개"
+1095,레지에레키 | (Regieleki) | 전설,generic,Regieleki,"• 발광석 (Glowstone) · 100% · 2~5개
+• 초나열매 (Wacan Berry) · 50% · 1~2개
+• 전기주얼 (Electric Gem) · 30% · 1개
+• 자석 (Magnet) · 10% · 1개"
+1096,레지드래고 | (Regidrago) | 전설,generic,Regidrago,"• 흑암 (Blackstone) · 100% · 2~5개
+• 하반열매 (Haban Berry) · 50% · 1~2개
+• 드래곤주얼 (Dragon Gem) · 30% · 1개
+• 용의이빨 (Dragon Fang) · 10% · 1개"
+1097,블리자포스 | (Glastrier) | 전설,generic,Glastrier,"• 푸른얼음 (Blue Ice) · 100% · 2~4개
+• 황금 당근 (Golden Carrot) · 50% · 1~2개
+• 얼음주얼 (Ice Gem) · 10% · 1개"
+1098,레이스포스 | (Spectrier) | 전설,generic,Spectrier,"• 가스트 눈물 (Ghast Tear) · 100% · 2~4개
+• 황금 당근 (Golden Carrot) · 50% · 1~2개
+• 고스트주얼 (Ghost Gem) · 10% · 1개"
+1099,버드렉스 | (Calyrex) | 전설,generic,Calyrex,"• 토끼발 (Rabbit's Foot) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1~4개
+• 에스퍼주얼 (Psychic Gem) · 10% · 1개"
+1100,버드렉스 | (Calyrex) | 전설 · Icerider,cosmetic_form_inherits_generic,Calyrex,"• 토끼발 (Rabbit's Foot) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1~4개
+• 에스퍼주얼 (Psychic Gem) · 10% · 1개"
+1101,버드렉스 | (Calyrex) | 전설 · Shadowrider,cosmetic_form_inherits_generic,Calyrex,"• 토끼발 (Rabbit's Foot) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1~4개
+• 에스퍼주얼 (Psychic Gem) · 10% · 1개"
+1102,신비록 | (Wyrdeer),generic,Wyrdeer,"• 가죽 (Leather) · 100% · 2~4개
+• 익히지 않은 소고기 (Raw Beef) · 50% · 1~2개
+• 린드열매 (Rindo Berry) · 30% · 1~2개
+• 에스퍼주얼 (Psychic Gem) · 10% · 1개"
+1103,사마자르 | (Kleavor),generic,Kleavor,"• 호박씨 (Pumpkin Seeds) · 100% · 2~4개
+• 돌 도끼 (Stone Axe) · 50% · 1~2개
+• 딱딱한돌 (Hard Stone) · 30% · 1~2개
+• 검은휘석 (Black Augurite) · 10% · 1개"
+1104,다투곰 | (Ursaluna),generic,Ursaluna,"• 익히지 않은 연어 (Raw Salmon) · 100% · 2~4개
+• 가죽 (Leather) · 50% · 1~2개
+• 꼬시개열매 (Passho Berry) · 30% · 1~2개
+• 피트블록 (Peat Block) · 10% · 1개"
+1105,다투곰 | (Ursaluna) | Bloodmoon,cosmetic_form_inherits_generic,Ursaluna,"• 익히지 않은 연어 (Raw Salmon) · 100% · 2~4개
+• 가죽 (Leather) · 50% · 1~2개
+• 꼬시개열매 (Passho Berry) · 30% · 1~2개
+• 피트블록 (Peat Block) · 10% · 1개"
+1106,대쓰여너 | (Basculegion) | 히스이,cosmetic_form_inherits_generic,Basculegion,"• 익히지 않은 연어 (Raw Salmon) · 100% · 2~4개
+• 가스트 눈물 (Ghast Tear) · 50% · 1~2개
+• 물주얼 (Water Gem) · 30% · 1~2개
+• 고스트주얼 (Ghost Gem) · 10% · 1개"
+1107,대쓰여너 | (Basculegion) | 히스이,cosmetic_form_inherits_generic,Basculegion,"• 익히지 않은 연어 (Raw Salmon) · 100% · 2~4개
+• 가스트 눈물 (Ghast Tear) · 50% · 1~2개
+• 물주얼 (Water Gem) · 30% · 1~2개
+• 고스트주얼 (Ghost Gem) · 10% · 1개"
+1108,포푸니크 | (Sneasler) | 표준,generic,Sneasler,"• 슬라임볼 (Slimeball) · 100% · 2~4개
+• 독바늘 (Poison Barb) · 50% · 1~2개
+• 끈기갈고리손톱 (Grip Claw) · 30% · 1~2개
+• 예리한 손톱 (Razor Claw) · 10% · 1개"
+1109,장침바루 | (Overqwil) | 표준,generic,Overqwil,"• 복어 (Pufferfish) · 100% · 2~4개
+• 끈적끈적바늘 (Sticky Barb) · 50% · 1~2개
+• 독바늘 (Poison Barb) · 10% · 1개"
+1110,러브로스 | (Enamorus) | 전설 · Incarnate,cosmetic_form_inherits_generic,Enamorus,"• 분홍색 테라코타 (Pink Terracotta) · 100% · 1~3개
+• 분홍색 튤립 (Pink Tulip) · 50% · 1~3개
+• 페어리주얼 (Fairy Gem) · 10% · 1개"
+1111,러브로스 | (Enamorus) | 전설 · Therian,cosmetic_form_inherits_generic,Enamorus,"• 분홍색 테라코타 (Pink Terracotta) · 100% · 1~3개
+• 분홍색 튤립 (Pink Tulip) · 50% · 1~3개
+• 페어리주얼 (Fairy Gem) · 10% · 1개"
+1112,냐오하 | (Sprigatito) | 스타팅,generic,Sprigatito,"• 실 (String) · 100% · 1~2개
+• 은방울꽃 (Lily of the Valley) · 50% · 1개"
+1113,나로테 | (Floragato),generic,Floragato,"• 실 (String) · 100% · 1~3개
+• 은방울꽃 (Lily of the Valley) · 50% · 1~2개
+• 풀주얼 (Grass Gem) · 10% · 1개"
+1114,마스카나 | (Meowscarada),generic,Meowscarada,"• 실 (String) · 100% · 2~4개
+• 은방울꽃 (Lily of the Valley) · 50% · 1~3개
+• 풀주얼 (Grass Gem) · 30% · 1개
+• 악주얼 (Dark Gem) · 10% · 1개"
+1115,뜨아거 | (Fuecoco) | 스타팅,generic,Fuecoco,"• 뼈다귀 (Bone) · 100% · 1~2개
+• 블레이즈 가루 (Blaze Powder) · 50% · 1개"
+1116,악뜨거 | (Crocalor),generic,Crocalor,"• 뼈다귀 (Bone) · 100% · 1~3개
+• 블레이즈 가루 (Blaze Powder) · 50% · 1~2개
+• 불꽃주얼 (Fire Gem) · 10% · 1개"
+1117,라우드본 | (Skeledirge),generic,Skeledirge,"• 뼈다귀 (Bone) · 100% · 2~4개
+• 블레이즈 막대기 (Blaze Rod) · 50% · 1~3개
+• 불꽃주얼 (Fire Gem) · 30% · 1개
+• 고스트주얼 (Ghost Gem) · 10% · 1개"
+1118,꾸왁스 | (Quaxly) | 스타팅,generic,Quaxly,"• 깃털 (Feather) · 100% · 1~2개
+• 달걀 (Egg) · 50% · 1개"
+1119,아꾸왁 | (Quaxwell),generic,Quaxwell,"• 깃털 (Feather) · 100% · 1~3개
+• 달걀 (Egg) · 50% · 1~2개
+• 물주얼 (Water Gem) · 10% · 1개"
+1120,웨이니발 | (Quaquaval),generic,Quaquaval,"• 깃털 (Feather) · 100% · 2~4개
+• 달걀 (Egg) · 50% · 1~3개
+• 물주얼 (Water Gem) · 30% · 1개
+• 격투주얼 (Fighting Gem) · 10% · 1개"
+1121,맛보돈 | (Lechonk),generic,Lechonk,"• 익히지 않은 돼지고기 (Raw Porkchop) · 100% · 1~2개
+• 진흙 (Mud) · 50% · 1개
+• 작은버섯 (Tiny Mushroom) · 10% · 1개"
+1122,퍼퓨돈 | (Oinkologne) | 수컷,cosmetic_form_inherits_generic,Oinkologne,"• 익히지 않은 돼지고기 (Raw Porkchop) · 100% · 2~3개
+• 진흙 (Mud) · 50% · 1~2개
+• 큰버섯 (Big Mushroom) · 30% · 1개
+• 향기버섯 (Balm Mushroom) · 10% · 1개"
+1123,퍼퓨돈 | (Oinkologne) | 암컷,cosmetic_form_inherits_generic,Oinkologne,"• 익히지 않은 돼지고기 (Raw Porkchop) · 100% · 2~3개
+• 진흙 (Mud) · 50% · 1~2개
+• 큰버섯 (Big Mushroom) · 30% · 1개
+• 향기버섯 (Balm Mushroom) · 10% · 1개"
+1124,타랜툴라 | (Tarountula),generic,Tarountula,"• 실 (String) · 100% · 1~2개
+• 거미 눈 (Spider Eye) · 50% · 1개"
+1125,트래피더 | (Spidops),generic,Spidops,"• 실 (String) · 100% · 2~4개
+• 거미 눈 (Spider Eye) · 50% · 1~2개
+• 발효된 거미 눈 (Fermented Spider Eye) · 10% · 1개"
+1126,콩알뚜기 | (Nymble),generic,Nymble,"• 실 (String) · 100% · 1~2개
+• 밀 씨앗 (Wheat Seeds) · 50% · 1개"
+1127,엑스레그 | (Lokix),generic,Lokix,"• 실 (String) · 100% · 2~4개
+• 밀 씨앗 (Wheat Seeds) · 50% · 1~2개
+• 밀 작물 (Wheat Crops) · 10% · 1개"
+1128,빠모 | (Pawmi),generic,Pawmi,"• 발광석 가루 (Glowstone Dust) · 100% · 1~2개
+• 레드스톤 가루 (Redstone Dust) · 50% · 1개"
+1129,빠모트 | (Pawmo),generic,Pawmo,"• 발광석 가루 (Glowstone Dust) · 100% · 1~3개
+• 레드스톤 가루 (Redstone Dust) · 50% · 1~2개
+• 버치열매 (Cheri Berry) · 10% · 1개"
+1130,빠르모트 | (Pawmot),generic,Pawmot,"• 발광석 가루 (Glowstone Dust) · 100% · 2~4개
+• 레드스톤 가루 (Redstone Dust) · 50% · 2~3개
+• 버치열매 (Cheri Berry) · 30% · 1개
+• 격투주얼 (Fighting Gem) · 10% · 1개"
+1131,두리쥐 | (Tandemaus),generic,Tandemaus,"• 가죽 (Leather) · 100% · 1개
+• 튼튼치즈 (Moomoo Cheese) · 50% · 1개"
+1132,파밀리쥐 | (Maushold) | Family Four,cosmetic_form_inherits_generic,Maushold,"• 가죽 (Leather) · 100% · 1~2개
+• 튼튼치즈 (Moomoo Cheese) · 50% · 1~2개
+• 노말주얼 (Normal Gem) · 10% · 1개"
+1133,파밀리쥐 | (Maushold) | Family Three,cosmetic_form_inherits_generic,Maushold,"• 가죽 (Leather) · 100% · 1~2개
+• 튼튼치즈 (Moomoo Cheese) · 50% · 1~2개
+• 노말주얼 (Normal Gem) · 10% · 1개"
+1134,쫀도기 | (Fidough),generic,Fidough,"• 설탕 (Sugar) · 100% · 1개
+• 빵 (Bread) · 50% · 1개"
+1135,바우첼 | (Dachsbun),generic,Dachsbun,"• 설탕 (Sugar) · 100% · 1~2개
+• 빵 (Bread) · 50% · 1~2개
+• 페어리주얼 (Fairy Gem) · 10% · 1개"
+1136,미니브 | (Smoliv),generic,Smoliv,• 밀 씨앗 (Wheat Seeds) · 100% · 1~2개
+1137,올리뇨 | (Dolliv),generic,Dolliv,"• 밀 씨앗 (Wheat Seeds) · 100% · 1~3개
+• 밀 작물 (Wheat Crops) · 50% · 1~2개
+• 큰뿌리 (Big Root) · 10% · 1개"
+1138,올리르바 | (Arboliva),generic,Arboliva,"• 밀 씨앗 (Wheat Seeds) · 100% · 2~4개
+• 밀 작물 (Wheat Crops) · 50% · 1~3개
+• 큰뿌리 (Big Root) · 30% · 1개
+• 풀주얼 (Grass Gem) · 10% · 1개"
+1139,시비꼬 | (Squawkabilly) | Green,cosmetic_form_inherits_generic,Squawkabilly,"• 깃털 (Feather) · 100% · 1~2개
+• 달걀 (Egg) · 50% · 1~2개
+• 익히지 않은 닭고기 (Raw Chicken) · 30% · 1개"
+1140,시비꼬 | (Squawkabilly) | Blue,cosmetic_form_inherits_generic,Squawkabilly,"• 깃털 (Feather) · 100% · 1~2개
+• 달걀 (Egg) · 50% · 1~2개
+• 익히지 않은 닭고기 (Raw Chicken) · 30% · 1개"
+1141,시비꼬 | (Squawkabilly) | Yellow,cosmetic_form_inherits_generic,Squawkabilly,"• 깃털 (Feather) · 100% · 1~2개
+• 달걀 (Egg) · 50% · 1~2개
+• 익히지 않은 닭고기 (Raw Chicken) · 30% · 1개"
+1142,시비꼬 | (Squawkabilly) | White,cosmetic_form_inherits_generic,Squawkabilly,"• 깃털 (Feather) · 100% · 1~2개
+• 달걀 (Egg) · 50% · 1~2개
+• 익히지 않은 닭고기 (Raw Chicken) · 30% · 1개"
+1143,베베솔트 | (Nacli),generic,Nacli,"• 섬록암 (Diorite) · 100% · 1~2개
+• 화강암 (Granite) · 50% · 1개"
+1144,스태솔트 | (Naclstack),generic,Naclstack,"• 섬록암 (Diorite) · 100% · 1~3개
+• 화강암 (Granite) · 50% · 1~2개
+• 딱딱한돌 (Hard Stone) · 10% · 1개"
+1145,콜로솔트 | (Garganacl),generic,Garganacl,"• 섬록암 (Diorite) · 100% · 2~4개
+• 화강암 (Granite) · 50% · 2~3개
+• 바위주얼 (Rock Gem) · 30% · 1~2개
+• 딱딱한돌 (Hard Stone) · 10% · 1개"
+1146,카르본 | (Charcadet),generic,Charcadet,"• 블레이즈 가루 (Blaze Powder) · 100% · 1~2개
+• 목탄 (Charcoal) · 10% · 1개"
+1147,카디나르마 | (Armarouge),generic,Armarouge,"• 블레이즈 가루 (Blaze Powder) · 100% · 2~3개
+• 목탄 (Charcoal) · 50% · 1개
+• 에스퍼주얼 (Psychic Gem) · 30% · 1개
+• 축복받은갑옷 (Auspicious Armor) · 10% · 1개"
+1148,파라블레이즈 | (Ceruledge),generic,Ceruledge,"• 블레이즈 가루 (Blaze Powder) · 100% · 2~3개
+• 목탄 (Charcoal) · 50% · 1개
+• 고스트주얼 (Ghost Gem) · 30% · 1개
+• 저주받은갑옷 (Malicious Armor) · 10% · 1개"
+1149,빈나두 | (Tadbulb),generic,Tadbulb,"• 슬라임볼 (Slimeball) · 100% · 1~2개
+• 발광석 가루 (Glowstone Dust) · 50% · 1개"
+1150,찌리배리 | (Bellibolt),generic,Bellibolt,"• 슬라임볼 (Slimeball) · 100% · 1~3개
+• 발광석 가루 (Glowstone Dust) · 50% · 1~2개
+• 황톳빛 개구리불 (Ochre Froglight) · 30% · 1~2개
+• 전기주얼 (Electric Gem) · 10% · 1개"
+1151,찌리비 | (Wattrel),generic,Wattrel,"• 깃털 (Feather) · 100% · 1~2개
+• 익히지 않은 대구 (Raw Cod) · 50% · 1개"
+1152,찌리비크 | (Kilowattrel),generic,Kilowattrel,"• 깃털 (Feather) · 100% · 1~3개
+• 익히지 않은 대구 (Raw Cod) · 50% · 1~2개
+• 순발력날개 (Swift Feather) · 10% · 1개"
+1153,오라티프 | (Maschiff),generic,Maschiff,"• 뼈다귀 (Bone) · 100% · 1~2개
+• 익히지 않은 토끼고기 (Raw Rabbit) · 50% · 1개"
+1154,마피티프 | (Mabosstiff),generic,Mabosstiff,"• 뼈다귀 (Bone) · 100% · 1~3개
+• 익히지 않은 토끼고기 (Raw Rabbit) · 50% · 1~2개
+• 악주얼 (Dark Gem) · 10% · 1개"
+1155,땃쭈르 | (Shroodle),generic,Shroodle,"• 슬라임볼 (Slimeball) · 100% · 1~2개
+• 위키열매 (Wiki Berry) · 50% · 1개
+• 자홍색 염료 (Magenta Dye) · 10% · 1개"
+1156,태깅구르 | (Grafaiai),generic,Grafaiai,"• 슬라임볼 (Slimeball) · 100% · 1~3개
+• 애터열매 (Rowap Berry) · 50% · 1~2개
+• 청록색 염료 (Cyan Dye) · 30% · 1~2개
+• 보라색 염료 (Purple Dye) · 10% · 1개"
+1157,그푸리 | (Bramblin),generic,Bramblin,"• 마른 덤불 (Dead Bush) · 100% · 1~2개
+• 가스트 눈물 (Ghast Tear) · 50% · 1개"
+1158,공푸리 | (Brambleghast),generic,Brambleghast,"• 마른 덤불 (Dead Bush) · 100% · 1~3개
+• 가스트 눈물 (Ghast Tear) · 50% · 1~2개
+• 저주의부적 (Spell Tag) · 10% · 1개"
+1159,들눈해 | (Toedscool),generic,Toedscool,"• 갈색 버섯 (Brown Mushroom) · 100% · 1~3개
+• 균사체 (Mycelium) · 50% · 1~2개"
+1160,육파리 | (Toedscruel),generic,Toedscruel,"• 갈색 버섯 (Brown Mushroom) · 100% · 1~3개
+• 균사체 (Mycelium) · 50% · 1~2개
+• 갈색 버섯 블록 (Brown Mushroom Block) · 30% · 1~2개
+• 큰버섯 (Big Mushroom) · 10% · 1개"
+1161,절벼게 | (Klawf),generic,Klawf,"• 화강암 (Granite) · 100% · 1~3개
+• 익히지 않은 대구 (Raw Cod) · 50% · 1~2개
+• 셜커 껍데기 (Shulker Shell) · 10% · 1개"
+1162,캡싸이 | (Capsakid),generic,Capsakid,"• 수박씨 (Melon Seeds) · 100% · 1~2개
+• 고초열매 (Touga Berry) · 50% · 1개"
+1163,스코빌런 | (Scovillain),generic,Scovillain,"• 수박씨 (Melon Seeds) · 100% · 1~3개
+• 고초열매 (Touga Berry) · 50% · 1~2개
+• 블레이즈 가루 (Blaze Powder) · 30% · 1~2개
+• 풀주얼 (Grass Gem) · 10% · 1개"
+1164,구르데 | (Rellor),generic,Rellor,"• 슬라임볼 (Slimeball) · 100% · 1~2개
+• 거친 흙 (Coarse Dirt) · 50% · 1개"
+1165,베라카스 | (Rabsca),generic,Rabsca,"• 슬라임볼 (Slimeball) · 100% · 1~3개
+• 영혼 흙 (Soul Soil) · 50% · 1~2개
+• 은빛가루 (Silver Powder) · 10% · 1개"
+1166,하느라기 | (Flittle),generic,Flittle,"• 깃털 (Feather) · 100% · 1~2개
+• 엔더 진주 (Ender Pearl) · 50% · 1개"
+1167,클레스퍼트라 | (Espathra),generic,Espathra,"• 깃털 (Feather) · 100% · 1~3개
+• 엔더 진주 (Ender Pearl) · 50% · 1~2개
+• 지력날개 (Genius Feather) · 30% · 1개
+• 에스퍼주얼 (Psychic Gem) · 10% · 1개"
+1168,어리짱 | (Tinkatink),generic,Tinkatink,"• 철 주괴 (Iron Ingot) · 100% · 1~2개
+• 알리움 (Allium) · 50% · 1개"
+1169,벼리짱 | (Tinkatuff),generic,Tinkatuff,"• 철 주괴 (Iron Ingot) · 100% · 1~3개
+• 은 주괴 (Silver Ingot) · 50% · 1~2개
+• 은 망치 (Silver Hammer) · 10% · 1개"
+1170,두드리짱 | (Tinkaton),generic,Tinkaton,"• 은 주괴 (Silver Ingot) · 100% · 2~4개
+• 백금 주괴 (Platinum Ingot) · 50% · 1~2개
+• 다이아 망치 (Diamond Hammer) · 30% · 1개
+• 네더라이트 망치 (Netherite Hammer) · 10% · 1개"
+1171,바다그다 | (Wiglett),generic,Wiglett,"• 슬라임볼 (Slimeball) · 100% · 1~2개
+• 자갈 (Gravel) · 50% · 1개"
+1172,바닥트리오 | (Wugtrio),generic,Wugtrio,"• 슬라임볼 (Slimeball) · 100% · 1~3개
+• 안산암 (Andesite) · 50% · 1~2개
+• 물주얼 (Water Gem) · 10% · 1개"
+1173,떨구새 | (Bombirdier),generic,Bombirdier,"• 깃털 (Feather) · 100% · 1~3개
+• 돌 (Stone) · 50% · 1~2개
+• 검은안경 (Black Glasses) · 10% · 1개"
+1174,맨돌핀 | (Finizen),generic,Finizen,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~2개
+• 앵무조개 껍데기 (Nautilus Shell) · 50% · 1개
+• 메아리 조각 (Echo Shard) · 10% · 1개"
+1175,돌핀맨 | (Palafin),generic,Palafin,"• 익히지 않은 대구 (Raw Cod) · 100% · 2~4개
+• 앵무조개 껍데기 (Nautilus Shell) · 50% · 1~2개
+• 메아리 조각 (Echo Shard) · 30% · 1~2개
+• 물주얼 (Water Gem) · 10% · 1개"
+1176,부르롱 | (Varoom),generic,Varoom,"• 철 원석 (Raw Iron) · 100% · 1~2개
+• 슬라임볼 (Slimeball) · 50% · 1개"
+1177,부르르룸 | (Revavroom),generic,Revavroom,"• 철 원석 (Raw Iron) · 100% · 2~4개
+• 슬라임볼 (Slimeball) · 50% · 1~2개
+• 은 주괴 (Silver Ingot) · 30% · 1~2개
+• 강철주얼 (Steel Gem) · 10% · 1개"
+1178,모토마 | (Cyclizar),generic,Cyclizar,"• 가죽 (Leather) · 100% · 2~4개
+• 드래곤주얼 (Dragon Gem) · 50% · 1~3개
+• 용의이빨 (Dragon Fang) · 10% · 1개"
+1179,꿈트렁 | (Orthworm),generic,Orthworm,"• 모래 (Sand) · 100% · 1~3개
+• 알루미늄 주괴 (Aluminum Ingot) · 50% · 1~2개
+• 은 주괴 (Silver Ingot) · 10% · 1개"
+1180,초롱순 | (Glimmet),generic,Glimmet,"• 안산암 (Andesite) · 100% · 1~2개
+• 크리스탈 (Crystal) · 50% · 1개
+• 횃불꽃 씨앗 (Torchflower Seeds) · 10% · 1개"
+1181,킬라플로르 | (Glimmora),generic,Glimmora,"• 안산암 (Andesite) · 100% · 2~3개
+• 크리스탈 (Crystal) · 50% · 1~3개
+• 횃불꽃 씨앗 (Torchflower Seeds) · 30% · 1~3개
+• 독바늘 (Poison Barb) · 10% · 1개"
+1182,망망이 | (Greavard),generic,Greavard,"• 뼛가루 (Bone Meal) · 100% · 1~2개
+• 뼈다귀 (Bone) · 50% · 1개
+• 하얀색 초 (White Candle) · 10% · 1개"
+1183,묘두기 | (Houndstone),generic,Houndstone,"• 뼛가루 (Bone Meal) · 100% · 2~3개
+• 뼈다귀 (Bone) · 50% · 1~3개
+• 귀중한뼈 (Rare Bone) · 10% · 1개"
+1184,꼬이밍고 | (Flamigo),generic,Flamigo,"• 깃털 (Feather) · 100% · 2~3개
+• 달걀 (Egg) · 50% · 1~2개
+• 앵무조개 껍데기 (Nautilus Shell) · 10% · 1개"
+1185,터벅고래 | (Cetoddle),generic,Cetoddle,"• 눈덩이 (Snowball) · 100% · 1~2개
+• 꽁꽁 언 얼음 (Packed Ice) · 50% · 1개"
+1186,우락고래 | (Cetitan),generic,Cetitan,"• 꽁꽁 언 얼음 (Packed Ice) · 100% · 2~3개
+• 푸른얼음 (Blue Ice) · 50% · 1~3개
+• 차가운바위 (Icy Rock) · 30% · 1개
+• 얼음주얼 (Ice Gem) · 10% · 1개"
+1187,가비루사 | (Veluza),generic,Veluza,"• 열대어 (Tropical Fish) · 100% · 2~3개
+• 엔더의 눈 (Eye of Ender) · 50% · 1~3개
+• 예리한이빨 (Razor Fang) · 10% · 1개"
+1188,어써러셔 | (Dondozo),generic,Dondozo,"• 익히지 않은 대구 (Raw Cod) · 100% · 2~3개
+• 맛있는물 (Fresh Water) · 50% · 1~2개
+• 물주얼 (Water Gem) · 10% · 1개"
+1189,싸리용 | (Tatsugiri) | 늘어진 모습,exact_form,Tatsugiri form:curly,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~2개
+• 열대어 (Tropical Fish) · 50% · 1개"
+1190,싸리용 | (Tatsugiri) | 처진 모습,exact_form,Tatsugiri form:droopy,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~2개
+• 익히지 않은 연어 (Raw Salmon) · 50% · 1개"
+1191,싸리용 | (Tatsugiri) | 뻗은 모습,exact_form,Tatsugiri form:stretchy,"• 익히지 않은 대구 (Raw Cod) · 100% · 1~2개
+• 복어 (Pufferfish) · 50% · 1개"
+1192,저승갓숭 | (Annihilape),generic,Annihilape,"• 가스트 눈물 (Ghast Tear) · 100% · 2~4개
+• 토망열매 (Tamato Berry) · 50% · 1~2개
+• 저주의부적 (Spell Tag) · 30% · 1개
+• 럭키펀치 (Lucky Punch) · 10% · 1개
+• 펀치글러브 (Punching Glove) · 50% · 1개"
+1193,토오 | (Clodsire) | 표준,generic,Clodsire,"• 슬라임볼 (Slimeball) · 100% · 1~3개
+• 진흙 (Mud) · 50% · 1~2개
+• 고운모래 (Soft Sand) · 10% · 1개"
+1194,키키링 | (Farigiraf),generic,Farigiraf,"• 아카시아나무 잎 (Acacia Leaves) · 100% · 2~4개
+• 가죽 (Leather) · 50% · 2~3개
+• 아카시아나무 묘목 (Acacia Sapling) · 30% · 1개
+• 노말주얼 (Normal Gem) · 10% · 1개"
+1195,노고고치 | (Dudunsparce) | 두 마디,exact_form,Dudunsparce form:two_segment,"• 깃털 (Feather) · 100% · 2~4개
+• 모래 (Sand) · 50% · 2~4개
+• 노말주얼 (Normal Gem) · 10% · 1~2개"
+1196,노고고치 | (Dudunsparce) | 세 마디,exact_form,Dudunsparce form:three_segment,"• 깃털 (Feather) · 100% · 2~4개
+• 모래 (Sand) · 50% · 2~4개
+• 노말주얼 (Normal Gem) · 10% · 1~3개"
+1197,대도각참 | (Kingambit),generic,Kingambit,"• 은 주괴 (Silver Ingot) · 100% · 2~4개
+• 백금 주괴 (Platinum Ingot) · 50% · 1~3개
+• 복합금속 (Metal Alloy) · 30% · 1개
+• 왕의징표석 (King's Rock) · 10% · 1개"
+1198,위대한엄니 | (GreatTusk),generic,GreatTusk,"• 하늘색 테라코타 (Light Blue Terracotta) · 100% · 2~4개
+• 격투주얼 (Fighting Gem) · 50% · 1~2개
+• 고운모래 (Soft Sand) · 10% · 1개"
+1199,우렁찬꼬리 | (ScreamTail),generic,ScreamTail,"• 설탕 (Sugar) · 100% · 2~4개
+• 에스퍼주얼 (Psychic Gem) · 50% · 1~2개
+• 요정의깃털 (Fairy Feather) · 10% · 1개"
+1200,사나운버섯 | (BruteBonnet),generic,BruteBonnet,"• 빨간색 버섯 (Red Mushroom) · 100% · 2~4개
+• 악주얼 (Dark Gem) · 50% · 1~2개
+• 기적의씨 (Miracle Seed) · 10% · 1개"
+1201,날개치는머리 | (FlutterMane),generic,FlutterMane,"• 가스트 눈물 (Ghast Tear) · 100% · 2~4개
+• 페어리주얼 (Fairy Gem) · 50% · 1~2개
+• 저주의부적 (Spell Tag) · 10% · 1개"
+1202,땅을기는날개 | (SlitherWing),generic,SlitherWing,"• 슬라임볼 (Slimeball) · 100% · 2~4개
+• 격투주얼 (Fighting Gem) · 50% · 1~2개
+• 은빛가루 (Silver Powder) · 10% · 1개"
+1203,모래털가죽 | (SandyShocks),generic,SandyShocks,"• 발광석 가루 (Glowstone Dust) · 100% · 2~4개
+• 땅주얼 (Ground Gem) · 50% · 1~2개
+• 자석 (Magnet) · 10% · 1개"
+1204,무쇠바퀴 | (IronTreads),generic,IronTreads,"• 회백색 테라코타 (Light Gray Terracotta) · 100% · 2~4개
+• 강철주얼 (Steel Gem) · 50% · 1~2개
+• 고운모래 (Soft Sand) · 10% · 1개"
+1205,무쇠보따리 | (IronBundle),generic,IronBundle,"• 푸른얼음 (Blue Ice) · 100% · 2~4개
+• 물주얼 (Water Gem) · 50% · 1~2개
+• 녹지않는얼음 (Never-Melt Ice) · 10% · 1개"
+1206,무쇠손 | (IronHands),generic,IronHands,"• 벽돌 (Brick) · 100% · 2~4개
+• 전기주얼 (Electric Gem) · 50% · 1~2개
+• 검은띠 (Black Belt) · 10% · 1개"
+1207,무쇠머리 | (IronJugulis),generic,IronJugulis,"• 블레이즈 가루 (Blaze Powder) · 100% · 2~4개
+• 독주얼 (Poison Gem) · 50% · 1~2개
+• 목탄 (Charcoal) · 10% · 1개"
+1208,무쇠독나방 | (IronMoth),generic,IronMoth,"• 블레이즈 가루 (Blaze Powder) · 100% · 2~4개
+• 독주얼 (Poison Gem) · 50% · 1~2개
+• 목탄 (Charcoal) · 10% · 1개"
+1209,무쇠가시 | (IronThorns),generic,IronThorns,"• 윤나는 안산암 (Polished Andesite) · 100% · 2~4개
+• 전기주얼 (Electric Gem) · 50% · 1~2개
+• 딱딱한돌 (Hard Stone) · 10% · 1개"
+1210,드니차 | (Frigibax),generic,Frigibax,"• 얼음 (Ice) · 100% · 1~2개
+• 눈덩이 (Snowball) · 50% · 1개"
+1211,드니꽁 | (Arctibax),generic,Arctibax,"• 얼음 (Ice) · 100% · 1~3개
+• 눈 블록 (Snow Block) · 50% · 1~2개
+• 눈덩이 (Snowball) · 10% · 1개"
+1212,드닐레이브 | (Baxcalibur),generic,Baxcalibur,"• 눈 블록 (Snow Block) · 100% · 2~4개
+• 푸른얼음 (Blue Ice) · 50% · 1~3개
+• 드래곤주얼 (Dragon Gem) · 30% · 1~2개
+• 녹지않는얼음 (Never-Melt Ice) · 10% · 1개"
+1213,모으령 | (Gimmighoul),default_key,Gimmighoul form:chest,"• 기믹골 동전 (Gimmighoul Coin) · 100% · 1~77개
+• 금 조각 (Gold Nugget) · 100% · 2~4개
+• 고대의동화 (Relic Copper) · 10% · 1개"
+1214,모으령 | (Gimmighoul) | 도보,exact_form,Gimmighoul form:roaming,"• 기믹골 동전 (Gimmighoul Coin) · 100% · 1~20개
+• 금 조각 (Gold Nugget) · 100% · 2~4개
+• 고대의동화 (Relic Copper) · 10% · 1개"
+1215,타부자고 | (Gholdengo),generic,Gholdengo,"• 기믹골 동전 (Gimmighoul Coin) · 100% · 10~50개
+• 고대의동화 (Relic Copper) · 50% · 1~2개
+• 고대의은화 (Relic Silver) · 30% · 1개
+• 고대의금화 (Relic Gold) · 10% · 1개"
+1216,총지엔 | (Wo-Chien) | 전설,generic,Wo-Chien,"• 검은색 테라코타 (Black Terracotta) · 100% · 2~4개
+• 고대의은화 (Relic Silver) · 50% · 1~2개
+• 풀주얼 (Grass Gem) · 30% · 1개
+• 고대의항아리 (Relic Vase) · 10% · 1개"
+1217,파오젠 | (Chien-Pao) | 전설,generic,Chien-Pao,"• 검은색 테라코타 (Black Terracotta) · 100% · 2~4개
+• 고대의은화 (Relic Silver) · 50% · 1~2개
+• 얼음주얼 (Ice Gem) · 30% · 1개
+• 고대의항아리 (Relic Vase) · 10% · 1개"
+1218,딩루 | (Ting-Lu) | 전설,generic,Ting-Lu,"• 검은색 테라코타 (Black Terracotta) · 100% · 2~4개
+• 고대의은화 (Relic Silver) · 50% · 1~2개
+• 땅주얼 (Ground Gem) · 30% · 1개
+• 고대의항아리 (Relic Vase) · 10% · 1개"
+1219,위유이 | (Chi-Yu) | 전설,generic,Chi-Yu,"• 검은색 테라코타 (Black Terracotta) · 100% · 2~4개
+• 고대의은화 (Relic Silver) · 50% · 1~2개
+• 불꽃주얼 (Fire Gem) · 30% · 1개
+• 고대의항아리 (Relic Vase) · 10% · 1개"
+1220,고동치는달 | (RoaringMoon),generic,RoaringMoon,"• 흑암 (Blackstone) · 100% · 2~4개
+• 악주얼 (Dark Gem) · 50% · 1~2개
+• 용의이빨 (Dragon Fang) · 10% · 1개"
+1221,무쇠무인 | (IronValiant),generic,IronValiant,"• 설탕 (Sugar) · 100% · 2~4개
+• 격투주얼 (Fighting Gem) · 50% · 1~2개
+• 요정의깃털 (Fairy Feather) · 10% · 1개"
+1222,코라이돈 | (Koraidon) | 전설,generic,Koraidon,"• 빵 (Bread) · 100% · 2~4개
+• 격투주얼 (Fighting Gem) · 50% · 1~2개
+• 드래곤주얼 (Dragon Gem) · 30% · 1개
+• 용의이빨 (Dragon Fang) · 10% · 1개"
+1223,미라이돈 | (Miraidon) | 전설,generic,Miraidon,"• 빵 (Bread) · 100% · 2~4개
+• 전기주얼 (Electric Gem) · 50% · 1~2개
+• 드래곤주얼 (Dragon Gem) · 30% · 1개
+• 용의이빨 (Dragon Fang) · 10% · 1개"
+1224,굽이치는물결 | (WalkingWake),generic,WalkingWake,"• 프리즈머린 (Prismarine) · 100% · 2~4개
+• 드래곤주얼 (Dragon Gem) · 50% · 1~2개
+• 신비의물방울 (Mystic Water) · 10% · 1개"
+1225,무쇠잎새 | (IronLeaves),generic,IronLeaves,"• 자작나무 잎 (Birch Leaves) · 100% · 2~4개
+• 에스퍼주얼 (Psychic Gem) · 50% · 1~2개
+• 휘어진스푼 (Twisted Spoon) · 10% · 1개"
+1226,과미르 | (Dipplin),generic,Dipplin,"• 사과 (Apple) · 100% · 1~2개
+• 설탕 (Sugar) · 50% · 1~4개
+• 풀주얼 (Grass Gem) · 30% · 1개
+• 황금 사과 (Golden Apple) · 10% · 1개"
+1227,차데스 | (Poltchageist) | Counterfeit,cosmetic_form_inherits_generic,Poltchageist,"• 가스트 눈물 (Ghast Tear) · 100% · 1~2개
+• 설탕 (Sugar) · 50% · 1개
+• 하얀색 테라코타 (White Terracotta) · 10% · 1개"
+1228,차데스 | (Poltchageist) | Artisan,cosmetic_form_inherits_generic,Poltchageist,"• 가스트 눈물 (Ghast Tear) · 100% · 1~2개
+• 설탕 (Sugar) · 50% · 1개
+• 하얀색 테라코타 (White Terracotta) · 10% · 1개"
+1229,그우린차 | (Sinistcha) | Unremarkable,cosmetic_form_inherits_generic,Sinistcha,"• 가스트 눈물 (Ghast Tear) · 100% · 1~3개
+• 설탕 (Sugar) · 50% · 1~2개
+• 하얀색 테라코타 (White Terracotta) · 30% · 1~2개
+• 저주의부적 (Spell Tag) · 10% · 1개"
+1230,그우린차 | (Sinistcha) | Masterpiece,cosmetic_form_inherits_generic,Sinistcha,"• 가스트 눈물 (Ghast Tear) · 100% · 1~3개
+• 설탕 (Sugar) · 50% · 1~2개
+• 하얀색 테라코타 (White Terracotta) · 30% · 1~2개
+• 저주의부적 (Spell Tag) · 10% · 1개"
+1231,조타구 | (Okidogi) | 전설,generic,Okidogi,"• 뼈다귀 (Bone) · 100% · 2~4개
+• 독주얼 (Poison Gem) · 50% · 1~2개
+• 격투주얼 (Fighting Gem) · 30% · 1~2개
+• 검은띠 (Black Belt) · 10% · 1개"
+1232,이야후 | (Munkidori) | 전설,generic,Munkidori,"• 코코아 콩 (Cocoa Beans) · 100% · 2~4개
+• 독주얼 (Poison Gem) · 50% · 1~2개
+• 에스퍼주얼 (Psychic Gem) · 30% · 1~2개
+• 휘어진스푼 (Twisted Spoon) · 10% · 1개"
+1233,기로치 | (Fezandipiti) | 전설,generic,Fezandipiti,"• 깃털 (Feather) · 100% · 2~4개
+• 독주얼 (Poison Gem) · 50% · 1~2개
+• 페어리주얼 (Fairy Gem) · 30% · 1~2개
+• 요정의깃털 (Fairy Feather) · 10% · 1개"
+1234,오거폰 | (Ogerpon) | 전설 · Teal,cosmetic_form_inherits_generic,Ogerpon,"• 덩굴 (Vines) · 100% · 2~4개
+• 크리스탈 (Crystal) · 50% · 1~2개
+• 풀주얼 (Grass Gem) · 30% · 1개
+• 리프의 돌 망치 (Leaf Stone Hammer) · 10% · 1개"
+1235,오거폰 | (Ogerpon) | 전설 · Wellspring,cosmetic_form_inherits_generic,Ogerpon,"• 덩굴 (Vines) · 100% · 2~4개
+• 크리스탈 (Crystal) · 50% · 1~2개
+• 풀주얼 (Grass Gem) · 30% · 1개
+• 리프의 돌 망치 (Leaf Stone Hammer) · 10% · 1개"
+1236,오거폰 | (Ogerpon) | 전설 · Hearthflame,cosmetic_form_inherits_generic,Ogerpon,"• 덩굴 (Vines) · 100% · 2~4개
+• 크리스탈 (Crystal) · 50% · 1~2개
+• 풀주얼 (Grass Gem) · 30% · 1개
+• 리프의 돌 망치 (Leaf Stone Hammer) · 10% · 1개"
+1237,오거폰 | (Ogerpon) | 전설 · Cornerstone,cosmetic_form_inherits_generic,Ogerpon,"• 덩굴 (Vines) · 100% · 2~4개
+• 크리스탈 (Crystal) · 50% · 1~2개
+• 풀주얼 (Grass Gem) · 30% · 1개
+• 리프의 돌 망치 (Leaf Stone Hammer) · 10% · 1개"
+1238,브리두라스 | (Archaludon),generic,Archaludon,"• 백금 주괴 (Platinum Ingot) · 100% · 1~3개
+• 네더라이트 주괴 (Netherite Ingot) · 50% · 1~2개
+• 드래곤주얼 (Dragon Gem) · 30% · 1~2개
+• 복합금속 (Metal Alloy) · 10% · 1개"
+1239,과미드라 | (Hydrapple),generic,Hydrapple,"• 사과 (Apple) · 100% · 2~8개
+• 설탕 (Sugar) · 50% · 2~5개
+• 풀주얼 (Grass Gem) · 30% · 1~2개
+• 드래곤주얼 (Dragon Gem) · 30% · 1~2개
+• 황금 사과 (Golden Apple) · 10% · 1~2개"
+1240,꿰뚫는화염 | (GougingFire),generic,GougingFire,"• 블레이즈 막대기 (Blaze Rod) · 100% · 2~4개
+• 드래곤주얼 (Dragon Gem) · 50% · 1~2개
+• 목탄 (Charcoal) · 10% · 1개"
+1241,날뛰는우레 | (RagingBolt),generic,RagingBolt,"• 발광석 (Glowstone) · 100% · 2~4개
+• 드래곤주얼 (Dragon Gem) · 50% · 1~2개
+• 자석 (Magnet) · 10% · 1개"
+1242,무쇠암석 | (IronBoulder),generic,IronBoulder,"• 윤나는 화강암 (Polished Granite) · 100% · 2~4개
+• 에스퍼주얼 (Psychic Gem) · 50% · 1~2개
+• 휘어진스푼 (Twisted Spoon) · 10% · 1개"
+1243,무쇠감투 | (IronCrown),generic,IronCrown,"• 철 블록 (Block of Iron) · 100% · 2~4개
+• 에스퍼주얼 (Psychic Gem) · 50% · 1~2개
+• 금속코트 (Metal Coat) · 10% · 1개"
+1244,테라파고스 | (Terapagos) | 전설,generic,Terapagos,"• 거북 인갑 (Turtle Scute) · 100% · 2~4개
+• 크리스탈 (Crystal) · 50% · 1~2개
+• 노말주얼 (Normal Gem) · 30% · 1~2개
+• 실크스카프 (Silk Scarf) · 10% · 1개"
+1245,복숭악동 | (Pecharunt) | 환상,generic,Pecharunt,"• 복슝열매 (Pecha Berry) · 100% · 2~4개
+• 체력 모치 (Health Mochi) · 50% · 1개
+• 근육 모치 (Muscle Mochi) · 50% · 1개
+• 저항 모치 (Resist Mochi) · 50% · 1개
+• 천재 모치 (Genius Mochi) · 50% · 1개
+• 영리한 모찌 (Clever Mochi) · 50% · 1개
+• 스위프트 모치 (Swift Mochi) · 50% · 1개
+• 독주얼 (Poison Gem) · 10% · 1개"
+1246,초로삐 | (Browt),no_drop_source,,없음 (Pixelmon 9.4.0 JAR에 처치 드랍 정의 없음)
+1247,포뭉이 | (Pombon),no_drop_source,,없음 (Pixelmon 9.4.0 JAR에 처치 드랍 정의 없음)
+1248,미초리 | (Gecqua),no_drop_source,,없음 (Pixelmon 9.4.0 JAR에 처치 드랍 정의 없음)
