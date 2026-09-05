@@ -868,8 +868,6 @@ function renderGuide(c,p){
  const biome=biomeIdx>=0?rows.slice(biomeIdx):[];
  
  const hero=guideFirst(top[0]||[]);
- const linkRow=top.find(r=>r.some(v=>guideText(v).includes("도감 시트로 이동")))||[];
- const linkText=guideFirst(linkRow);
  const infoHeadIdx=top.findIndex(r=>r.some(v=>guideText(v).includes("스폰 시간에 대한 정보"))&&r.some(v=>guideText(v).includes("확률에 대한 설명")));
  const timeTitleIdx=top.findIndex(r=>r.some(v=>guideText(v).includes("미니맵 시간"))||r.some(v=>guideText(v).includes("인게임 시간")));
  const tableHeadIdx=top.findIndex((r,i)=>i>timeTitleIdx&&guideRowTexts(r).filter(t=>t==="시간대").length>=2&&guideRowTexts(r).filter(t=>t==="시간").length>=2);
