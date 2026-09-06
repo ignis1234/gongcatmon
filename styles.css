@@ -400,3 +400,14 @@ html.auth-locked body {
   25% { transform: translateX(-7px); }
   75% { transform: translateX(7px); }
 }
+
+
+/* === Catch percentage 1:1 audit UI === */
+.catch-pill{margin-top:10px;display:flex;align-items:center;justify-content:center;gap:5px;padding:7px 9px;border:1px solid rgba(255,205,67,.28);border-radius:10px;background:rgba(255,195,35,.08);color:#e9edf6;font-size:12px;line-height:1.2}
+.catch-pill b{color:#ffd65c;font-size:13px;letter-spacing:.01em}
+.catch-detail-badge{display:inline-flex;align-items:center;gap:7px;margin-top:12px;padding:8px 11px;border:1px solid rgba(255,205,67,.35);border-radius:12px;background:rgba(255,195,35,.10);color:#eef2fa;font-size:13px}
+.catch-detail-badge strong{color:#ffd65c;font-size:15px}
+.catch-basis-note{margin:0 0 12px;padding:10px 12px;border:1px solid rgba(90,170,255,.18);border-radius:10px;background:rgba(55,125,210,.08);color:#aebbd0;font-size:12px;line-height:1.55}
+
+.mining-ball-recipe{margin-top:10px;padding:10px 12px;border:1px solid rgba(255,255,255,.09);border-radius:10px;background:rgba(255,255,255,.035);display:grid;gap:4px}.mining-ball-recipe strong{font-size:12px;color:var(--accent)}.mining-ball-recipe span{font-size:12px;line-height:1.55;color:var(--muted)}.recipe-slot-count{position:absolute;right:4px;bottom:3px;font-size:11px;padding:1px 4px;border-radius:6px;background:rgba(0,0,0,.72);color:#fff}
+

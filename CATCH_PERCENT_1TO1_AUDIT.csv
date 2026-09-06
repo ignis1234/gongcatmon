@@ -1,0 +1,1249 @@
+﻿site_row,dex,korean_name,english_name,form,base_capture_percent,jar_source,rate_source
+1,1,이상해씨,Bulbasaur,base,5.88%,data/pixelmon/species/001_bulbasaur.json,explicit
+2,2,이상해풀,Ivysaur,base,5.88%,data/pixelmon/species/002_ivysaur.json,explicit
+3,3,이상해꽃,Venusaur,base,5.88%,data/pixelmon/species/003_venusaur.json,explicit
+4,4,파이리,Charmander,base,5.88%,data/pixelmon/species/004_charmander.json,explicit
+5,5,리자드,Charmeleon,base,5.88%,data/pixelmon/species/005_charmeleon.json,explicit
+6,6,리자몽,Charizard,base,5.88%,data/pixelmon/species/006_charizard.json,explicit
+7,7,꼬부기,Squirtle,base,5.88%,data/pixelmon/species/007_squirtle.json,explicit
+8,8,어니부기,Wartortle,base,5.88%,data/pixelmon/species/008_wartortle.json,explicit
+9,9,거북왕,Blastoise,base,5.88%,data/pixelmon/species/009_blastoise.json,explicit
+10,10,캐터피,Caterpie,base,33.33%,data/pixelmon/species/010_caterpie.json,explicit
+11,11,단데기,Metapod,base,15.69%,data/pixelmon/species/011_metapod.json,explicit
+12,12,버터플,Butterfree,base,5.88%,data/pixelmon/species/012_butterfree.json,explicit
+13,13,뿔충이,Weedle,base,33.33%,data/pixelmon/species/013_weedle.json,explicit
+14,14,딱충이,Kakuna,base,15.69%,data/pixelmon/species/014_kakuna.json,explicit
+15,15,독침붕,Beedrill,base,5.88%,data/pixelmon/species/015_beedrill.json,explicit
+16,16,구구,Pidgey,base,33.33%,data/pixelmon/species/016_pidgey.json,explicit
+17,17,피죤,Pidgeotto,base,15.69%,data/pixelmon/species/017_pidgeotto.json,explicit
+18,18,피죤투,Pidgeot,base,5.88%,data/pixelmon/species/018_pidgeot.json,explicit
+19,19,꼬렛,Rattata,base,33.33%,data/pixelmon/species/019_rattata.json,explicit
+20,19,꼬렛,Rattata,alolan,33.33%,data/pixelmon/species/019_rattata.json,inherited from species/base Stats
+21,20,레트라,Raticate,base,16.60%,data/pixelmon/species/020_raticate.json,explicit
+22,20,레트라,Raticate,alolan,16.60%,data/pixelmon/species/020_raticate.json,inherited from species/base Stats
+23,21,깨비참,Spearow,base,33.33%,data/pixelmon/species/021_spearow.json,explicit
+24,22,깨비드릴조,Fearow,base,11.76%,data/pixelmon/species/022_fearow.json,explicit
+25,23,아보,Ekans,base,33.33%,data/pixelmon/species/023_ekans.json,explicit
+26,24,아보크,Arbok,base,11.76%,data/pixelmon/species/024_arbok.json,explicit
+27,25,피카츄,Pikachu,base,24.84%,data/pixelmon/species/025_pikachu.json,explicit
+28,25,피카츄,Pikachu,belle,24.84%,data/pixelmon/species/025_pikachu.json,inherited from species/base Stats
+29,25,피카츄,Pikachu,cosplay,24.84%,data/pixelmon/species/025_pikachu.json,inherited from species/base Stats
+30,25,피카츄,Pikachu,phd,24.84%,data/pixelmon/species/025_pikachu.json,inherited from species/base Stats
+31,25,피카츄,Pikachu,popstar,24.84%,data/pixelmon/species/025_pikachu.json,inherited from species/base Stats
+32,25,피카츄,Pikachu,rockstar,24.84%,data/pixelmon/species/025_pikachu.json,inherited from species/base Stats
+33,25,피카츄,Pikachu,libre,24.84%,data/pixelmon/species/025_pikachu.json,inherited from species/base Stats
+34,26,라이츄,Raichu,base,9.80%,data/pixelmon/species/026_raichu.json,explicit
+35,26,라이츄,Raichu,alolan,9.80%,data/pixelmon/species/026_raichu.json,inherited from species/base Stats
+36,27,모래두지,Sandshrew,base,33.33%,data/pixelmon/species/027_sandshrew.json,explicit
+37,27,모래두지,Sandshrew,alolan,33.33%,data/pixelmon/species/027_sandshrew.json,inherited from species/base Stats
+38,28,고지,Sandslash,base,11.76%,data/pixelmon/species/028_sandslash.json,explicit
+39,28,고지,Sandslash,alolan,11.76%,data/pixelmon/species/028_sandslash.json,inherited from species/base Stats
+40,29,니드런♀,Nidoranfemale,base,30.72%,data/pixelmon/species/029_nidoranfemale.json,explicit
+41,30,니드리나,Nidorina,base,15.69%,data/pixelmon/species/030_nidorina.json,explicit
+42,31,니드퀸,Nidoqueen,base,5.88%,data/pixelmon/species/031_nidoqueen.json,explicit
+43,32,니드런♂,Nidoranmale,base,30.72%,data/pixelmon/species/032_nidoranmale.json,explicit
+44,33,니드리노,Nidorino,base,15.69%,data/pixelmon/species/033_nidorino.json,explicit
+45,34,니드킹,Nidoking,base,5.88%,data/pixelmon/species/034_nidoking.json,explicit
+46,35,삐삐,Clefairy,base,19.61%,data/pixelmon/species/035_clefairy.json,explicit
+47,36,픽시,Clefable,base,3.27%,data/pixelmon/species/036_clefable.json,explicit
+48,37,식스테일,Vulpix,base,24.84%,data/pixelmon/species/037_vulpix.json,explicit
+49,37,식스테일,Vulpix,alolan,24.84%,data/pixelmon/species/037_vulpix.json,inherited from species/base Stats
+50,38,나인테일,Ninetales,base,9.80%,data/pixelmon/species/038_ninetales.json,explicit
+51,38,나인테일,Ninetales,alolan,9.80%,data/pixelmon/species/038_ninetales.json,inherited from species/base Stats
+52,39,푸린,Jigglypuff,base,22.22%,data/pixelmon/species/039_jigglypuff.json,explicit
+53,40,푸크린,Wigglytuff,base,6.54%,data/pixelmon/species/040_wigglytuff.json,explicit
+54,41,주뱃,Zubat,base,33.33%,data/pixelmon/species/041_zubat.json,explicit
+55,42,골뱃,Golbat,base,11.76%,data/pixelmon/species/042_golbat.json,explicit
+56,43,뚜벅쵸,Oddish,base,33.33%,data/pixelmon/species/043_oddish.json,explicit
+57,44,냄새꼬,Gloom,base,15.69%,data/pixelmon/species/044_gloom.json,explicit
+58,45,라플레시아,Vileplume,base,5.88%,data/pixelmon/species/045_vileplume.json,explicit
+59,46,파라스,Paras,base,24.84%,data/pixelmon/species/046_paras.json,explicit
+60,47,파라섹트,Parasect,base,9.80%,data/pixelmon/species/047_parasect.json,explicit
+61,48,콘팡,Venonat,base,24.84%,data/pixelmon/species/048_venonat.json,explicit
+62,49,도나리,Venomoth,base,9.80%,data/pixelmon/species/049_venomoth.json,explicit
+63,50,디그다,Diglett,base,33.33%,data/pixelmon/species/050_diglett.json,explicit
+64,50,디그다,Diglett,alolan,33.33%,data/pixelmon/species/050_diglett.json,inherited from species/base Stats
+65,51,닥트리오,Dugtrio,base,6.54%,data/pixelmon/species/051_dugtrio.json,explicit
+66,51,닥트리오,Dugtrio,alolan,6.54%,data/pixelmon/species/051_dugtrio.json,inherited from species/base Stats
+67,52,나옹,Meowth,base,33.33%,data/pixelmon/species/052_meowth.json,explicit
+68,52,나옹,Meowth,alolan,33.33%,data/pixelmon/species/052_meowth.json,inherited from species/base Stats
+69,52,나옹,Meowth,galarian,33.33%,data/pixelmon/species/052_meowth.json,inherited from species/base Stats
+70,53,페르시온,Persian,base,11.76%,data/pixelmon/species/053_persian.json,explicit
+71,53,페르시온,Persian,alolan,11.76%,data/pixelmon/species/053_persian.json,inherited from species/base Stats
+72,54,고라파덕,Psyduck,base,24.84%,data/pixelmon/species/054_psyduck.json,explicit
+73,55,골덕,Golduck,base,9.80%,data/pixelmon/species/055_golduck.json,explicit
+74,56,망키,Mankey,base,24.84%,data/pixelmon/species/056_mankey.json,explicit
+75,57,성원숭,Primeape,base,9.80%,data/pixelmon/species/057_primeape.json,explicit
+76,58,가디,Growlithe,base,24.84%,data/pixelmon/species/058_growlithe.json,explicit
+77,58,가디,Growlithe,hisuian,24.84%,data/pixelmon/species/058_growlithe.json,explicit
+78,59,윈디,Arcanine,base,9.80%,data/pixelmon/species/059_arcanine.json,explicit
+79,59,윈디,Arcanine,hisuian,9.80%,data/pixelmon/species/059_arcanine.json,explicit
+80,60,발챙이,Poliwag,base,33.33%,data/pixelmon/species/060_poliwag.json,explicit
+81,61,슈륙챙이,Poliwhirl,base,15.69%,data/pixelmon/species/061_poliwhirl.json,explicit
+82,62,강챙이,Poliwrath,base,5.88%,data/pixelmon/species/062_poliwrath.json,explicit
+83,63,캐이시,Abra,base,26.15%,data/pixelmon/species/063_abra.json,explicit
+84,64,윤겔라,Kadabra,base,13.07%,data/pixelmon/species/064_kadabra.json,explicit
+85,65,후딘,Alakazam,base,6.54%,data/pixelmon/species/065_alakazam.json,explicit
+86,66,알통몬,Machop,base,23.53%,data/pixelmon/species/066_machop.json,explicit
+87,67,근육몬,Machoke,base,11.76%,data/pixelmon/species/067_machoke.json,explicit
+88,68,괴력몬,Machamp,base,5.88%,data/pixelmon/species/068_machamp.json,explicit
+89,69,모다피,Bellsprout,base,33.33%,data/pixelmon/species/069_bellsprout.json,explicit
+90,70,우츠동,Weepinbell,base,15.69%,data/pixelmon/species/070_weepinbell.json,explicit
+91,71,우츠보트,Victreebel,base,5.88%,data/pixelmon/species/071_victreebel.json,explicit
+92,72,왕눈해,Tentacool,base,24.84%,data/pixelmon/species/072_tentacool.json,explicit
+93,73,독파리,Tentacruel,base,7.84%,data/pixelmon/species/073_tentacruel.json,explicit
+94,74,꼬마돌,Geodude,base,33.33%,data/pixelmon/species/074_geodude.json,explicit
+95,74,꼬마돌,Geodude,alolan,33.33%,data/pixelmon/species/074_geodude.json,inherited from species/base Stats
+96,75,데구리,Graveler,base,15.69%,data/pixelmon/species/075_graveler.json,explicit
+97,75,데구리,Graveler,alolan,15.69%,data/pixelmon/species/075_graveler.json,inherited from species/base Stats
+98,76,딱구리,Golem,base,5.88%,data/pixelmon/species/076_golem.json,explicit
+99,76,딱구리,Golem,alolan,5.88%,data/pixelmon/species/076_golem.json,inherited from species/base Stats
+100,77,포니타,Ponyta,base,24.84%,data/pixelmon/species/077_ponyta.json,explicit
+101,77,포니타,Ponyta,galarian,24.84%,data/pixelmon/species/077_ponyta.json,inherited from species/base Stats
+102,78,날쌩마,Rapidash,base,7.84%,data/pixelmon/species/078_rapidash.json,explicit
+103,78,날쌩마,Rapidash,galarian,7.84%,data/pixelmon/species/078_rapidash.json,inherited from species/base Stats
+104,79,야돈,Slowpoke,base,24.84%,data/pixelmon/species/079_slowpoke.json,explicit
+105,79,야돈,Slowpoke,galarian,24.84%,data/pixelmon/species/079_slowpoke.json,inherited from species/base Stats
+106,80,야도란,Slowbro,base,9.80%,data/pixelmon/species/080_slowbro.json,explicit
+107,80,야도란,Slowbro,galarian,9.80%,data/pixelmon/species/080_slowbro.json,inherited from species/base Stats
+108,81,코일,Magnemite,base,24.84%,data/pixelmon/species/081_magnemite.json,explicit
+109,82,레어코일,Magneton,base,7.84%,data/pixelmon/species/082_magneton.json,explicit
+110,83,파오리,Farfetchd,base,5.88%,data/pixelmon/species/083_farfetchd.json,explicit
+111,83,파오리,Farfetchd,galarian,5.88%,data/pixelmon/species/083_farfetchd.json,inherited from species/base Stats
+112,84,두두,Doduo,base,24.84%,data/pixelmon/species/084_doduo.json,explicit
+113,85,두트리오,Dodrio,base,5.88%,data/pixelmon/species/085_dodrio.json,explicit
+114,86,쥬쥬,Seel,base,24.84%,data/pixelmon/species/086_seel.json,explicit
+115,87,쥬레곤,Dewgong,base,9.80%,data/pixelmon/species/087_dewgong.json,explicit
+116,88,질퍽이,Grimer,base,24.84%,data/pixelmon/species/088_grimer.json,explicit
+117,88,질퍽이,Grimer,alolan,24.84%,data/pixelmon/species/088_grimer.json,inherited from species/base Stats
+118,89,질뻐기,Muk,base,9.80%,data/pixelmon/species/089_muk.json,explicit
+119,89,질뻐기,Muk,alolan,9.80%,data/pixelmon/species/089_muk.json,inherited from species/base Stats
+120,90,셀러,Shellder,base,24.84%,data/pixelmon/species/090_shellder.json,explicit
+121,91,파르셀,Cloyster,base,7.84%,data/pixelmon/species/091_cloyster.json,explicit
+122,92,고오스,Gastly,base,24.84%,data/pixelmon/species/092_gastly.json,explicit
+123,93,고우스트,Haunter,base,11.76%,data/pixelmon/species/093_haunter.json,explicit
+124,94,팬텀,Gengar,base,5.88%,data/pixelmon/species/094_gengar.json,explicit
+125,95,롱스톤,Onix,base,5.88%,data/pixelmon/species/095_onix.json,explicit
+126,96,슬리프,Drowzee,base,24.84%,data/pixelmon/species/096_drowzee.json,explicit
+127,97,슬리퍼,Hypno,base,9.80%,data/pixelmon/species/097_hypno.json,explicit
+128,98,크랩,Krabby,base,29.41%,data/pixelmon/species/098_krabby.json,explicit
+129,99,킹크랩,Kingler,base,7.84%,data/pixelmon/species/099_kingler.json,explicit
+130,100,찌리리공,Voltorb,base,24.84%,data/pixelmon/species/100_voltorb.json,explicit
+131,100,찌리리공,Voltorb,hisuian,24.84%,data/pixelmon/species/100_voltorb.json,explicit
+132,101,붐볼,Electrode,base,7.84%,data/pixelmon/species/101_electrode.json,explicit
+133,101,붐볼,Electrode,hisuian,7.84%,data/pixelmon/species/101_electrode.json,explicit
+134,102,아라리,Exeggcute,base,11.76%,data/pixelmon/species/102_exeggcute.json,explicit
+135,103,나시,Exeggutor,base,5.88%,data/pixelmon/species/103_exeggutor.json,explicit
+136,103,나시,Exeggutor,alolan,5.88%,data/pixelmon/species/103_exeggutor.json,inherited from species/base Stats
+137,104,탕구리,Cubone,base,24.84%,data/pixelmon/species/104_cubone.json,explicit
+138,105,텅구리,Marowak,base,9.80%,data/pixelmon/species/105_marowak.json,explicit
+139,105,텅구리,Marowak,alolan,9.80%,data/pixelmon/species/105_marowak.json,inherited from species/base Stats
+140,106,시라소몬,Hitmonlee,base,5.88%,data/pixelmon/species/106_hitmonlee.json,explicit
+141,107,홍수몬,Hitmonchan,base,5.88%,data/pixelmon/species/107_hitmonchan.json,explicit
+142,108,내루미,Lickitung,base,5.88%,data/pixelmon/species/108_lickitung.json,explicit
+143,109,또가스,Koffing,base,24.84%,data/pixelmon/species/109_koffing.json,explicit
+144,110,또도가스,Weezing,base,7.84%,data/pixelmon/species/110_weezing.json,explicit
+145,110,또도가스,Weezing,galarian,7.84%,data/pixelmon/species/110_weezing.json,inherited from species/base Stats
+146,111,뿔카노,Rhyhorn,base,15.69%,data/pixelmon/species/111_rhyhorn.json,explicit
+147,112,코뿌리,Rhydon,base,7.84%,data/pixelmon/species/112_rhydon.json,explicit
+148,113,럭키,Chansey,base,3.92%,data/pixelmon/species/113_chansey.json,explicit
+149,114,덩쿠리,Tangela,base,5.88%,data/pixelmon/species/114_tangela.json,explicit
+150,115,캥카,Kangaskhan,base,5.88%,data/pixelmon/species/115_kangaskhan.json,explicit
+151,116,쏘드라,Horsea,base,29.41%,data/pixelmon/species/116_horsea.json,explicit
+152,117,시드라,Seadra,base,9.80%,data/pixelmon/species/117_seadra.json,explicit
+153,118,콘치,Goldeen,base,29.41%,data/pixelmon/species/118_goldeen.json,explicit
+154,119,왕콘치,Seaking,base,7.84%,data/pixelmon/species/119_seaking.json,explicit
+155,120,별가사리,Staryu,base,29.41%,data/pixelmon/species/120_staryu.json,explicit
+156,121,아쿠스타,Starmie,base,7.84%,data/pixelmon/species/121_starmie.json,explicit
+157,122,마임맨,MrMime,base,5.88%,data/pixelmon/species/122_mrmime.json,explicit
+158,122,마임맨,MrMime,galarian,5.88%,data/pixelmon/species/122_mrmime.json,inherited from species/base Stats
+159,123,스라크,Scyther,base,5.88%,data/pixelmon/species/123_scyther.json,explicit
+160,124,루주라,Jynx,base,5.88%,data/pixelmon/species/124_jynx.json,explicit
+161,125,에레브,Electabuzz,base,5.88%,data/pixelmon/species/125_electabuzz.json,explicit
+162,126,마그마,Magmar,base,5.88%,data/pixelmon/species/126_magmar.json,explicit
+163,127,쁘사이저,Pinsir,base,5.88%,data/pixelmon/species/127_pinsir.json,explicit
+164,128,켄타로스,Tauros,base,5.88%,data/pixelmon/species/128_tauros.json,explicit
+165,128,켄타로스,Tauros,paldean_combat,5.88%,data/pixelmon/species/128_tauros.json,inherited from species/base Stats
+166,128,켄타로스,Tauros,paldean_blaze,5.88%,data/pixelmon/species/128_tauros.json,inherited from species/base Stats
+167,128,켄타로스,Tauros,paldean_aqua,5.88%,data/pixelmon/species/128_tauros.json,inherited from species/base Stats
+168,129,잉어킹,Magikarp,base,33.33%,data/pixelmon/species/129_magikarp.json,explicit
+169,130,갸라도스,Gyarados,base,5.88%,data/pixelmon/species/130_gyarados.json,explicit
+170,131,라프라스,Lapras,base,5.88%,data/pixelmon/species/131_lapras.json,explicit
+171,132,메타몽,Ditto,base,4.58%,data/pixelmon/species/132_ditto.json,explicit
+172,133,이브이,Eevee,base,5.88%,data/pixelmon/species/133_eevee.json,explicit
+173,134,샤미드,Vaporeon,base,5.88%,data/pixelmon/species/134_vaporeon.json,explicit
+174,135,쥬피썬더,Jolteon,base,5.88%,data/pixelmon/species/135_jolteon.json,explicit
+175,136,부스터,Flareon,base,5.88%,data/pixelmon/species/136_flareon.json,explicit
+176,137,폴리곤,Porygon,base,5.88%,data/pixelmon/species/137_porygon.json,explicit
+177,138,암나이트,Omanyte,base,5.88%,data/pixelmon/species/138_omanyte.json,explicit
+178,139,암스타,Omastar,base,5.88%,data/pixelmon/species/139_omastar.json,explicit
+179,140,투구,Kabuto,base,5.88%,data/pixelmon/species/140_kabuto.json,explicit
+180,141,투구푸스,Kabutops,base,5.88%,data/pixelmon/species/141_kabutops.json,explicit
+181,142,프테라,Aerodactyl,base,5.88%,data/pixelmon/species/142_aerodactyl.json,explicit
+182,143,잠만보,Snorlax,base,3.27%,data/pixelmon/species/143_snorlax.json,explicit
+183,144,프리져,Articuno,base,0.39%,data/pixelmon/species/144_articuno.json,explicit
+184,144,프리져,Articuno,galarian,0.39%,data/pixelmon/species/144_articuno.json,inherited from species/base Stats
+185,145,썬더,Zapdos,base,0.39%,data/pixelmon/species/145_zapdos.json,explicit
+186,145,썬더,Zapdos,galarian,0.39%,data/pixelmon/species/145_zapdos.json,inherited from species/base Stats
+187,146,파이어,Moltres,base,0.39%,data/pixelmon/species/146_moltres.json,explicit
+188,146,파이어,Moltres,galarian,0.39%,data/pixelmon/species/146_moltres.json,inherited from species/base Stats
+189,147,미뇽,Dratini,base,5.88%,data/pixelmon/species/147_dratini.json,explicit
+190,148,신뇽,Dragonair,base,5.88%,data/pixelmon/species/148_dragonair.json,explicit
+191,149,망나뇽,Dragonite,base,5.88%,data/pixelmon/species/149_dragonite.json,explicit
+192,149,망나뇽,Dragonite,creator,5.88%,data/pixelmon/species/149_dragonite.json,inherited from species/base Stats
+193,150,뮤츠,Mewtwo,base,0.39%,data/pixelmon/species/150_mewtwo.json,explicit
+194,151,뮤,Mew,base,5.88%,data/pixelmon/species/151_mew.json,explicit
+195,152,치코리타,Chikorita,base,5.88%,data/pixelmon/species/152_chikorita.json,explicit
+196,153,베이리프,Bayleef,base,5.88%,data/pixelmon/species/153_bayleef.json,explicit
+197,154,메가니움,Meganium,base,5.88%,data/pixelmon/species/154_meganium.json,explicit
+198,155,브케인,Cyndaquil,base,5.88%,data/pixelmon/species/155_cyndaquil.json,explicit
+199,156,마그케인,Quilava,base,5.88%,data/pixelmon/species/156_quilava.json,explicit
+200,157,블레이범,Typhlosion,base,5.88%,data/pixelmon/species/157_typhlosion.json,explicit
+201,157,블레이범,Typhlosion,hisuian,5.88%,data/pixelmon/species/157_typhlosion.json,explicit
+202,158,리아코,Totodile,base,5.88%,data/pixelmon/species/158_totodile.json,explicit
+203,159,엘리게이,Croconaw,base,5.88%,data/pixelmon/species/159_croconaw.json,explicit
+204,160,장크로다일,Feraligatr,base,5.88%,data/pixelmon/species/160_feraligatr.json,explicit
+205,161,꼬리선,Sentret,base,33.33%,data/pixelmon/species/161_sentret.json,explicit
+206,162,다꼬리,Furret,base,11.76%,data/pixelmon/species/162_furret.json,explicit
+207,163,부우부,Hoothoot,base,33.33%,data/pixelmon/species/163_hoothoot.json,explicit
+208,164,야부엉,Noctowl,base,11.76%,data/pixelmon/species/164_noctowl.json,explicit
+209,165,레디바,Ledyba,base,33.33%,data/pixelmon/species/165_ledyba.json,explicit
+210,166,레디안,Ledian,base,11.76%,data/pixelmon/species/166_ledian.json,explicit
+211,167,페이검,Spinarak,base,33.33%,data/pixelmon/species/167_spinarak.json,explicit
+212,168,아리아도스,Ariados,base,11.76%,data/pixelmon/species/168_ariados.json,explicit
+213,169,크로뱃,Crobat,base,11.76%,data/pixelmon/species/169_crobat.json,explicit
+214,170,초라기,Chinchou,base,24.84%,data/pixelmon/species/170_chinchou.json,explicit
+215,171,랜턴,Lanturn,base,9.80%,data/pixelmon/species/171_lanturn.json,explicit
+216,172,피츄,Pichu,base,24.84%,data/pixelmon/species/172_pichu.json,explicit
+217,172,피츄,Pichu,spiky,24.84%,data/pixelmon/species/172_pichu.json,inherited from species/base Stats
+218,173,삐,Cleffa,base,19.61%,data/pixelmon/species/173_cleffa.json,explicit
+219,174,푸푸린,Igglybuff,base,22.22%,data/pixelmon/species/174_igglybuff.json,explicit
+220,175,토게피,Togepi,base,24.84%,data/pixelmon/species/175_togepi.json,explicit
+221,176,토게틱,Togetic,base,9.80%,data/pixelmon/species/176_togetic.json,explicit
+222,177,네이티,Natu,base,24.84%,data/pixelmon/species/177_natu.json,explicit
+223,178,네이티오,Xatu,base,9.80%,data/pixelmon/species/178_xatu.json,explicit
+224,179,메리프,Mareep,base,30.72%,data/pixelmon/species/179_mareep.json,explicit
+225,179,메리프,Mareep,shorn,30.72%,data/pixelmon/species/179_mareep.json,inherited from species/base Stats
+226,180,보송송,Flaaffy,base,15.69%,data/pixelmon/species/180_flaaffy.json,explicit
+227,181,전룡,Ampharos,base,5.88%,data/pixelmon/species/181_ampharos.json,explicit
+228,182,아르코,Bellossom,base,5.88%,data/pixelmon/species/182_bellossom.json,explicit
+229,183,마릴,Marill,base,24.84%,data/pixelmon/species/183_marill.json,explicit
+230,184,마릴리,Azumarill,base,9.80%,data/pixelmon/species/184_azumarill.json,explicit
+231,185,꼬지모,Sudowoodo,base,8.49%,data/pixelmon/species/185_sudowoodo.json,explicit
+232,186,왕구리,Politoed,base,5.88%,data/pixelmon/species/186_politoed.json,explicit
+233,187,통통코,Hoppip,base,33.33%,data/pixelmon/species/187_hoppip.json,explicit
+234,188,두코,Skiploom,base,15.69%,data/pixelmon/species/188_skiploom.json,explicit
+235,189,솜솜코,Jumpluff,base,5.88%,data/pixelmon/species/189_jumpluff.json,explicit
+236,190,에이팜,Aipom,base,5.88%,data/pixelmon/species/190_aipom.json,explicit
+237,191,해너츠,Sunkern,base,30.72%,data/pixelmon/species/191_sunkern.json,explicit
+238,192,해루미,Sunflora,base,15.69%,data/pixelmon/species/192_sunflora.json,explicit
+239,193,왕자리,Yanma,base,9.80%,data/pixelmon/species/193_yanma.json,explicit
+240,194,우파,Wooper,base,33.33%,data/pixelmon/species/194_wooper.json,explicit
+241,194,우파,Wooper,paldean,33.33%,data/pixelmon/species/194_wooper.json,explicit
+242,195,누오,Quagsire,base,11.76%,data/pixelmon/species/195_quagsire.json,explicit
+243,196,에브이,Espeon,base,5.88%,data/pixelmon/species/196_espeon.json,explicit
+244,197,블래키,Umbreon,base,5.88%,data/pixelmon/species/197_umbreon.json,explicit
+245,198,니로우,Murkrow,base,3.92%,data/pixelmon/species/198_murkrow.json,explicit
+246,199,야도킹,Slowking,base,9.15%,data/pixelmon/species/199_slowking.json,explicit
+247,199,야도킹,Slowking,galarian,9.15%,data/pixelmon/species/199_slowking.json,inherited from species/base Stats
+248,200,무우마,Misdreavus,base,5.88%,data/pixelmon/species/200_misdreavus.json,explicit
+249,201,안농,Unown,a,29.41%,data/pixelmon/species/201_unown.json,explicit
+250,201,안농,Unown,b,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+251,201,안농,Unown,c,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+252,201,안농,Unown,d,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+253,201,안농,Unown,e,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+254,201,안농,Unown,f,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+255,201,안농,Unown,g,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+256,201,안농,Unown,h,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+257,201,안농,Unown,i,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+258,201,안농,Unown,j,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+259,201,안농,Unown,k,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+260,201,안농,Unown,l,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+261,201,안농,Unown,m,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+262,201,안농,Unown,n,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+263,201,안농,Unown,o,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+264,201,안농,Unown,p,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+265,201,안농,Unown,q,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+266,201,안농,Unown,r,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+267,201,안농,Unown,s,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+268,201,안농,Unown,t,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+269,201,안농,Unown,u,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+270,201,안농,Unown,v,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+271,201,안농,Unown,w,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+272,201,안농,Unown,x,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+273,201,안농,Unown,y,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+274,201,안농,Unown,z,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+275,201,안농,Unown,question,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+276,201,안농,Unown,exclamation,29.41%,data/pixelmon/species/201_unown.json,inherited from species/base Stats
+277,202,마자용,Wobbuffet,base,5.88%,data/pixelmon/species/202_wobbuffet.json,explicit
+278,203,키링키,Girafarig,base,7.84%,data/pixelmon/species/203_girafarig.json,explicit
+279,204,피콘,Pineco,base,24.84%,data/pixelmon/species/204_pineco.json,explicit
+280,205,쏘콘,Forretress,base,9.80%,data/pixelmon/species/205_forretress.json,explicit
+281,206,노고치,Dunsparce,base,24.84%,data/pixelmon/species/206_dunsparce.json,explicit
+282,207,글라이거,Gligar,base,7.84%,data/pixelmon/species/207_gligar.json,explicit
+283,208,강철톤,Steelix,base,3.27%,data/pixelmon/species/208_steelix.json,explicit
+284,209,블루,Snubbull,base,24.84%,data/pixelmon/species/209_snubbull.json,explicit
+285,210,그랑블루,Granbull,base,9.80%,data/pixelmon/species/210_granbull.json,explicit
+286,211,침바루,Qwilfish,base,5.88%,data/pixelmon/species/211_qwilfish.json,explicit
+287,211,침바루,Qwilfish,hisuian,7.84%,data/pixelmon/species/211_qwilfish.json,explicit
+288,212,핫삼,Scizor,base,3.27%,data/pixelmon/species/212_scizor.json,explicit
+289,213,단단지,Shuckle,base,24.84%,data/pixelmon/species/213_shuckle.json,explicit
+290,214,헤라크로스,Heracross,base,5.88%,data/pixelmon/species/214_heracross.json,explicit
+291,215,포푸니,Sneasel,base,7.84%,data/pixelmon/species/215_sneasel.json,explicit
+292,215,포푸니,Sneasel,hisuian,7.84%,data/pixelmon/species/215_sneasel.json,explicit
+293,216,깜지곰,Teddiursa,base,15.69%,data/pixelmon/species/216_teddiursa.json,explicit
+294,217,링곰,Ursaring,base,7.84%,data/pixelmon/species/217_ursaring.json,explicit
+295,218,마그마그,Slugma,base,24.84%,data/pixelmon/species/218_slugma.json,explicit
+296,219,마그카르고,Magcargo,base,9.80%,data/pixelmon/species/219_magcargo.json,explicit
+297,220,꾸꾸리,Swinub,base,29.41%,data/pixelmon/species/220_swinub.json,explicit
+298,221,메꾸리,Piloswine,base,9.80%,data/pixelmon/species/221_piloswine.json,explicit
+299,222,코산호,Corsola,base,7.84%,data/pixelmon/species/222_corsola.json,explicit
+300,222,코산호,Corsola,galarian,7.84%,data/pixelmon/species/222_corsola.json,inherited from species/base Stats
+301,223,총어,Remoraid,base,24.84%,data/pixelmon/species/223_remoraid.json,explicit
+302,224,대포무노,Octillery,base,9.80%,data/pixelmon/species/224_octillery.json,explicit
+303,225,딜리버드,Delibird,base,5.88%,data/pixelmon/species/225_delibird.json,explicit
+304,226,만타인,Mantine,base,3.27%,data/pixelmon/species/226_mantine.json,explicit
+305,227,무장조,Skarmory,base,3.27%,data/pixelmon/species/227_skarmory.json,explicit
+306,228,델빌,Houndour,base,15.69%,data/pixelmon/species/228_houndour.json,explicit
+307,229,헬가,Houndoom,base,5.88%,data/pixelmon/species/229_houndoom.json,explicit
+308,230,킹드라,Kingdra,base,5.88%,data/pixelmon/species/230_kingdra.json,explicit
+309,231,코코리,Phanpy,base,15.69%,data/pixelmon/species/231_phanpy.json,explicit
+310,232,코리갑,Donphan,base,7.84%,data/pixelmon/species/232_donphan.json,explicit
+311,233,폴리곤2,Porygon2,base,5.88%,data/pixelmon/species/233_porygon2.json,explicit
+312,234,노라키,Stantler,base,5.88%,data/pixelmon/species/234_stantler.json,explicit
+313,235,루브도,Smeargle,base,5.88%,data/pixelmon/species/235_smeargle.json,explicit
+314,236,배루키,Tyrogue,base,9.80%,data/pixelmon/species/236_tyrogue.json,explicit
+315,237,카포에라,Hitmontop,base,5.88%,data/pixelmon/species/237_hitmontop.json,explicit
+316,238,뽀뽀라,Smoochum,base,5.88%,data/pixelmon/species/238_smoochum.json,explicit
+317,239,에레키드,Elekid,base,5.88%,data/pixelmon/species/239_elekid.json,explicit
+318,240,마그비,Magby,base,5.88%,data/pixelmon/species/240_magby.json,explicit
+319,241,밀탱크,Miltank,base,5.88%,data/pixelmon/species/241_miltank.json,explicit
+320,242,해피너스,Blissey,base,3.92%,data/pixelmon/species/242_blissey.json,explicit
+321,243,라이코,Raikou,base,0.39%,data/pixelmon/species/243_raikou.json,explicit
+322,244,앤테이,Entei,base,0.39%,data/pixelmon/species/244_entei.json,explicit
+323,245,스이쿤,Suicune,base,0.39%,data/pixelmon/species/245_suicune.json,explicit
+324,246,애버라스,Larvitar,base,5.88%,data/pixelmon/species/246_larvitar.json,explicit
+325,247,데기라스,Pupitar,base,5.88%,data/pixelmon/species/247_pupitar.json,explicit
+326,248,마기라스,Tyranitar,base,5.88%,data/pixelmon/species/248_tyranitar.json,explicit
+327,249,루기아,Lugia,base,0.39%,data/pixelmon/species/249_lugia.json,explicit
+328,250,Ho-Oh,Ho-Oh,base,0.39%,data/pixelmon/species/250_hooh.json,explicit
+329,251,세레비,Celebi,base,5.88%,data/pixelmon/species/251_celebi.json,explicit
+330,252,나무지기,Treecko,base,5.88%,data/pixelmon/species/252_treecko.json,explicit
+331,253,나무돌이,Grovyle,base,5.88%,data/pixelmon/species/253_grovyle.json,explicit
+332,254,나무킹,Sceptile,base,5.88%,data/pixelmon/species/254_sceptile.json,explicit
+333,255,아차모,Torchic,base,5.88%,data/pixelmon/species/255_torchic.json,explicit
+334,256,영치코,Combusken,base,5.88%,data/pixelmon/species/256_combusken.json,explicit
+335,257,번치코,Blaziken,base,5.88%,data/pixelmon/species/257_blaziken.json,explicit
+336,258,물짱이,Mudkip,base,5.88%,data/pixelmon/species/258_mudkip.json,explicit
+337,259,늪짱이,Marshtomp,base,5.88%,data/pixelmon/species/259_marshtomp.json,explicit
+338,260,대짱이,Swampert,base,5.88%,data/pixelmon/species/260_swampert.json,explicit
+339,261,포챠나,Poochyena,base,33.33%,data/pixelmon/species/261_poochyena.json,explicit
+340,262,그라에나,Mightyena,base,16.60%,data/pixelmon/species/262_mightyena.json,explicit
+341,263,지그제구리,Zigzagoon,base,33.33%,data/pixelmon/species/263_zigzagoon.json,explicit
+342,263,지그제구리,Zigzagoon,galarian,33.33%,data/pixelmon/species/263_zigzagoon.json,inherited from species/base Stats
+343,264,직구리,Linoone,base,11.76%,data/pixelmon/species/264_linoone.json,explicit
+344,264,직구리,Linoone,galarian,11.76%,data/pixelmon/species/264_linoone.json,inherited from species/base Stats
+345,265,개무소,Wurmple,base,33.33%,data/pixelmon/species/265_wurmple.json,explicit
+346,266,실쿤,Silcoon,base,15.69%,data/pixelmon/species/266_silcoon.json,explicit
+347,267,뷰티플라이,Beautifly,base,5.88%,data/pixelmon/species/267_beautifly.json,explicit
+348,268,카스쿤,Cascoon,base,15.69%,data/pixelmon/species/268_cascoon.json,explicit
+349,269,독케일,Dustox,base,5.88%,data/pixelmon/species/269_dustox.json,explicit
+350,270,연꽃몬,Lotad,base,33.33%,data/pixelmon/species/270_lotad.json,explicit
+351,271,로토스,Lombre,base,15.69%,data/pixelmon/species/271_lombre.json,explicit
+352,272,로파파,Ludicolo,base,5.88%,data/pixelmon/species/272_ludicolo.json,explicit
+353,273,도토링,Seedot,base,33.33%,data/pixelmon/species/273_seedot.json,explicit
+354,274,잎새코,Nuzleaf,base,15.69%,data/pixelmon/species/274_nuzleaf.json,explicit
+355,275,다탱구,Shiftry,base,5.88%,data/pixelmon/species/275_shiftry.json,explicit
+356,276,테일로,Taillow,base,26.15%,data/pixelmon/species/276_taillow.json,explicit
+357,277,스왈로,Swellow,base,5.88%,data/pixelmon/species/277_swellow.json,explicit
+358,278,갈모매,Wingull,base,24.84%,data/pixelmon/species/278_wingull.json,explicit
+359,279,패리퍼,Pelipper,base,5.88%,data/pixelmon/species/279_pelipper.json,explicit
+360,280,랄토스,Ralts,base,30.72%,data/pixelmon/species/280_ralts.json,explicit
+361,281,킬리아,Kirlia,base,15.69%,data/pixelmon/species/281_kirlia.json,explicit
+362,282,가디안,Gardevoir,base,5.88%,data/pixelmon/species/282_gardevoir.json,explicit
+363,283,비구술,Surskit,base,26.15%,data/pixelmon/species/283_surskit.json,explicit
+364,284,비나방,Masquerain,base,9.80%,data/pixelmon/species/284_masquerain.json,explicit
+365,285,버섯꼬,Shroomish,base,33.33%,data/pixelmon/species/285_shroomish.json,explicit
+366,286,버섯모,Breloom,base,11.76%,data/pixelmon/species/286_breloom.json,explicit
+367,287,게을로,Slakoth,base,33.33%,data/pixelmon/species/287_slakoth.json,explicit
+368,288,발바로,Vigoroth,base,15.69%,data/pixelmon/species/288_vigoroth.json,explicit
+369,289,게을킹,Slaking,base,5.88%,data/pixelmon/species/289_slaking.json,explicit
+370,290,토중몬,Nincada,base,33.33%,data/pixelmon/species/290_nincada.json,explicit
+371,291,아이스크,Ninjask,base,15.69%,data/pixelmon/species/291_ninjask.json,explicit
+372,292,껍질몬,Shedinja,base,5.88%,data/pixelmon/species/292_shedinja.json,explicit
+373,293,소곤룡,Whismur,base,24.84%,data/pixelmon/species/293_whismur.json,explicit
+374,294,노공룡,Loudred,base,15.69%,data/pixelmon/species/294_loudred.json,explicit
+375,295,폭음룡,Exploud,base,5.88%,data/pixelmon/species/295_exploud.json,explicit
+376,296,마크탕,Makuhita,base,23.53%,data/pixelmon/species/296_makuhita.json,explicit
+377,297,하리뭉,Hariyama,base,26.15%,data/pixelmon/species/297_hariyama.json,explicit
+378,298,루리리,Azurill,base,19.61%,data/pixelmon/species/298_azurill.json,explicit
+379,299,코코파스,Nosepass,base,33.33%,data/pixelmon/species/299_nosepass.json,explicit
+380,300,에나비,Skitty,base,33.33%,data/pixelmon/species/300_skitty.json,explicit
+381,301,델케티,Delcatty,base,7.84%,data/pixelmon/species/301_delcatty.json,explicit
+382,302,깜까미,Sableye,base,5.88%,data/pixelmon/species/302_sableye.json,explicit
+383,303,입치트,Mawile,base,5.88%,data/pixelmon/species/303_mawile.json,explicit
+384,304,가보리,Aron,base,23.53%,data/pixelmon/species/304_aron.json,explicit
+385,305,갱도라,Lairon,base,11.76%,data/pixelmon/species/305_lairon.json,explicit
+386,306,보스로라,Aggron,base,5.88%,data/pixelmon/species/306_aggron.json,explicit
+387,307,요가랑,Meditite,base,23.53%,data/pixelmon/species/307_meditite.json,explicit
+388,308,요가램,Medicham,base,11.76%,data/pixelmon/species/308_medicham.json,explicit
+389,309,썬더라이,Electrike,base,15.69%,data/pixelmon/species/309_electrike.json,explicit
+390,310,썬더볼트,Manectric,base,5.88%,data/pixelmon/species/310_manectric.json,explicit
+391,311,플러시,Plusle,base,26.15%,data/pixelmon/species/311_plusle.json,explicit
+392,312,마이농,Minun,base,26.15%,data/pixelmon/species/312_minun.json,explicit
+393,313,볼비트,Volbeat,base,19.61%,data/pixelmon/species/313_volbeat.json,explicit
+394,314,네오비트,Illumise,base,19.61%,data/pixelmon/species/314_illumise.json,explicit
+395,315,로젤리아,Roselia,base,19.61%,data/pixelmon/species/315_roselia.json,explicit
+396,316,꼴깍몬,Gulpin,base,29.41%,data/pixelmon/species/316_gulpin.json,explicit
+397,317,꿀꺽몬,Swalot,base,9.80%,data/pixelmon/species/317_swalot.json,explicit
+398,318,샤프니아,Carvanha,base,29.41%,data/pixelmon/species/318_carvanha.json,explicit
+399,319,샤크니아,Sharpedo,base,7.84%,data/pixelmon/species/319_sharpedo.json,explicit
+400,320,고래왕자,Wailmer,base,16.34%,data/pixelmon/species/320_wailmer.json,explicit
+401,321,고래왕,Wailord,base,7.84%,data/pixelmon/species/321_wailord.json,explicit
+402,322,둔타,Numel,base,33.33%,data/pixelmon/species/322_numel.json,explicit
+403,323,폭타,Camerupt,base,19.61%,data/pixelmon/species/323_camerupt.json,explicit
+404,324,코터스,Torkoal,base,11.76%,data/pixelmon/species/324_torkoal.json,explicit
+405,325,피그점프,Spoink,base,33.33%,data/pixelmon/species/325_spoink.json,explicit
+406,326,피그킹,Grumpig,base,7.84%,data/pixelmon/species/326_grumpig.json,explicit
+407,327,얼루기,Spinda,base,33.33%,data/pixelmon/species/327_spinda.json,explicit
+408,328,톱치,Trapinch,base,33.33%,data/pixelmon/species/328_trapinch.json,explicit
+409,329,비브라바,Vibrava,base,15.69%,data/pixelmon/species/329_vibrava.json,explicit
+410,330,플라이곤,Flygon,base,5.88%,data/pixelmon/species/330_flygon.json,explicit
+411,331,선인왕,Cacnea,base,24.84%,data/pixelmon/species/331_cacnea.json,explicit
+412,332,밤선인,Cacturne,base,7.84%,data/pixelmon/species/332_cacturne.json,explicit
+413,333,파비코,Swablu,base,33.33%,data/pixelmon/species/333_swablu.json,explicit
+414,334,파비코리,Altaria,base,5.88%,data/pixelmon/species/334_altaria.json,explicit
+415,335,쟝고,Zangoose,base,11.76%,data/pixelmon/species/335_zangoose.json,explicit
+416,336,세비퍼,Seviper,base,11.76%,data/pixelmon/species/336_seviper.json,explicit
+417,337,루나톤,Lunatone,gibbous,5.88%,data/pixelmon/species/337_lunatone.json,explicit
+418,337,루나톤,Lunatone,quarter,5.88%,data/pixelmon/species/337_lunatone.json,inherited from species/base Stats
+419,337,루나톤,Lunatone,full,5.88%,data/pixelmon/species/337_lunatone.json,inherited from species/base Stats
+420,337,루나톤,Lunatone,new_moon,5.88%,data/pixelmon/species/337_lunatone.json,inherited from species/base Stats
+421,337,루나톤,Lunatone,crescent,5.88%,data/pixelmon/species/337_lunatone.json,inherited from species/base Stats
+422,338,솔록,Solrock,base,5.88%,data/pixelmon/species/338_solrock.json,explicit
+423,339,미꾸리,Barboach,base,24.84%,data/pixelmon/species/339_barboach.json,explicit
+424,340,메깅,Whiscash,base,9.80%,data/pixelmon/species/340_whiscash.json,explicit
+425,341,가재군,Corphish,base,26.80%,data/pixelmon/species/341_corphish.json,explicit
+426,342,가재장군,Crawdaunt,base,20.26%,data/pixelmon/species/342_crawdaunt.json,explicit
+427,343,오뚝군,Baltoy,base,33.33%,data/pixelmon/species/343_baltoy.json,explicit
+428,344,점토도리,Claydol,base,11.76%,data/pixelmon/species/344_claydol.json,explicit
+429,345,릴링,Lileep,base,5.88%,data/pixelmon/species/345_lileep.json,explicit
+430,346,릴리요,Cradily,base,5.88%,data/pixelmon/species/346_cradily.json,explicit
+431,347,아노딥스,Anorith,base,5.88%,data/pixelmon/species/347_anorith.json,explicit
+432,348,아말도,Armaldo,base,5.88%,data/pixelmon/species/348_armaldo.json,explicit
+433,349,빈티나,Feebas,base,33.33%,data/pixelmon/species/349_feebas.json,explicit
+434,350,밀로틱,Milotic,base,7.84%,data/pixelmon/species/350_milotic.json,explicit
+435,351,캐스퐁,Castform,base,5.88%,data/pixelmon/species/351_castform.json,explicit
+436,352,켈리몬,Kecleon,base,26.15%,data/pixelmon/species/352_kecleon.json,explicit
+437,353,어둠대신,Shuppet,base,29.41%,data/pixelmon/species/353_shuppet.json,explicit
+438,354,다크펫,Banette,base,5.88%,data/pixelmon/species/354_banette.json,explicit
+439,355,해골몽,Duskull,base,24.84%,data/pixelmon/species/355_duskull.json,explicit
+440,356,미라몽,Dusclops,base,11.76%,data/pixelmon/species/356_dusclops.json,explicit
+441,357,트로피우스,Tropius,base,26.15%,data/pixelmon/species/357_tropius.json,explicit
+442,358,치렁,Chimecho,base,5.88%,data/pixelmon/species/358_chimecho.json,explicit
+443,359,앱솔,Absol,base,3.92%,data/pixelmon/species/359_absol.json,explicit
+444,360,마자,Wynaut,base,16.34%,data/pixelmon/species/360_wynaut.json,explicit
+445,361,눈꼬마,Snorunt,base,24.84%,data/pixelmon/species/361_snorunt.json,explicit
+446,362,얼음귀신,Glalie,base,9.80%,data/pixelmon/species/362_glalie.json,explicit
+447,363,대굴레오,Spheal,base,33.33%,data/pixelmon/species/363_spheal.json,explicit
+448,364,씨레오,Sealeo,base,15.69%,data/pixelmon/species/364_sealeo.json,explicit
+449,365,씨카이저,Walrein,base,5.88%,data/pixelmon/species/365_walrein.json,explicit
+450,366,진주몽,Clamperl,base,33.33%,data/pixelmon/species/366_clamperl.json,explicit
+451,367,헌테일,Huntail,base,7.84%,data/pixelmon/species/367_huntail.json,explicit
+452,368,분홍장이,Gorebyss,base,7.84%,data/pixelmon/species/368_gorebyss.json,explicit
+453,369,시라칸,Relicanth,base,3.27%,data/pixelmon/species/369_relicanth.json,explicit
+454,370,사랑동이,Luvdisc,base,29.41%,data/pixelmon/species/370_luvdisc.json,explicit
+455,371,아공이,Bagon,base,5.88%,data/pixelmon/species/371_bagon.json,explicit
+456,372,쉘곤,Shelgon,base,5.88%,data/pixelmon/species/372_shelgon.json,explicit
+457,373,보만다,Salamence,base,5.88%,data/pixelmon/species/373_salamence.json,explicit
+458,374,메탕,Beldum,base,0.39%,data/pixelmon/species/374_beldum.json,explicit
+459,375,메탕구,Metang,base,0.39%,data/pixelmon/species/375_metang.json,explicit
+460,376,메타그로스,Metagross,base,0.39%,data/pixelmon/species/376_metagross.json,explicit
+461,377,레지락,Regirock,base,0.39%,data/pixelmon/species/377_regirock.json,explicit
+462,378,레지아이스,Regice,base,0.39%,data/pixelmon/species/378_regice.json,explicit
+463,379,레지스틸,Registeel,base,0.39%,data/pixelmon/species/379_registeel.json,explicit
+464,380,라티아스,Latias,base,0.39%,data/pixelmon/species/380_latias.json,explicit
+465,381,라티오스,Latios,base,0.39%,data/pixelmon/species/381_latios.json,explicit
+466,382,가이오가,Kyogre,base,0.65%,data/pixelmon/species/382_kyogre.json,explicit
+467,383,그란돈,Groudon,base,0.65%,data/pixelmon/species/383_groudon.json,explicit
+468,384,레쿠쟈,Rayquaza,base,0.39%,data/pixelmon/species/384_rayquaza.json,explicit
+469,385,지라치,Jirachi,base,0.39%,data/pixelmon/species/385_jirachi.json,explicit
+470,386,테오키스,Deoxys,base,0.39%,data/pixelmon/species/386_deoxys.json,explicit
+471,386,테오키스,Deoxys,attack,0.39%,data/pixelmon/species/386_deoxys.json,inherited from species/base Stats
+472,386,테오키스,Deoxys,defense,0.39%,data/pixelmon/species/386_deoxys.json,inherited from species/base Stats
+473,386,테오키스,Deoxys,speed,0.39%,data/pixelmon/species/386_deoxys.json,inherited from species/base Stats
+474,386,테오키스,Deoxys,sus,0.39%,data/pixelmon/species/386_deoxys.json,inherited from species/base Stats
+475,387,모부기,Turtwig,base,5.88%,data/pixelmon/species/387_turtwig.json,explicit
+476,388,수풀부기,Grotle,base,5.88%,data/pixelmon/species/388_grotle.json,explicit
+477,389,토대부기,Torterra,base,5.88%,data/pixelmon/species/389_torterra.json,explicit
+478,390,불꽃숭이,Chimchar,base,5.88%,data/pixelmon/species/390_chimchar.json,explicit
+479,391,파이숭이,Monferno,base,5.88%,data/pixelmon/species/391_monferno.json,explicit
+480,392,초염몽,Infernape,base,5.88%,data/pixelmon/species/392_infernape.json,explicit
+481,393,팽도리,Piplup,base,5.88%,data/pixelmon/species/393_piplup.json,explicit
+482,394,팽태자,Prinplup,base,5.88%,data/pixelmon/species/394_prinplup.json,explicit
+483,395,엠페르트,Empoleon,base,5.88%,data/pixelmon/species/395_empoleon.json,explicit
+484,396,찌르꼬,Starly,base,33.33%,data/pixelmon/species/396_starly.json,explicit
+485,397,찌르버드,Staravia,base,15.69%,data/pixelmon/species/397_staravia.json,explicit
+486,398,찌르호크,Staraptor,base,5.88%,data/pixelmon/species/398_staraptor.json,explicit
+487,399,비버니,Bidoof,base,33.33%,data/pixelmon/species/399_bidoof.json,explicit
+488,399,비버니,Bidoof,sirdoofusiii,33.33%,data/pixelmon/species/399_bidoof.json,inherited from species/base Stats
+489,400,비버통,Bibarel,base,16.60%,data/pixelmon/species/400_bibarel.json,explicit
+490,401,귀뚤뚜기,Kricketot,base,33.33%,data/pixelmon/species/401_kricketot.json,explicit
+491,402,귀뚤톡크,Kricketune,base,5.88%,data/pixelmon/species/402_kricketune.json,explicit
+492,403,꼬링크,Shinx,base,30.72%,data/pixelmon/species/403_shinx.json,explicit
+493,404,럭시오,Luxio,base,15.69%,data/pixelmon/species/404_luxio.json,explicit
+494,405,렌트라,Luxray,base,5.88%,data/pixelmon/species/405_luxray.json,explicit
+495,406,꼬몽울,Budew,base,33.33%,data/pixelmon/species/406_budew.json,explicit
+496,407,로즈레이드,Roserade,base,9.80%,data/pixelmon/species/407_roserade.json,explicit
+497,408,두개도스,Cranidos,base,5.88%,data/pixelmon/species/408_cranidos.json,explicit
+498,409,램펄드,Rampardos,base,5.88%,data/pixelmon/species/409_rampardos.json,explicit
+499,410,방패톱스,Shieldon,base,5.88%,data/pixelmon/species/410_shieldon.json,explicit
+500,411,바리톱스,Bastiodon,base,5.88%,data/pixelmon/species/411_bastiodon.json,explicit
+501,412,도롱충이,Burmy,plant,15.69%,data/pixelmon/species/412_burmy.json,explicit
+502,412,도롱충이,Burmy,sandy,15.69%,data/pixelmon/species/412_burmy.json,inherited from species/base Stats
+503,412,도롱충이,Burmy,trash,15.69%,data/pixelmon/species/412_burmy.json,inherited from species/base Stats
+504,413,도롱마담,Wormadam,plant,5.88%,data/pixelmon/species/413_wormadam.json,explicit
+505,413,도롱마담,Wormadam,sandy,5.88%,data/pixelmon/species/413_wormadam.json,inherited from species/base Stats
+506,413,도롱마담,Wormadam,trash,5.88%,data/pixelmon/species/413_wormadam.json,inherited from species/base Stats
+507,414,나메일,Mothim,base,5.88%,data/pixelmon/species/414_mothim.json,explicit
+508,415,세꿀버리,Combee,base,15.69%,data/pixelmon/species/415_combee.json,explicit
+509,416,비퀸,Vespiquen,base,5.88%,data/pixelmon/species/416_vespiquen.json,explicit
+510,417,파치리스,Pachirisu,base,26.15%,data/pixelmon/species/417_pachirisu.json,explicit
+511,418,브이젤,Buizel,base,24.84%,data/pixelmon/species/418_buizel.json,explicit
+512,419,플로젤,Floatzel,base,9.80%,data/pixelmon/species/419_floatzel.json,explicit
+513,420,체리버,Cherubi,base,24.84%,data/pixelmon/species/420_cherubi.json,explicit
+514,421,체리꼬,Cherrim,overcast,9.80%,data/pixelmon/species/421_cherrim.json,explicit
+515,421,체리꼬,Cherrim,sunshine,9.80%,data/pixelmon/species/421_cherrim.json,inherited from species/base Stats
+516,422,깝질무,Shellos,east,24.84%,data/pixelmon/species/422_shellos.json,explicit
+517,422,깝질무,Shellos,west,24.84%,data/pixelmon/species/422_shellos.json,inherited from species/base Stats
+518,423,트리토돈,Gastrodon,east,9.80%,data/pixelmon/species/423_gastrodon.json,explicit
+519,423,트리토돈,Gastrodon,west,9.80%,data/pixelmon/species/423_gastrodon.json,inherited from species/base Stats
+520,424,겟핸보숭,Ambipom,base,5.88%,data/pixelmon/species/424_ambipom.json,explicit
+521,425,흔들풍손,Drifloon,base,16.34%,data/pixelmon/species/425_drifloon.json,explicit
+522,426,둥실라이드,Drifblim,base,7.84%,data/pixelmon/species/426_drifblim.json,explicit
+523,427,이어롤,Buneary,base,24.84%,data/pixelmon/species/427_buneary.json,explicit
+524,428,이어롭,Lopunny,base,7.84%,data/pixelmon/species/428_lopunny.json,explicit
+525,429,무우마직,Mismagius,base,5.88%,data/pixelmon/species/429_mismagius.json,explicit
+526,430,돈크로우,Honchkrow,base,3.92%,data/pixelmon/species/430_honchkrow.json,explicit
+527,431,나옹마,Glameow,base,24.84%,data/pixelmon/species/431_glameow.json,explicit
+528,432,몬냥이,Purugly,base,9.80%,data/pixelmon/species/432_purugly.json,explicit
+529,433,랑딸랑,Chingling,base,15.69%,data/pixelmon/species/433_chingling.json,explicit
+530,434,스컹뿡,Stunky,base,29.41%,data/pixelmon/species/434_stunky.json,explicit
+531,435,스컹탱크,Skuntank,base,7.84%,data/pixelmon/species/435_skuntank.json,explicit
+532,436,동미러,Bronzor,base,33.33%,data/pixelmon/species/436_bronzor.json,explicit
+533,437,동탁군,Bronzong,base,11.76%,data/pixelmon/species/437_bronzong.json,explicit
+534,438,꼬지지,Bonsly,base,33.33%,data/pixelmon/species/438_bonsly.json,explicit
+535,439,흉내내,MimeJr,base,18.95%,data/pixelmon/species/439_mimejr.json,explicit
+536,440,핑복,Happiny,base,16.99%,data/pixelmon/species/440_happiny.json,explicit
+537,441,페라페,Chatot,base,3.92%,data/pixelmon/species/441_chatot.json,explicit
+538,442,화강돌,Spiritomb,base,13.07%,data/pixelmon/species/442_spiritomb.json,explicit
+539,443,딥상어동,Gible,base,5.88%,data/pixelmon/species/443_gible.json,explicit
+540,444,한바이트,Gabite,base,5.88%,data/pixelmon/species/444_gabite.json,explicit
+541,445,한카리아스,Garchomp,base,5.88%,data/pixelmon/species/445_garchomp.json,explicit
+542,446,먹고자,Munchlax,base,6.54%,data/pixelmon/species/446_munchlax.json,explicit
+543,447,리오르,Riolu,base,9.80%,data/pixelmon/species/447_riolu.json,explicit
+544,448,루카리오,Lucario,base,5.88%,data/pixelmon/species/448_lucario.json,explicit
+545,449,히포포타스,Hippopotas,base,18.31%,data/pixelmon/species/449_hippopotas.json,explicit
+546,450,하마돈,Hippowdon,base,7.84%,data/pixelmon/species/450_hippowdon.json,explicit
+547,451,스콜피,Skorupi,base,15.69%,data/pixelmon/species/451_skorupi.json,explicit
+548,452,드래피온,Drapion,base,5.88%,data/pixelmon/species/452_drapion.json,explicit
+549,453,삐딱구리,Croagunk,base,18.31%,data/pixelmon/species/453_croagunk.json,explicit
+550,454,독개굴,Toxicroak,base,9.80%,data/pixelmon/species/454_toxicroak.json,explicit
+551,455,무스틈니,Carnivine,base,26.15%,data/pixelmon/species/455_carnivine.json,explicit
+552,456,형광어,Finneon,base,24.84%,data/pixelmon/species/456_finneon.json,explicit
+553,457,네오라이트,Lumineon,base,9.80%,data/pixelmon/species/457_lumineon.json,explicit
+554,458,타만타,Mantyke,base,3.27%,data/pixelmon/species/458_mantyke.json,explicit
+555,459,눈쓰개,Snover,base,15.69%,data/pixelmon/species/459_snover.json,explicit
+556,460,눈설왕,Abomasnow,base,7.84%,data/pixelmon/species/460_abomasnow.json,explicit
+557,461,포푸니라,Weavile,base,5.88%,data/pixelmon/species/461_weavile.json,explicit
+558,462,자포코일,Magnezone,base,3.92%,data/pixelmon/species/462_magnezone.json,explicit
+559,463,내룸벨트,Lickilicky,base,3.92%,data/pixelmon/species/463_lickilicky.json,explicit
+560,464,거대코뿌리,Rhyperior,base,3.92%,data/pixelmon/species/464_rhyperior.json,explicit
+561,465,덩쿠림보,Tangrowth,base,3.92%,data/pixelmon/species/465_tangrowth.json,explicit
+562,466,에레키블,Electivire,base,3.92%,data/pixelmon/species/466_electivire.json,explicit
+563,467,마그마번,Magmortar,base,3.92%,data/pixelmon/species/467_magmortar.json,explicit
+564,468,토게키스,Togekiss,base,3.92%,data/pixelmon/species/468_togekiss.json,explicit
+565,469,메가자리,Yanmega,base,3.92%,data/pixelmon/species/469_yanmega.json,explicit
+566,470,리피아,Leafeon,base,5.88%,data/pixelmon/species/470_leafeon.json,explicit
+567,471,글레이시아,Glaceon,base,5.88%,data/pixelmon/species/471_glaceon.json,explicit
+568,472,글라이온,Gliscor,base,3.92%,data/pixelmon/species/472_gliscor.json,explicit
+569,473,맘모꾸리,Mamoswine,base,6.54%,data/pixelmon/species/473_mamoswine.json,explicit
+570,474,폴리곤Z,Porygon-Z,base,3.92%,data/pixelmon/species/474_porygon-z.json,explicit
+571,475,엘레이드,Gallade,base,5.88%,data/pixelmon/species/475_gallade.json,explicit
+572,476,대코파스,Probopass,base,7.84%,data/pixelmon/species/476_probopass.json,explicit
+573,477,야느와르몽,Dusknoir,base,5.88%,data/pixelmon/species/477_dusknoir.json,explicit
+574,478,눈여아,Froslass,base,9.80%,data/pixelmon/species/478_froslass.json,explicit
+575,479,로토무,Rotom,base,5.88%,data/pixelmon/species/479_rotom.json,explicit
+576,479,로토무,Rotom,heat,5.88%,data/pixelmon/species/479_rotom.json,inherited from species/base Stats
+577,479,로토무,Rotom,wash,5.88%,data/pixelmon/species/479_rotom.json,inherited from species/base Stats
+578,479,로토무,Rotom,frost,5.88%,data/pixelmon/species/479_rotom.json,inherited from species/base Stats
+579,479,로토무,Rotom,fan,5.88%,data/pixelmon/species/479_rotom.json,inherited from species/base Stats
+580,479,로토무,Rotom,mow,5.88%,data/pixelmon/species/479_rotom.json,inherited from species/base Stats
+581,480,유크시,Uxie,base,0.39%,data/pixelmon/species/480_uxie.json,explicit
+582,481,엠라이트,Mesprit,base,0.39%,data/pixelmon/species/481_mesprit.json,explicit
+583,482,아그놈,Azelf,base,0.39%,data/pixelmon/species/482_azelf.json,explicit
+584,483,디아루가,Dialga,base,0.39%,data/pixelmon/species/483_dialga.json,explicit
+585,483,디아루가,Dialga,origin,0.39%,data/pixelmon/species/483_dialga.json,explicit
+586,484,펄기아,Palkia,base,0.39%,data/pixelmon/species/484_palkia.json,explicit
+587,484,펄기아,Palkia,origin,0.39%,data/pixelmon/species/484_palkia.json,explicit
+588,485,히드런,Heatran,base,0.39%,data/pixelmon/species/485_heatran.json,explicit
+589,486,레지기가스,Regigigas,base,0.39%,data/pixelmon/species/486_regigigas.json,explicit
+590,487,기라티나,Giratina,altered,0.39%,data/pixelmon/species/487_giratina.json,explicit
+591,487,기라티나,Giratina,origin,0.39%,data/pixelmon/species/487_giratina.json,inherited from species/base Stats
+592,488,크레세리아,Cresselia,base,0.39%,data/pixelmon/species/488_cresselia.json,explicit
+593,489,피오네,Phione,base,3.92%,data/pixelmon/species/489_phione.json,explicit
+594,490,마나피,Manaphy,base,0.39%,data/pixelmon/species/490_manaphy.json,explicit
+595,491,다크라이,Darkrai,base,0.39%,data/pixelmon/species/491_darkrai.json,explicit
+596,492,쉐이미,Shaymin,land,5.88%,data/pixelmon/species/492_shaymin.json,explicit
+597,492,쉐이미,Shaymin,sky,5.88%,data/pixelmon/species/492_shaymin.json,inherited from species/base Stats
+598,493,아르세우스,Arceus,base,0.39%,data/pixelmon/species/493_arceus.json,explicit
+599,493,아르세우스,Arceus,grass,0.39%,data/pixelmon/species/493_arceus.json,inherited from species/base Stats
+600,493,아르세우스,Arceus,fire,0.39%,data/pixelmon/species/493_arceus.json,inherited from species/base Stats
+601,493,아르세우스,Arceus,water,0.39%,data/pixelmon/species/493_arceus.json,inherited from species/base Stats
+602,493,아르세우스,Arceus,flying,0.39%,data/pixelmon/species/493_arceus.json,inherited from species/base Stats
+603,493,아르세우스,Arceus,bug,0.39%,data/pixelmon/species/493_arceus.json,inherited from species/base Stats
+604,493,아르세우스,Arceus,poison,0.39%,data/pixelmon/species/493_arceus.json,inherited from species/base Stats
+605,493,아르세우스,Arceus,electric,0.39%,data/pixelmon/species/493_arceus.json,inherited from species/base Stats
+606,493,아르세우스,Arceus,psychic,0.39%,data/pixelmon/species/493_arceus.json,inherited from species/base Stats
+607,493,아르세우스,Arceus,rock,0.39%,data/pixelmon/species/493_arceus.json,inherited from species/base Stats
+608,493,아르세우스,Arceus,ground,0.39%,data/pixelmon/species/493_arceus.json,inherited from species/base Stats
+609,493,아르세우스,Arceus,dark,0.39%,data/pixelmon/species/493_arceus.json,inherited from species/base Stats
+610,493,아르세우스,Arceus,ghost,0.39%,data/pixelmon/species/493_arceus.json,inherited from species/base Stats
+611,493,아르세우스,Arceus,steel,0.39%,data/pixelmon/species/493_arceus.json,inherited from species/base Stats
+612,493,아르세우스,Arceus,fighting,0.39%,data/pixelmon/species/493_arceus.json,inherited from species/base Stats
+613,493,아르세우스,Arceus,ice,0.39%,data/pixelmon/species/493_arceus.json,inherited from species/base Stats
+614,493,아르세우스,Arceus,dragon,0.39%,data/pixelmon/species/493_arceus.json,inherited from species/base Stats
+615,493,아르세우스,Arceus,fairy,0.39%,data/pixelmon/species/493_arceus.json,inherited from species/base Stats
+616,494,비크티니,Victini,base,0.39%,data/pixelmon/species/494_victini.json,explicit
+617,495,주리비얀,Snivy,base,5.88%,data/pixelmon/species/495_snivy.json,explicit
+618,496,샤비,Servine,base,5.88%,data/pixelmon/species/496_servine.json,explicit
+619,497,샤로다,Serperior,base,5.88%,data/pixelmon/species/497_serperior.json,explicit
+620,498,뚜꾸리,Tepig,base,5.88%,data/pixelmon/species/498_tepig.json,explicit
+621,499,차오꿀,Pignite,base,5.88%,data/pixelmon/species/499_pignite.json,explicit
+622,500,염무왕,Emboar,base,5.88%,data/pixelmon/species/500_emboar.json,explicit
+623,501,수댕이,Oshawott,base,5.88%,data/pixelmon/species/501_oshawott.json,explicit
+624,502,쌍검자비,Dewott,base,5.88%,data/pixelmon/species/502_dewott.json,explicit
+625,503,대검귀,Samurott,base,5.88%,data/pixelmon/species/503_samurott.json,explicit
+626,503,대검귀,Samurott,hisuian,5.88%,data/pixelmon/species/503_samurott.json,explicit
+627,504,보르쥐,Patrat,base,33.33%,data/pixelmon/species/504_patrat.json,explicit
+628,505,보르그,Watchog,base,33.33%,data/pixelmon/species/505_watchog.json,explicit
+629,506,요테리,Lillipup,base,33.33%,data/pixelmon/species/506_lillipup.json,explicit
+630,507,하데리어,Herdier,base,15.69%,data/pixelmon/species/507_herdier.json,explicit
+631,508,바랜드,Stoutland,base,5.88%,data/pixelmon/species/508_stoutland.json,explicit
+632,509,쌔비냥,Purrloin,base,33.33%,data/pixelmon/species/509_purrloin.json,explicit
+633,510,레파르다스,Liepard,base,11.76%,data/pixelmon/species/510_liepard.json,explicit
+634,511,야나프,Pansage,base,24.84%,data/pixelmon/species/511_pansage.json,explicit
+635,512,야나키,Simisage,base,9.80%,data/pixelmon/species/512_simisage.json,explicit
+636,513,바오프,Pansear,base,24.84%,data/pixelmon/species/513_pansear.json,explicit
+637,514,바오키,Simisear,base,9.80%,data/pixelmon/species/514_simisear.json,explicit
+638,515,앗차프,Panpour,base,24.84%,data/pixelmon/species/515_panpour.json,explicit
+639,516,앗차키,Simipour,base,9.80%,data/pixelmon/species/516_simipour.json,explicit
+640,517,몽나,Munna,base,24.84%,data/pixelmon/species/517_munna.json,explicit
+641,518,몽얌나,Musharna,base,9.80%,data/pixelmon/species/518_musharna.json,explicit
+642,519,콩둘기,Pidove,base,33.33%,data/pixelmon/species/519_pidove.json,explicit
+643,520,유토브,Tranquill,base,15.69%,data/pixelmon/species/520_tranquill.json,explicit
+644,521,켄호로우,Unfezant,base,5.88%,data/pixelmon/species/521_unfezant.json,explicit
+645,522,줄뮤마,Blitzle,base,24.84%,data/pixelmon/species/522_blitzle.json,explicit
+646,523,제브라이카,Zebstrika,base,9.80%,data/pixelmon/species/523_zebstrika.json,explicit
+647,524,단굴,Roggenrola,base,33.33%,data/pixelmon/species/524_roggenrola.json,explicit
+648,525,암트르,Boldore,base,15.69%,data/pixelmon/species/525_boldore.json,explicit
+649,526,기가이어스,Gigalith,base,5.88%,data/pixelmon/species/526_gigalith.json,explicit
+650,527,또르박쥐,Woobat,base,24.84%,data/pixelmon/species/527_woobat.json,explicit
+651,528,맘박쥐,Swoobat,base,5.88%,data/pixelmon/species/528_swoobat.json,explicit
+652,529,두더류,Drilbur,base,15.69%,data/pixelmon/species/529_drilbur.json,explicit
+653,530,몰드류,Excadrill,base,7.84%,data/pixelmon/species/530_excadrill.json,explicit
+654,531,다부니,Audino,base,33.33%,data/pixelmon/species/531_audino.json,explicit
+655,532,으랏차,Timburr,base,24.84%,data/pixelmon/species/532_timburr.json,explicit
+656,533,토쇠골,Gurdurr,base,11.76%,data/pixelmon/species/533_gurdurr.json,explicit
+657,534,노보청,Conkeldurr,base,5.88%,data/pixelmon/species/534_conkeldurr.json,explicit
+658,535,동챙이,Tympole,base,33.33%,data/pixelmon/species/535_tympole.json,explicit
+659,536,두까비,Palpitoad,base,15.69%,data/pixelmon/species/536_palpitoad.json,explicit
+660,537,두빅굴,Seismitoad,base,5.88%,data/pixelmon/species/537_seismitoad.json,explicit
+661,538,던지미,Throh,base,5.88%,data/pixelmon/species/538_throh.json,explicit
+662,539,타격귀,Sawk,base,5.88%,data/pixelmon/species/539_sawk.json,explicit
+663,540,두르보,Sewaddle,base,33.33%,data/pixelmon/species/540_sewaddle.json,explicit
+664,541,두르쿤,Swadloon,base,15.69%,data/pixelmon/species/541_swadloon.json,explicit
+665,542,모아머,Leavanny,base,5.88%,data/pixelmon/species/542_leavanny.json,explicit
+666,543,마디네,Venipede,base,33.33%,data/pixelmon/species/543_venipede.json,explicit
+667,544,휠구,Whirlipede,base,15.69%,data/pixelmon/species/544_whirlipede.json,explicit
+668,545,펜드라,Scolipede,base,5.88%,data/pixelmon/species/545_scolipede.json,explicit
+669,546,소미안,Cottonee,base,24.84%,data/pixelmon/species/546_cottonee.json,explicit
+670,547,엘풍,Whimsicott,base,9.80%,data/pixelmon/species/547_whimsicott.json,explicit
+671,548,치릴리,Petilil,base,24.84%,data/pixelmon/species/548_petilil.json,explicit
+672,549,드레디어,Lilligant,base,9.80%,data/pixelmon/species/549_lilligant.json,explicit
+673,549,드레디어,Lilligant,hisuian,9.80%,data/pixelmon/species/549_lilligant.json,explicit
+674,550,배쓰나이,Basculin,red,3.27%,data/pixelmon/species/550_basculin.json,explicit
+675,550,배쓰나이,Basculin,blue,3.27%,data/pixelmon/species/550_basculin.json,inherited from species/base Stats
+676,550,배쓰나이,Basculin,white,3.27%,data/pixelmon/species/550_basculin.json,explicit
+677,551,깜눈크,Sandile,base,23.53%,data/pixelmon/species/551_sandile.json,explicit
+678,552,악비르,Krokorok,base,11.76%,data/pixelmon/species/552_krokorok.json,explicit
+679,553,악비아르,Krookodile,base,5.88%,data/pixelmon/species/553_krookodile.json,explicit
+680,554,달막화,Darumaka,base,15.69%,data/pixelmon/species/554_darumaka.json,explicit
+681,554,달막화,Darumaka,galarian,15.69%,data/pixelmon/species/554_darumaka.json,inherited from species/base Stats
+682,555,불비달마,Darmanitan,base,7.84%,data/pixelmon/species/555_darmanitan.json,explicit
+683,555,불비달마,Darmanitan,galarian,7.84%,data/pixelmon/species/555_darmanitan.json,inherited from species/base Stats
+684,556,마라카치,Maractus,base,33.33%,data/pixelmon/species/556_maractus.json,explicit
+685,557,돌살이,Dwebble,base,24.84%,data/pixelmon/species/557_dwebble.json,explicit
+686,558,암팰리스,Crustle,base,9.80%,data/pixelmon/species/558_crustle.json,explicit
+687,559,곤율랭,Scraggy,base,23.53%,data/pixelmon/species/559_scraggy.json,explicit
+688,560,곤율거니,Scrafty,base,11.76%,data/pixelmon/species/560_scrafty.json,explicit
+689,561,심보러,Sigilyph,base,5.88%,data/pixelmon/species/561_sigilyph.json,explicit
+690,562,데스마스,Yamask,base,24.84%,data/pixelmon/species/562_yamask.json,explicit
+691,562,데스마스,Yamask,galarian,24.84%,data/pixelmon/species/562_yamask.json,inherited from species/base Stats
+692,563,데스니칸,Cofagrigus,base,11.76%,data/pixelmon/species/563_cofagrigus.json,explicit
+693,564,프로토가,Tirtouga,base,5.88%,data/pixelmon/species/564_tirtouga.json,explicit
+694,565,늑골라,Carracosta,base,5.88%,data/pixelmon/species/565_carracosta.json,explicit
+695,566,아켄,Archen,base,5.88%,data/pixelmon/species/566_archen.json,explicit
+696,567,아케오스,Archeops,base,5.88%,data/pixelmon/species/567_archeops.json,explicit
+697,568,깨봉이,Trubbish,base,24.84%,data/pixelmon/species/568_trubbish.json,explicit
+698,569,더스트나,Garbodor,base,7.84%,data/pixelmon/species/569_garbodor.json,explicit
+699,570,조로아,Zorua,base,9.80%,data/pixelmon/species/570_zorua.json,explicit
+700,570,조로아,Zorua,hisuian,7.84%,data/pixelmon/species/570_zorua.json,explicit
+701,571,조로아크,Zoroark,base,5.88%,data/pixelmon/species/571_zoroark.json,explicit
+702,571,조로아크,Zoroark,hisuian,7.84%,data/pixelmon/species/571_zoroark.json,explicit
+703,572,치라미,Minccino,base,33.33%,data/pixelmon/species/572_minccino.json,explicit
+704,573,치라치노,Cinccino,base,33.33%,data/pixelmon/species/573_cinccino.json,explicit
+705,574,고디탱,Gothita,base,26.15%,data/pixelmon/species/574_gothita.json,explicit
+706,575,고디보미,Gothorita,base,13.07%,data/pixelmon/species/575_gothorita.json,explicit
+707,576,고디모아젤,Gothitelle,base,6.54%,data/pixelmon/species/576_gothitelle.json,explicit
+708,577,유니란,Solosis,base,26.15%,data/pixelmon/species/577_solosis.json,explicit
+709,578,듀란,Duosion,base,13.07%,data/pixelmon/species/578_duosion.json,explicit
+710,579,란쿨루스,Reuniclus,base,6.54%,data/pixelmon/species/579_reuniclus.json,explicit
+711,580,꼬지보리,Ducklett,base,24.84%,data/pixelmon/species/580_ducklett.json,explicit
+712,581,스완나,Swanna,base,5.88%,data/pixelmon/species/581_swanna.json,explicit
+713,582,바닐프티,Vanillite,base,33.33%,data/pixelmon/species/582_vanillite.json,explicit
+714,583,바닐리치,Vanillish,base,15.69%,data/pixelmon/species/583_vanillish.json,explicit
+715,584,배바닐라,Vanilluxe,base,5.88%,data/pixelmon/species/584_vanilluxe.json,explicit
+716,585,사철록,Deerling,spring,24.84%,data/pixelmon/species/585_deerling.json,explicit
+717,585,사철록,Deerling,summer,24.84%,data/pixelmon/species/585_deerling.json,inherited from species/base Stats
+718,585,사철록,Deerling,autumn,24.84%,data/pixelmon/species/585_deerling.json,inherited from species/base Stats
+719,585,사철록,Deerling,winter,24.84%,data/pixelmon/species/585_deerling.json,inherited from species/base Stats
+720,586,바라철록,Sawsbuck,spring,9.80%,data/pixelmon/species/586_sawsbuck.json,explicit
+721,586,바라철록,Sawsbuck,summer,9.80%,data/pixelmon/species/586_sawsbuck.json,inherited from species/base Stats
+722,586,바라철록,Sawsbuck,autumn,9.80%,data/pixelmon/species/586_sawsbuck.json,inherited from species/base Stats
+723,586,바라철록,Sawsbuck,winter,9.80%,data/pixelmon/species/586_sawsbuck.json,inherited from species/base Stats
+724,587,에몽가,Emolga,base,26.15%,data/pixelmon/species/587_emolga.json,explicit
+725,588,딱정곤,Karrablast,base,26.15%,data/pixelmon/species/588_karrablast.json,explicit
+726,589,슈바르고,Escavalier,base,9.80%,data/pixelmon/species/589_escavalier.json,explicit
+727,590,깜놀버슬,Foongus,base,24.84%,data/pixelmon/species/590_foongus.json,explicit
+728,591,뽀록나,Amoonguss,base,9.80%,data/pixelmon/species/591_amoonguss.json,explicit
+729,592,탱그릴,Frillish,base,24.84%,data/pixelmon/species/592_frillish.json,explicit
+730,593,탱탱겔,Jellicent,base,7.84%,data/pixelmon/species/593_jellicent.json,explicit
+731,594,맘복치,Alomomola,base,9.80%,data/pixelmon/species/594_alomomola.json,explicit
+732,595,파쪼옥,Joltik,base,24.84%,data/pixelmon/species/595_joltik.json,explicit
+733,596,전툴라,Galvantula,base,9.80%,data/pixelmon/species/596_galvantula.json,explicit
+734,597,철시드,Ferroseed,base,33.33%,data/pixelmon/species/597_ferroseed.json,explicit
+735,598,너트령,Ferrothorn,base,11.76%,data/pixelmon/species/598_ferrothorn.json,explicit
+736,599,기어르,Klink,base,16.99%,data/pixelmon/species/599_klink.json,explicit
+737,600,기기어르,Klang,base,7.84%,data/pixelmon/species/600_klang.json,explicit
+738,601,기기기어르,Klinklang,base,3.92%,data/pixelmon/species/601_klinklang.json,explicit
+739,602,저리어,Tynamo,base,24.84%,data/pixelmon/species/602_tynamo.json,explicit
+740,603,저리릴,Eelektrik,base,24.84%,data/pixelmon/species/603_eelektrik.json,explicit
+741,604,저리더프,Eelektross,base,3.92%,data/pixelmon/species/604_eelektross.json,explicit
+742,605,리그레,Elgyem,base,33.33%,data/pixelmon/species/605_elgyem.json,explicit
+743,606,벰크,Beheeyem,base,11.76%,data/pixelmon/species/606_beheeyem.json,explicit
+744,607,불켜미,Litwick,base,24.84%,data/pixelmon/species/607_litwick.json,explicit
+745,608,램프라,Lampent,base,24.84%,data/pixelmon/species/608_lampent.json,explicit
+746,609,샹델라,Chandelure,base,5.88%,data/pixelmon/species/609_chandelure.json,explicit
+747,610,터검니,Axew,base,9.80%,data/pixelmon/species/610_axew.json,explicit
+748,611,액슨도,Fraxure,base,7.84%,data/pixelmon/species/611_fraxure.json,explicit
+749,612,액스라이즈,Haxorus,base,5.88%,data/pixelmon/species/612_haxorus.json,explicit
+750,613,코고미,Cubchoo,base,15.69%,data/pixelmon/species/613_cubchoo.json,explicit
+751,614,툰베어,Beartic,base,7.84%,data/pixelmon/species/614_beartic.json,explicit
+752,615,프리지오,Cryogonal,base,3.27%,data/pixelmon/species/615_cryogonal.json,explicit
+753,616,쪼마리,Shelmet,base,26.15%,data/pixelmon/species/616_shelmet.json,explicit
+754,617,어지리더,Accelgor,base,9.80%,data/pixelmon/species/617_accelgor.json,explicit
+755,618,메더,Stunfisk,base,9.80%,data/pixelmon/species/618_stunfisk.json,explicit
+756,618,메더,Stunfisk,galarian,9.80%,data/pixelmon/species/618_stunfisk.json,inherited from species/base Stats
+757,619,비조푸,Mienfoo,base,23.53%,data/pixelmon/species/619_mienfoo.json,explicit
+758,620,비조도,Mienshao,base,5.88%,data/pixelmon/species/620_mienshao.json,explicit
+759,621,크리만,Druddigon,base,5.88%,data/pixelmon/species/621_druddigon.json,explicit
+760,622,골비람,Golett,base,24.84%,data/pixelmon/species/622_golett.json,explicit
+761,623,골루그,Golurk,base,11.76%,data/pixelmon/species/623_golurk.json,explicit
+762,624,자망칼,Pawniard,base,15.69%,data/pixelmon/species/624_pawniard.json,explicit
+763,625,절각참,Bisharp,base,5.88%,data/pixelmon/species/625_bisharp.json,explicit
+764,626,버프론,Bouffalant,base,5.88%,data/pixelmon/species/626_bouffalant.json,explicit
+765,627,수리둥보,Rufflet,base,24.84%,data/pixelmon/species/627_rufflet.json,explicit
+766,628,워글,Braviary,base,7.84%,data/pixelmon/species/628_braviary.json,explicit
+767,628,워글,Braviary,hisuian,7.84%,data/pixelmon/species/628_braviary.json,explicit
+768,629,벌차이,Vullaby,base,24.84%,data/pixelmon/species/629_vullaby.json,explicit
+769,630,버랜지나,Mandibuzz,base,7.84%,data/pixelmon/species/630_mandibuzz.json,explicit
+770,631,앤티골,Heatmor,base,11.76%,data/pixelmon/species/631_heatmor.json,explicit
+771,632,아이앤트,Durant,base,11.76%,data/pixelmon/species/632_durant.json,explicit
+772,633,모노두,Deino,base,5.88%,data/pixelmon/species/633_deino.json,explicit
+773,634,디헤드,Zweilous,base,5.88%,data/pixelmon/species/634_zweilous.json,explicit
+774,635,삼삼드래,Hydreigon,base,5.88%,data/pixelmon/species/635_hydreigon.json,explicit
+775,636,활화르바,Larvesta,base,5.88%,data/pixelmon/species/636_larvesta.json,explicit
+776,637,불카모스,Volcarona,base,1.96%,data/pixelmon/species/637_volcarona.json,explicit
+777,638,코바르온,Cobalion,base,0.39%,data/pixelmon/species/638_cobalion.json,explicit
+778,639,테라키온,Terrakion,base,0.39%,data/pixelmon/species/639_terrakion.json,explicit
+779,640,비리디온,Virizion,base,0.39%,data/pixelmon/species/640_virizion.json,explicit
+780,641,토네로스,Tornadus,incarnate,0.39%,data/pixelmon/species/641_tornadus.json,explicit
+781,641,토네로스,Tornadus,therian,0.39%,data/pixelmon/species/641_tornadus.json,inherited from species/base Stats
+782,642,볼트로스,Thundurus,incarnate,0.39%,data/pixelmon/species/642_thundurus.json,explicit
+783,642,볼트로스,Thundurus,therian,0.39%,data/pixelmon/species/642_thundurus.json,inherited from species/base Stats
+784,643,레시라무,Reshiram,base,5.88%,data/pixelmon/species/643_reshiram.json,explicit
+785,644,제크로무,Zekrom,base,5.88%,data/pixelmon/species/644_zekrom.json,explicit
+786,645,랜드로스,Landorus,incarnate,0.39%,data/pixelmon/species/645_landorus.json,explicit
+787,645,랜드로스,Landorus,therian,0.39%,data/pixelmon/species/645_landorus.json,inherited from species/base Stats
+788,646,큐레무,Kyurem,base,0.39%,data/pixelmon/species/646_kyurem.json,explicit
+789,646,큐레무,Kyurem,black,0.39%,data/pixelmon/species/646_kyurem.json,inherited from species/base Stats
+790,646,큐레무,Kyurem,white,0.39%,data/pixelmon/species/646_kyurem.json,inherited from species/base Stats
+791,647,케르디오,Keldeo,ordinary,0.39%,data/pixelmon/species/647_keldeo.json,explicit
+792,647,케르디오,Keldeo,resolute,0.39%,data/pixelmon/species/647_keldeo.json,inherited from species/base Stats
+793,648,메로엣타,Meloetta,aria,0.39%,data/pixelmon/species/648_meloetta.json,explicit
+794,649,게노세크트,Genesect,base,0.39%,data/pixelmon/species/649_genesect.json,explicit
+795,649,게노세크트,Genesect,burn,0.39%,data/pixelmon/species/649_genesect.json,inherited from species/base Stats
+796,649,게노세크트,Genesect,chill,0.39%,data/pixelmon/species/649_genesect.json,inherited from species/base Stats
+797,649,게노세크트,Genesect,douse,0.39%,data/pixelmon/species/649_genesect.json,inherited from species/base Stats
+798,649,게노세크트,Genesect,shock,0.39%,data/pixelmon/species/649_genesect.json,inherited from species/base Stats
+799,650,도치마론,Chespin,base,5.88%,data/pixelmon/species/650_chespin.json,explicit
+800,651,도치보구,Quilladin,base,5.88%,data/pixelmon/species/651_quilladin.json,explicit
+801,652,브리가론,Chesnaught,base,5.88%,data/pixelmon/species/652_chesnaught.json,explicit
+802,653,푸호꼬,Fennekin,base,5.88%,data/pixelmon/species/653_fennekin.json,explicit
+803,654,테르나,Braixen,base,5.88%,data/pixelmon/species/654_braixen.json,explicit
+804,655,마폭시,Delphox,base,5.88%,data/pixelmon/species/655_delphox.json,explicit
+805,656,개구마르,Froakie,base,5.88%,data/pixelmon/species/656_froakie.json,explicit
+806,657,개굴반장,Frogadier,base,5.88%,data/pixelmon/species/657_frogadier.json,explicit
+807,658,개굴닌자,Greninja,base,5.88%,data/pixelmon/species/658_greninja.json,explicit
+808,658,개굴닌자,Greninja,battle_bond,5.88%,data/pixelmon/species/658_greninja.json,inherited from species/base Stats
+809,659,파르빗,Bunnelby,base,33.33%,data/pixelmon/species/659_bunnelby.json,explicit
+810,660,파르토,Diggersby,base,16.60%,data/pixelmon/species/660_diggersby.json,explicit
+811,661,화살꼬빈,Fletchling,base,33.33%,data/pixelmon/species/661_fletchling.json,explicit
+812,662,불화살빈,Fletchinder,base,15.69%,data/pixelmon/species/662_fletchinder.json,explicit
+813,663,파이어로,Talonflame,base,5.88%,data/pixelmon/species/663_talonflame.json,explicit
+814,664,분이벌레,Scatterbug,base,33.33%,data/pixelmon/species/664_scatterbug.json,explicit
+815,665,분떠도리,Spewpa,base,15.69%,data/pixelmon/species/665_spewpa.json,explicit
+816,666,비비용,Vivillon,base,5.88%,data/pixelmon/species/666_vivillon.json,explicit
+817,667,레오꼬,Litleo,base,28.76%,data/pixelmon/species/667_litleo.json,explicit
+818,668,화염레오,Pyroar,base,8.49%,data/pixelmon/species/668_pyroar.json,explicit
+819,669,플라베베,Flabebe,base,29.41%,data/pixelmon/species/669_flabebe.json,explicit
+820,670,플라엣테,Floette,base,15.69%,data/pixelmon/species/670_floette.json,explicit
+821,670,플라엣테,Floette,az,15.69%,data/pixelmon/species/670_floette.json,inherited from species/base Stats
+822,671,플라제스,Florges,base,5.88%,data/pixelmon/species/671_florges.json,explicit
+823,672,메이클,Skiddo,base,26.15%,data/pixelmon/species/672_skiddo.json,explicit
+824,673,고고트,Gogoat,base,5.88%,data/pixelmon/species/673_gogoat.json,explicit
+825,674,판짱,Pancham,base,28.76%,data/pixelmon/species/674_pancham.json,explicit
+826,675,부란다,Pangoro,base,8.49%,data/pixelmon/species/675_pangoro.json,explicit
+827,676,트리미앙,Furfrou,natural,20.91%,data/pixelmon/species/676_furfrou.json,explicit
+828,676,트리미앙,Furfrou,dandy,20.91%,data/pixelmon/species/676_furfrou.json,explicit
+829,676,트리미앙,Furfrou,debutante,20.91%,data/pixelmon/species/676_furfrou.json,explicit
+830,676,트리미앙,Furfrou,heart,20.91%,data/pixelmon/species/676_furfrou.json,explicit
+831,676,트리미앙,Furfrou,matron,20.91%,data/pixelmon/species/676_furfrou.json,explicit
+832,676,트리미앙,Furfrou,star,20.91%,data/pixelmon/species/676_furfrou.json,explicit
+833,677,냐스퍼,Espurr,base,24.84%,data/pixelmon/species/677_espurr.json,explicit
+834,678,냐오닉스,Meowstic,base,9.80%,data/pixelmon/species/678_meowstic.json,explicit
+835,679,단칼빙,Honedge,base,23.53%,data/pixelmon/species/679_honedge.json,explicit
+836,680,쌍검킬,Doublade,base,11.76%,data/pixelmon/species/680_doublade.json,explicit
+837,681,킬가르도,Aegislash,shield,5.88%,data/pixelmon/species/681_aegislash.json,explicit
+838,682,슈쁘,Spritzee,base,26.15%,data/pixelmon/species/682_spritzee.json,explicit
+839,683,프레프티르,Aromatisse,base,18.31%,data/pixelmon/species/683_aromatisse.json,explicit
+840,684,나룸퍼프,Swirlix,base,26.15%,data/pixelmon/species/684_swirlix.json,explicit
+841,685,나루림,Slurpuff,base,18.31%,data/pixelmon/species/685_slurpuff.json,explicit
+842,686,오케이징,Inkay,base,24.84%,data/pixelmon/species/686_inkay.json,explicit
+843,687,칼라마네로,Malamar,base,10.46%,data/pixelmon/species/687_malamar.json,explicit
+844,688,거북손손,Binacle,base,15.69%,data/pixelmon/species/688_binacle.json,explicit
+845,689,거북손데스,Barbaracle,base,5.88%,data/pixelmon/species/689_barbaracle.json,explicit
+846,690,수레기,Skrelp,base,29.41%,data/pixelmon/species/690_skrelp.json,explicit
+847,691,드래캄,Dragalge,base,7.19%,data/pixelmon/species/691_dragalge.json,explicit
+848,692,완철포,Clauncher,base,29.41%,data/pixelmon/species/692_clauncher.json,explicit
+849,693,블로스터,Clawitzer,base,7.19%,data/pixelmon/species/693_clawitzer.json,explicit
+850,694,목도리키텔,Helioptile,base,24.84%,data/pixelmon/species/694_helioptile.json,explicit
+851,695,일레도리자드,Heliolisk,base,9.80%,data/pixelmon/species/695_heliolisk.json,explicit
+852,696,티고라스,Tyrunt,base,5.88%,data/pixelmon/species/696_tyrunt.json,explicit
+853,697,견고라스,Tyrantrum,base,5.88%,data/pixelmon/species/697_tyrantrum.json,explicit
+854,698,아마루스,Amaura,base,5.88%,data/pixelmon/species/698_amaura.json,explicit
+855,699,아마루르가,Aurorus,base,5.88%,data/pixelmon/species/699_aurorus.json,explicit
+856,700,님피아,Sylveon,base,5.88%,data/pixelmon/species/700_sylveon.json,explicit
+857,701,루차불,Hawlucha,base,13.07%,data/pixelmon/species/701_hawlucha.json,explicit
+858,702,데덴네,Dedenne,base,23.53%,data/pixelmon/species/702_dedenne.json,explicit
+859,703,멜리시,Carbink,base,7.84%,data/pixelmon/species/703_carbink.json,explicit
+860,704,미끄메라,Goomy,base,5.88%,data/pixelmon/species/704_goomy.json,explicit
+861,705,미끄네일,Sliggoo,base,5.88%,data/pixelmon/species/705_sliggoo.json,explicit
+862,705,미끄네일,Sliggoo,hisuian,5.88%,data/pixelmon/species/705_sliggoo.json,explicit
+863,706,미끄래곤,Goodra,base,5.88%,data/pixelmon/species/706_goodra.json,explicit
+864,706,미끄래곤,Goodra,hisuian,5.88%,data/pixelmon/species/706_goodra.json,explicit
+865,707,클레피,Klefki,base,9.80%,data/pixelmon/species/707_klefki.json,explicit
+866,708,나목령,Phantump,base,15.69%,data/pixelmon/species/708_phantump.json,explicit
+867,709,대로트,Trevenant,base,7.84%,data/pixelmon/species/709_trevenant.json,explicit
+868,710,호바귀,Pumpkaboo,base,15.69%,data/pixelmon/species/710_pumpkaboo.json,explicit
+869,711,펌킨인,Gourgeist,base,7.84%,data/pixelmon/species/711_gourgeist.json,explicit
+870,712,꽁어름,Bergmite,base,24.84%,data/pixelmon/species/712_bergmite.json,explicit
+871,713,크레베이스,Avalugg,base,7.19%,data/pixelmon/species/713_avalugg.json,explicit
+872,713,크레베이스,Avalugg,hisuian,7.19%,data/pixelmon/species/713_avalugg.json,explicit
+873,714,음뱃,Noibat,base,24.84%,data/pixelmon/species/714_noibat.json,explicit
+874,715,음번,Noivern,base,5.88%,data/pixelmon/species/715_noivern.json,explicit
+875,716,제르네아스,Xerneas,neutral,5.88%,data/pixelmon/species/716_xerneas.json,explicit
+876,716,제르네아스,Xerneas,active,5.88%,data/pixelmon/species/716_xerneas.json,inherited from species/base Stats
+877,717,이벨타르,Yveltal,base,5.88%,data/pixelmon/species/717_yveltal.json,explicit
+878,718,지가르데,Zygarde,fifty_percent,0.39%,data/pixelmon/species/718_zygarde.json,explicit
+879,718,지가르데,Zygarde,ten_percent,0.39%,data/pixelmon/species/718_zygarde.json,inherited from species/base Stats
+880,719,디안시,Diancie,base,0.39%,data/pixelmon/species/719_diancie.json,explicit
+881,720,후파,Hoopa,confined,0.39%,data/pixelmon/species/720_hoopa.json,explicit
+882,720,후파,Hoopa,unbound,0.39%,data/pixelmon/species/720_hoopa.json,inherited from species/base Stats
+883,721,볼케니온,Volcanion,base,0.39%,data/pixelmon/species/721_volcanion.json,explicit
+884,722,나몰빼미,Rowlet,base,5.88%,data/pixelmon/species/722_rowlet.json,explicit
+885,723,빼미스로우,Dartrix,base,5.88%,data/pixelmon/species/723_dartrix.json,explicit
+886,724,모크나이퍼,Decidueye,base,5.88%,data/pixelmon/species/724_decidueye.json,explicit
+887,724,모크나이퍼,Decidueye,hisuian,5.88%,data/pixelmon/species/724_decidueye.json,explicit
+888,725,냐오불,Litten,base,5.88%,data/pixelmon/species/725_litten.json,explicit
+889,726,냐오히트,Torracat,base,5.88%,data/pixelmon/species/726_torracat.json,explicit
+890,727,어흥염,Incineroar,base,5.88%,data/pixelmon/species/727_incineroar.json,explicit
+891,728,누리공,Popplio,base,5.88%,data/pixelmon/species/728_popplio.json,explicit
+892,729,키요공,Brionne,base,5.88%,data/pixelmon/species/729_brionne.json,explicit
+893,730,누리레느,Primarina,base,5.88%,data/pixelmon/species/730_primarina.json,explicit
+894,731,콕코구리,Pikipek,base,33.33%,data/pixelmon/species/731_pikipek.json,explicit
+895,732,크라파,Trumbeak,base,15.69%,data/pixelmon/species/732_trumbeak.json,explicit
+896,733,왕큰부리,Toucannon,base,5.88%,data/pixelmon/species/733_toucannon.json,explicit
+897,734,영구스,Yungoos,base,33.33%,data/pixelmon/species/734_yungoos.json,explicit
+898,735,형사구스,Gumshoos,base,16.60%,data/pixelmon/species/735_gumshoos.json,explicit
+899,736,턱지충이,Grubbin,base,33.33%,data/pixelmon/species/736_grubbin.json,explicit
+900,737,전지충이,Charjabug,base,15.69%,data/pixelmon/species/737_charjabug.json,explicit
+901,738,투구뿌논,Vikavolt,base,5.88%,data/pixelmon/species/738_vikavolt.json,explicit
+902,739,오기지게,Crabrawler,base,29.41%,data/pixelmon/species/739_crabrawler.json,explicit
+903,740,모단단게,Crabominable,base,7.84%,data/pixelmon/species/740_crabominable.json,explicit
+904,741,춤추새,Oricorio,baile,5.88%,data/pixelmon/species/741_oricorio.json,explicit
+905,741,춤추새,Oricorio,pompom,5.88%,data/pixelmon/species/741_oricorio.json,inherited from species/base Stats
+906,741,춤추새,Oricorio,pau,5.88%,data/pixelmon/species/741_oricorio.json,inherited from species/base Stats
+907,741,춤추새,Oricorio,sensu,5.88%,data/pixelmon/species/741_oricorio.json,inherited from species/base Stats
+908,742,에블리,Cutiefly,base,24.84%,data/pixelmon/species/742_cutiefly.json,explicit
+909,743,에리본,Ribombee,base,9.80%,data/pixelmon/species/743_ribombee.json,explicit
+910,744,암멍이,Rockruff,base,24.84%,data/pixelmon/species/744_rockruff.json,explicit
+911,745,루가루암,Lycanroc,midday,11.76%,data/pixelmon/species/745_lycanroc.json,explicit
+912,745,루가루암,Lycanroc,midnight,11.76%,data/pixelmon/species/745_lycanroc.json,inherited from species/base Stats
+913,745,루가루암,Lycanroc,dusk,11.76%,data/pixelmon/species/745_lycanroc.json,inherited from species/base Stats
+914,746,약어리,Wishiwashi,solo,7.84%,data/pixelmon/species/746_wishiwashi.json,explicit
+915,746,약어리,Wishiwashi,school,7.84%,data/pixelmon/species/746_wishiwashi.json,inherited from species/base Stats
+916,747,시마사리,Mareanie,base,24.84%,data/pixelmon/species/747_mareanie.json,explicit
+917,748,더시마사리,Toxapex,base,9.80%,data/pixelmon/species/748_toxapex.json,explicit
+918,749,머드나기,Mudbray,base,24.84%,data/pixelmon/species/749_mudbray.json,explicit
+919,750,만마드,Mudsdale,base,7.84%,data/pixelmon/species/750_mudsdale.json,explicit
+920,751,물거미,Dewpider,base,26.15%,data/pixelmon/species/751_dewpider.json,explicit
+921,752,깨비물거미,Araquanid,base,13.07%,data/pixelmon/species/752_araquanid.json,explicit
+922,753,짜랑랑,Fomantis,base,24.84%,data/pixelmon/species/753_fomantis.json,explicit
+923,754,라란티스,Lurantis,base,9.80%,data/pixelmon/species/754_lurantis.json,explicit
+924,755,자마슈,Morelull,base,24.84%,data/pixelmon/species/755_morelull.json,explicit
+925,756,마셰이드,Shiinotic,base,9.80%,data/pixelmon/species/756_shiinotic.json,explicit
+926,757,야도뇽,Salandit,base,15.69%,data/pixelmon/species/757_salandit.json,explicit
+927,758,염뉴트,Salazzle,base,5.88%,data/pixelmon/species/758_salazzle.json,explicit
+928,759,포곰곰,Stufful,base,18.31%,data/pixelmon/species/759_stufful.json,explicit
+929,760,이븐곰,Bewear,base,9.15%,data/pixelmon/species/760_bewear.json,explicit
+930,761,달콤아,Bounsweet,base,30.72%,data/pixelmon/species/761_bounsweet.json,explicit
+931,762,달무리나,Steenee,base,15.69%,data/pixelmon/species/762_steenee.json,explicit
+932,763,달코퀸,Tsareena,base,5.88%,data/pixelmon/species/763_tsareena.json,explicit
+933,764,큐아링,Comfey,base,7.84%,data/pixelmon/species/764_comfey.json,explicit
+934,765,하랑우탄,Oranguru,base,5.88%,data/pixelmon/species/765_oranguru.json,explicit
+935,766,내던숭이,Passimian,base,5.88%,data/pixelmon/species/766_passimian.json,explicit
+936,767,꼬시레,Wimpod,base,11.76%,data/pixelmon/species/767_wimpod.json,explicit
+937,768,갑주무사,Golisopod,base,5.88%,data/pixelmon/species/768_golisopod.json,explicit
+938,769,모래꿍,Sandygast,base,18.31%,data/pixelmon/species/769_sandygast.json,explicit
+939,770,모래성이당,Palossand,base,7.84%,data/pixelmon/species/770_palossand.json,explicit
+940,771,해무기,Pyukumuku,base,7.84%,data/pixelmon/species/771_pyukumuku.json,explicit
+941,772,타입:널,TypeNull,base,0.39%,data/pixelmon/species/772_typenull.json,explicit
+942,773,실버디,Silvally,base,0.39%,data/pixelmon/species/773_silvally.json,explicit
+943,773,실버디,Silvally,grass,0.39%,data/pixelmon/species/773_silvally.json,inherited from species/base Stats
+944,773,실버디,Silvally,fire,0.39%,data/pixelmon/species/773_silvally.json,inherited from species/base Stats
+945,773,실버디,Silvally,water,0.39%,data/pixelmon/species/773_silvally.json,inherited from species/base Stats
+946,773,실버디,Silvally,flying,0.39%,data/pixelmon/species/773_silvally.json,inherited from species/base Stats
+947,773,실버디,Silvally,bug,0.39%,data/pixelmon/species/773_silvally.json,inherited from species/base Stats
+948,773,실버디,Silvally,poison,0.39%,data/pixelmon/species/773_silvally.json,inherited from species/base Stats
+949,773,실버디,Silvally,electric,0.39%,data/pixelmon/species/773_silvally.json,inherited from species/base Stats
+950,773,실버디,Silvally,psychic,0.39%,data/pixelmon/species/773_silvally.json,inherited from species/base Stats
+951,773,실버디,Silvally,rock,0.39%,data/pixelmon/species/773_silvally.json,inherited from species/base Stats
+952,773,실버디,Silvally,ground,0.39%,data/pixelmon/species/773_silvally.json,inherited from species/base Stats
+953,773,실버디,Silvally,dark,0.39%,data/pixelmon/species/773_silvally.json,inherited from species/base Stats
+954,773,실버디,Silvally,ghost,0.39%,data/pixelmon/species/773_silvally.json,inherited from species/base Stats
+955,773,실버디,Silvally,steel,0.39%,data/pixelmon/species/773_silvally.json,inherited from species/base Stats
+956,773,실버디,Silvally,fighting,0.39%,data/pixelmon/species/773_silvally.json,inherited from species/base Stats
+957,773,실버디,Silvally,ice,0.39%,data/pixelmon/species/773_silvally.json,inherited from species/base Stats
+958,773,실버디,Silvally,dragon,0.39%,data/pixelmon/species/773_silvally.json,inherited from species/base Stats
+959,773,실버디,Silvally,fairy,0.39%,data/pixelmon/species/773_silvally.json,inherited from species/base Stats
+960,774,메테노,Minior,meteor,3.92%,data/pixelmon/species/774_minior.json,explicit
+961,774,메테노,Minior,core,3.92%,data/pixelmon/species/774_minior.json,inherited from species/base Stats
+962,775,자말라,Komala,base,5.88%,data/pixelmon/species/775_komala.json,explicit
+963,776,폭거북스,Turtonator,base,9.15%,data/pixelmon/species/776_turtonator.json,explicit
+964,777,토게데마루,Togedemaru,base,23.53%,data/pixelmon/species/777_togedemaru.json,explicit
+965,778,따라큐,Mimikyu,disguised,5.88%,data/pixelmon/species/778_mimikyu.json,explicit
+966,779,치갈기,Bruxish,base,10.46%,data/pixelmon/species/779_bruxish.json,explicit
+967,780,할비롱,Drampa,base,9.15%,data/pixelmon/species/780_drampa.json,explicit
+968,781,타타륜,Dhelmise,base,3.27%,data/pixelmon/species/781_dhelmise.json,explicit
+969,782,짜랑꼬,Jangmo-o,base,5.88%,data/pixelmon/species/782_jangmo-o.json,explicit
+970,783,짜랑고우,Hakamo-o,base,5.88%,data/pixelmon/species/783_hakamo-o.json,explicit
+971,784,짜랑고우거,Kommo-o,base,5.88%,data/pixelmon/species/784_kommo-o.json,explicit
+972,785,카푸꼬꼬꼭,TapuKoko,base,0.39%,data/pixelmon/species/785_tapukoko.json,explicit
+973,786,카푸나비나,TapuLele,base,0.39%,data/pixelmon/species/786_tapulele.json,explicit
+974,787,카푸브루루,TapuBulu,base,0.39%,data/pixelmon/species/787_tapubulu.json,explicit
+975,788,카푸느지느,TapuFini,base,0.39%,data/pixelmon/species/788_tapufini.json,explicit
+976,789,코스모그,Cosmog,base,0.39%,data/pixelmon/species/789_cosmog.json,explicit
+977,790,코스모움,Cosmoem,base,0.39%,data/pixelmon/species/790_cosmoem.json,explicit
+978,791,솔가레오,Solgaleo,base,0.39%,data/pixelmon/species/791_solgaleo.json,explicit
+979,791,솔가레오,Solgaleo,radiantsun,0.39%,data/pixelmon/species/791_solgaleo.json,inherited from species/base Stats
+980,792,루나아라,Lunala,base,0.39%,data/pixelmon/species/792_lunala.json,explicit
+981,792,루나아라,Lunala,fullmoon,0.39%,data/pixelmon/species/792_lunala.json,inherited from species/base Stats
+982,793,텅비드,Nihilego,base,5.88%,data/pixelmon/species/793_nihilego.json,explicit
+983,794,매시붕,Buzzwole,base,5.88%,data/pixelmon/species/794_buzzwole.json,explicit
+984,795,페로코체,Pheromosa,base,5.88%,data/pixelmon/species/795_pheromosa.json,explicit
+985,796,전수목,Xurkitree,base,5.88%,data/pixelmon/species/796_xurkitree.json,explicit
+986,797,철화구야,Celesteela,base,5.88%,data/pixelmon/species/797_celesteela.json,explicit
+987,798,종이신도,Kartana,base,5.88%,data/pixelmon/species/798_kartana.json,explicit
+988,799,악식킹,Guzzlord,base,5.88%,data/pixelmon/species/799_guzzlord.json,explicit
+989,800,네크로즈마,Necrozma,base,0.39%,data/pixelmon/species/800_necrozma.json,explicit
+990,800,네크로즈마,Necrozma,dusk,0.39%,data/pixelmon/species/800_necrozma.json,inherited from species/base Stats
+991,800,네크로즈마,Necrozma,dawn,0.39%,data/pixelmon/species/800_necrozma.json,inherited from species/base Stats
+992,801,마기아나,Magearna,base,0.39%,data/pixelmon/species/801_magearna.json,explicit
+993,801,마기아나,Magearna,original_color,0.39%,data/pixelmon/species/801_magearna.json,inherited from species/base Stats
+994,802,마샤도,Marshadow,base,0.39%,data/pixelmon/species/802_marshadow.json,explicit
+995,802,마샤도,Marshadow,zenith,0.39%,data/pixelmon/species/802_marshadow.json,inherited from species/base Stats
+996,803,베베놈,Poipole,base,5.88%,data/pixelmon/species/803_poipole.json,explicit
+997,804,아고용,Naganadel,base,5.88%,data/pixelmon/species/804_naganadel.json,explicit
+998,805,차곡차곡,Stakataka,base,3.92%,data/pixelmon/species/805_stakataka.json,explicit
+999,806,두파팡,Blacephalon,base,3.92%,data/pixelmon/species/806_blacephalon.json,explicit
+1000,807,제라오라,Zeraora,base,0.39%,data/pixelmon/species/807_zeraora.json,explicit
+1001,808,멜탄,Meltan,base,0.39%,data/pixelmon/species/808_meltan.json,explicit
+1002,809,멜메탈,Melmetal,base,0.39%,data/pixelmon/species/809_melmetal.json,explicit
+1003,810,흥나숭,Grookey,base,5.88%,data/pixelmon/species/810_grookey.json,explicit
+1004,811,채키몽,Thwackey,base,5.88%,data/pixelmon/species/811_thwackey.json,explicit
+1005,812,고릴타,Rillaboom,base,5.88%,data/pixelmon/species/812_rillaboom.json,explicit
+1006,813,염버니,Scorbunny,base,5.88%,data/pixelmon/species/813_scorbunny.json,explicit
+1007,814,래비풋,Raboot,base,5.88%,data/pixelmon/species/814_raboot.json,explicit
+1008,815,에이스번,Cinderace,base,5.88%,data/pixelmon/species/815_cinderace.json,explicit
+1009,816,울머기,Sobble,base,5.88%,data/pixelmon/species/816_sobble.json,explicit
+1010,817,누겔레온,Drizzile,base,5.88%,data/pixelmon/species/817_drizzile.json,explicit
+1011,818,인텔리레온,Inteleon,base,5.88%,data/pixelmon/species/818_inteleon.json,explicit
+1012,819,탐리스,Skwovet,base,33.33%,data/pixelmon/species/819_skwovet.json,explicit
+1013,820,요씽리스,Greedent,base,11.76%,data/pixelmon/species/820_greedent.json,explicit
+1014,821,파라꼬,Rookidee,base,33.33%,data/pixelmon/species/821_rookidee.json,explicit
+1015,822,파크로우,Corvisquire,base,15.69%,data/pixelmon/species/822_corvisquire.json,explicit
+1016,823,아머까오,Corviknight,base,5.88%,data/pixelmon/species/823_corviknight.json,explicit
+1017,824,두루지벌레,Blipbug,base,33.33%,data/pixelmon/species/824_blipbug.json,explicit
+1018,825,레돔벌레,Dottler,base,15.69%,data/pixelmon/species/825_dottler.json,explicit
+1019,826,이올브,Orbeetle,base,5.88%,data/pixelmon/species/826_orbeetle.json,explicit
+1020,827,훔처우,Nickit,base,33.33%,data/pixelmon/species/827_nickit.json,explicit
+1021,828,폭슬라이,Thievul,base,16.60%,data/pixelmon/species/828_thievul.json,explicit
+1022,829,꼬모카,Gossifleur,base,24.84%,data/pixelmon/species/829_gossifleur.json,explicit
+1023,830,백솜모카,Eldegoss,base,9.80%,data/pixelmon/species/830_eldegoss.json,explicit
+1024,831,우르,Wooloo,base,33.33%,data/pixelmon/species/831_wooloo.json,explicit
+1025,831,우르,Wooloo,shorn,33.33%,data/pixelmon/species/831_wooloo.json,inherited from species/base Stats
+1026,832,배우르,Dubwool,base,16.60%,data/pixelmon/species/832_dubwool.json,explicit
+1027,832,배우르,Dubwool,shorn,16.60%,data/pixelmon/species/832_dubwool.json,inherited from species/base Stats
+1028,833,깨물부기,Chewtle,base,33.33%,data/pixelmon/species/833_chewtle.json,explicit
+1029,834,갈가부기,Drednaw,base,9.80%,data/pixelmon/species/834_drednaw.json,explicit
+1030,835,멍파치,Yamper,base,33.33%,data/pixelmon/species/835_yamper.json,explicit
+1031,836,펄스멍,Boltund,base,5.88%,data/pixelmon/species/836_boltund.json,explicit
+1032,837,탄동,Rolycoly,base,33.33%,data/pixelmon/species/837_rolycoly.json,explicit
+1033,838,탄차곤,Carkol,base,15.69%,data/pixelmon/species/838_carkol.json,explicit
+1034,839,석탄산,Coalossal,base,5.88%,data/pixelmon/species/839_coalossal.json,explicit
+1035,840,과사삭벌레,Applin,base,33.33%,data/pixelmon/species/840_applin.json,explicit
+1036,841,애프룡,Flapple,base,5.88%,data/pixelmon/species/841_flapple.json,explicit
+1037,842,단지래플,Appletun,base,5.88%,data/pixelmon/species/842_appletun.json,explicit
+1038,843,모래뱀,Silicobra,base,33.33%,data/pixelmon/species/843_silicobra.json,explicit
+1039,844,사다이사,Sandaconda,base,15.69%,data/pixelmon/species/844_sandaconda.json,explicit
+1040,845,윽우지,Cramorant,base,5.88%,data/pixelmon/species/845_cramorant.json,explicit
+1041,846,찌로꼬치,Arrokuda,base,33.33%,data/pixelmon/species/846_arrokuda.json,explicit
+1042,847,꼬치조,Barraskewda,base,7.84%,data/pixelmon/species/847_barraskewda.json,explicit
+1043,848,일레즌,Toxel,base,9.80%,data/pixelmon/species/848_toxel.json,explicit
+1044,849,스트린더,Toxtricity,amped,5.88%,data/pixelmon/species/849_toxtricity.json,explicit
+1045,849,스트린더,Toxtricity,lowkey,5.88%,data/pixelmon/species/849_toxtricity.json,inherited from species/base Stats
+1046,850,태우지네,Sizzlipede,base,24.84%,data/pixelmon/species/850_sizzlipede.json,explicit
+1047,851,다태우지네,Centiskorch,base,9.80%,data/pixelmon/species/851_centiskorch.json,explicit
+1048,852,때때무노,Clobbopus,base,23.53%,data/pixelmon/species/852_clobbopus.json,explicit
+1049,853,케오퍼스,Grapploct,base,5.88%,data/pixelmon/species/853_grapploct.json,explicit
+1050,854,데인차,Sinistea,phony,15.69%,data/pixelmon/species/854_sinistea.json,explicit
+1051,854,데인차,Sinistea,antique,15.69%,data/pixelmon/species/854_sinistea.json,inherited from species/base Stats
+1052,855,포트데스,Polteageist,phony,7.84%,data/pixelmon/species/855_polteageist.json,explicit
+1053,855,포트데스,Polteageist,antique,7.84%,data/pixelmon/species/855_polteageist.json,inherited from species/base Stats
+1054,856,몸지브림,Hatenna,base,30.72%,data/pixelmon/species/856_hatenna.json,explicit
+1055,857,손지브림,Hattrem,base,15.69%,data/pixelmon/species/857_hattrem.json,explicit
+1056,858,브리무음,Hatterene,base,5.88%,data/pixelmon/species/858_hatterene.json,explicit
+1057,859,메롱꿍,Impidimp,base,33.33%,data/pixelmon/species/859_impidimp.json,explicit
+1058,860,쏘겨모,Morgrem,base,15.69%,data/pixelmon/species/860_morgrem.json,explicit
+1059,861,오롱털,Grimmsnarl,base,5.88%,data/pixelmon/species/861_grimmsnarl.json,explicit
+1060,862,가로막구리,Obstagoon,base,5.88%,data/pixelmon/species/862_obstagoon.json,explicit
+1061,863,나이킹,Perrserker,base,11.76%,data/pixelmon/species/863_perrserker.json,explicit
+1062,864,산호르곤,Cursola,base,3.92%,data/pixelmon/species/864_cursola.json,explicit
+1063,865,창파나이트,Sirfetchd,base,5.88%,data/pixelmon/species/865_sirfetchd.json,explicit
+1064,866,마임꽁꽁,MrRime,base,5.88%,data/pixelmon/species/866_mrrime.json,explicit
+1065,867,데스판,Runerigus,base,11.76%,data/pixelmon/species/867_runerigus.json,explicit
+1066,868,마빌크,Milcery,base,26.15%,data/pixelmon/species/868_milcery.json,explicit
+1067,869,마휘핑,Alcremie,base,13.07%,data/pixelmon/species/869_alcremie.json,explicit
+1068,870,대여르,Falinks,base,5.88%,data/pixelmon/species/870_falinks.json,explicit
+1069,871,찌르성게,Pincurchin,base,9.80%,data/pixelmon/species/871_pincurchin.json,explicit
+1070,872,누니머기,Snom,base,24.84%,data/pixelmon/species/872_snom.json,explicit
+1071,873,모스노우,Frosmoth,base,9.80%,data/pixelmon/species/873_frosmoth.json,explicit
+1072,874,돌헨진,Stonjourner,base,7.84%,data/pixelmon/species/874_stonjourner.json,explicit
+1073,875,빙큐보,Eiscue,ice_face,7.84%,data/pixelmon/species/875_eiscue.json,explicit
+1074,876,에써르,Indeedee,male,3.92%,data/pixelmon/species/876_indeedee.json,explicit
+1075,876,에써르,Indeedee,female,3.92%,data/pixelmon/species/876_indeedee.json,inherited from species/base Stats
+1076,877,모르페코,Morpeko,fullbelly,23.53%,data/pixelmon/species/877_morpeko.json,explicit
+1077,877,모르페코,Morpeko,hangry,23.53%,data/pixelmon/species/877_morpeko.json,inherited from species/base Stats
+1078,878,끼리동,Cufant,base,24.84%,data/pixelmon/species/878_cufant.json,explicit
+1079,879,대왕끼리동,Copperajah,base,11.76%,data/pixelmon/species/879_copperajah.json,explicit
+1080,880,파치래곤,Dracozolt,base,5.88%,data/pixelmon/species/880_dracozolt.json,explicit
+1081,881,파치르돈,Arctozolt,base,5.88%,data/pixelmon/species/881_arctozolt.json,explicit
+1082,882,어래곤,Dracovish,base,5.88%,data/pixelmon/species/882_dracovish.json,explicit
+1083,883,어치르돈,Arctovish,base,5.88%,data/pixelmon/species/883_arctovish.json,explicit
+1084,884,두랄루돈,Duraludon,base,5.88%,data/pixelmon/species/884_duraludon.json,explicit
+1085,885,드라꼰,Dreepy,base,5.88%,data/pixelmon/species/885_dreepy.json,explicit
+1086,886,드래런치,Drakloak,base,5.88%,data/pixelmon/species/886_drakloak.json,explicit
+1087,887,드래펄트,Dragapult,base,5.88%,data/pixelmon/species/887_dragapult.json,explicit
+1088,888,자시안,Zacian,hero,1.31%,data/pixelmon/species/888_zacian.json,explicit
+1089,889,자마젠타,Zamazenta,hero,1.31%,data/pixelmon/species/889_zamazenta.json,explicit
+1090,890,무한다이노,Eternatus,ordinary,1.31%,data/pixelmon/species/890_eternatus.json,explicit
+1091,891,치고마,Kubfu,base,0.39%,data/pixelmon/species/891_kubfu.json,explicit
+1092,892,우라오스,Urshifu,singlestrike,0.39%,data/pixelmon/species/892_urshifu.json,explicit
+1093,892,우라오스,Urshifu,rapidstrike,0.39%,data/pixelmon/species/892_urshifu.json,inherited from species/base Stats
+1094,893,자루도,Zarude,base,0.39%,data/pixelmon/species/893_zarude.json,explicit
+1095,894,레지에레키,Regieleki,base,0.39%,data/pixelmon/species/894_regieleki.json,explicit
+1096,895,레지드래고,Regidrago,base,0.39%,data/pixelmon/species/895_regidrago.json,explicit
+1097,896,블리자포스,Glastrier,base,0.39%,data/pixelmon/species/896_glastrier.json,explicit
+1098,897,레이스포스,Spectrier,base,0.39%,data/pixelmon/species/897_spectrier.json,explicit
+1099,898,버드렉스,Calyrex,base,0.39%,data/pixelmon/species/898_calyrex.json,explicit
+1100,898,버드렉스,Calyrex,icerider,0.39%,data/pixelmon/species/898_calyrex.json,inherited from species/base Stats
+1101,898,버드렉스,Calyrex,shadowrider,0.39%,data/pixelmon/species/898_calyrex.json,inherited from species/base Stats
+1102,899,신비록,Wyrdeer,base,3.27%,data/pixelmon/species/899_wyrdeer.json,explicit
+1103,900,사마자르,Kleavor,base,3.27%,data/pixelmon/species/900_kleavor.json,explicit
+1104,901,다투곰,Ursaluna,base,2.61%,data/pixelmon/species/901_ursaluna.json,explicit
+1105,901,다투곰,Ursaluna,bloodmoon,2.61%,data/pixelmon/species/901_ursaluna.json,inherited from species/base Stats
+1106,902,대쓰여너,Basculegion,male,17.64%,data/pixelmon/species/902_basculegion.json,explicit
+1107,902,대쓰여너,Basculegion,female,17.64%,data/pixelmon/species/902_basculegion.json,inherited from species/base Stats
+1108,903,포푸니크,Sneasler,base,17.64%,data/pixelmon/species/903_sneasler.json,explicit
+1109,904,장침바루,Overqwil,base,17.64%,data/pixelmon/species/904_overqwil.json,explicit
+1110,905,러브로스,Enamorus,incarnate,0.39%,data/pixelmon/species/905_enamorus.json,explicit
+1111,905,러브로스,Enamorus,therian,0.39%,data/pixelmon/species/905_enamorus.json,inherited from species/base Stats
+1112,906,냐오하,Sprigatito,base,5.88%,data/pixelmon/species/906_sprigatito.json,explicit
+1113,907,나로테,Floragato,base,5.88%,data/pixelmon/species/907_floragato.json,explicit
+1114,908,마스카나,Meowscarada,base,5.88%,data/pixelmon/species/908_meowscarada.json,explicit
+1115,909,뜨아거,Fuecoco,base,5.88%,data/pixelmon/species/909_fuecoco.json,explicit
+1116,910,악뜨거,Crocalor,base,5.88%,data/pixelmon/species/910_crocalor.json,explicit
+1117,911,라우드본,Skeledirge,base,5.88%,data/pixelmon/species/911_skeledirge.json,explicit
+1118,912,꾸왁스,Quaxly,base,5.88%,data/pixelmon/species/912_quaxly.json,explicit
+1119,913,아꾸왁,Quaxwell,base,5.88%,data/pixelmon/species/913_quaxwell.json,explicit
+1120,914,웨이니발,Quaquaval,base,5.88%,data/pixelmon/species/914_quaquaval.json,explicit
+1121,915,맛보돈,Lechonk,base,33.33%,data/pixelmon/species/915_lechonk.json,explicit
+1122,916,퍼퓨돈,Oinkologne,male,13.07%,data/pixelmon/species/916_oinkologne.json,explicit
+1123,916,퍼퓨돈,Oinkologne,female,13.07%,data/pixelmon/species/916_oinkologne.json,inherited from species/base Stats
+1124,917,타랜툴라,Tarountula,base,33.33%,data/pixelmon/species/917_tarountula.json,explicit
+1125,918,트래피더,Spidops,base,15.69%,data/pixelmon/species/918_spidops.json,explicit
+1126,919,콩알뚜기,Nymble,base,24.84%,data/pixelmon/species/919_nymble.json,explicit
+1127,920,엑스레그,Lokix,base,3.92%,data/pixelmon/species/920_lokix.json,explicit
+1128,921,빠모,Pawmi,base,24.84%,data/pixelmon/species/921_pawmi.json,explicit
+1129,922,빠모트,Pawmo,base,10.46%,data/pixelmon/species/922_pawmo.json,explicit
+1130,923,빠르모트,Pawmot,base,5.88%,data/pixelmon/species/923_pawmot.json,explicit
+1131,924,두리쥐,Tandemaus,base,19.61%,data/pixelmon/species/924_tandemaus.json,explicit
+1132,925,파밀리쥐,Maushold,family_four,9.80%,data/pixelmon/species/925_maushold.json,explicit
+1133,925,파밀리쥐,Maushold,family_three,9.80%,data/pixelmon/species/925_maushold.json,inherited from species/base Stats
+1134,926,쫀도기,Fidough,base,24.84%,data/pixelmon/species/926_fidough.json,explicit
+1135,927,바우첼,Dachsbun,base,11.76%,data/pixelmon/species/927_dachsbun.json,explicit
+1136,928,미니브,Smoliv,base,33.33%,data/pixelmon/species/928_smoliv.json,explicit
+1137,929,올리뇨,Dolliv,base,15.69%,data/pixelmon/species/929_dolliv.json,explicit
+1138,930,올리르바,Arboliva,base,5.88%,data/pixelmon/species/930_arboliva.json,explicit
+1139,931,시비꼬,Squawkabilly,green,24.84%,data/pixelmon/species/931_squawkabilly.json,explicit
+1140,931,시비꼬,Squawkabilly,blue,24.84%,data/pixelmon/species/931_squawkabilly.json,inherited from species/base Stats
+1141,931,시비꼬,Squawkabilly,yellow,24.84%,data/pixelmon/species/931_squawkabilly.json,inherited from species/base Stats
+1142,931,시비꼬,Squawkabilly,white,24.84%,data/pixelmon/species/931_squawkabilly.json,inherited from species/base Stats
+1143,932,베베솔트,Nacli,base,33.33%,data/pixelmon/species/932_nacli.json,explicit
+1144,933,스태솔트,Naclstack,base,15.69%,data/pixelmon/species/933_naclstack.json,explicit
+1145,934,콜로솔트,Garganacl,base,5.88%,data/pixelmon/species/934_garganacl.json,explicit
+1146,935,카르본,Charcadet,base,11.76%,data/pixelmon/species/935_charcadet.json,explicit
+1147,936,카디나르마,Armarouge,base,3.27%,data/pixelmon/species/936_armarouge.json,explicit
+1148,937,파라블레이즈,Ceruledge,base,3.27%,data/pixelmon/species/937_ceruledge.json,explicit
+1149,938,빈나두,Tadbulb,base,24.84%,data/pixelmon/species/938_tadbulb.json,explicit
+1150,939,찌리배리,Bellibolt,base,6.54%,data/pixelmon/species/939_bellibolt.json,explicit
+1151,940,찌리비,Wattrel,base,23.53%,data/pixelmon/species/940_wattrel.json,explicit
+1152,941,찌리비크,Kilowattrel,base,11.76%,data/pixelmon/species/941_kilowattrel.json,explicit
+1153,942,오라티프,Maschiff,base,19.61%,data/pixelmon/species/942_maschiff.json,explicit
+1154,943,마피티프,Mabosstiff,base,9.80%,data/pixelmon/species/943_mabosstiff.json,explicit
+1155,944,땃쭈르,Shroodle,base,24.84%,data/pixelmon/species/944_shroodle.json,explicit
+1156,945,태깅구르,Grafaiai,base,11.76%,data/pixelmon/species/945_grafaiai.json,explicit
+1157,946,그푸리,Bramblin,base,24.84%,data/pixelmon/species/946_bramblin.json,explicit
+1158,947,공푸리,Brambleghast,base,5.88%,data/pixelmon/species/947_brambleghast.json,explicit
+1159,948,들눈해,Toedscool,base,24.84%,data/pixelmon/species/948_toedscool.json,explicit
+1160,949,육파리,Toedscruel,base,11.76%,data/pixelmon/species/949_toedscruel.json,explicit
+1161,950,절벼게,Klawf,base,15.69%,data/pixelmon/species/950_klawf.json,explicit
+1162,951,캡싸이,Capsakid,base,24.84%,data/pixelmon/species/951_capsakid.json,explicit
+1163,952,스코빌런,Scovillain,base,9.80%,data/pixelmon/species/952_scovillain.json,explicit
+1164,953,구르데,Rellor,base,24.84%,data/pixelmon/species/953_rellor.json,explicit
+1165,954,베라카스,Rabsca,base,5.88%,data/pixelmon/species/954_rabsca.json,explicit
+1166,955,하느라기,Flittle,base,15.69%,data/pixelmon/species/955_flittle.json,explicit
+1167,956,클레스퍼트라,Espathra,base,7.84%,data/pixelmon/species/956_espathra.json,explicit
+1168,957,어리짱,Tinkatink,base,24.84%,data/pixelmon/species/957_tinkatink.json,explicit
+1169,958,벼리짱,Tinkatuff,base,11.76%,data/pixelmon/species/958_tinkatuff.json,explicit
+1170,959,두드리짱,Tinkaton,base,5.88%,data/pixelmon/species/959_tinkaton.json,explicit
+1171,960,바다그다,Wiglett,base,33.33%,data/pixelmon/species/960_wiglett.json,explicit
+1172,961,바닥트리오,Wugtrio,base,6.54%,data/pixelmon/species/961_wugtrio.json,explicit
+1173,962,떨구새,Bombirdier,base,3.27%,data/pixelmon/species/962_bombirdier.json,explicit
+1174,963,맨돌핀,Finizen,base,26.15%,data/pixelmon/species/963_finizen.json,explicit
+1175,964,돌핀맨,Palafin,zero,5.88%,data/pixelmon/species/964_palafin.json,explicit
+1176,965,부르롱,Varoom,base,24.84%,data/pixelmon/species/965_varoom.json,explicit
+1177,966,부르르룸,Revavroom,base,9.80%,data/pixelmon/species/966_revavroom.json,explicit
+1178,967,모토마,Cyclizar,base,24.84%,data/pixelmon/species/967_cyclizar.json,explicit
+1179,968,꿈트렁,Orthworm,base,3.27%,data/pixelmon/species/968_orthworm.json,explicit
+1180,969,초롱순,Glimmet,base,9.15%,data/pixelmon/species/969_glimmet.json,explicit
+1181,970,킬라플로르,Glimmora,base,3.27%,data/pixelmon/species/970_glimmora.json,explicit
+1182,971,망망이,Greavard,base,15.69%,data/pixelmon/species/971_greavard.json,explicit
+1183,972,묘두기,Houndstone,base,7.84%,data/pixelmon/species/972_houndstone.json,explicit
+1184,973,꼬이밍고,Flamigo,base,13.07%,data/pixelmon/species/973_flamigo.json,explicit
+1185,974,터벅고래,Cetoddle,base,19.61%,data/pixelmon/species/974_cetoddle.json,explicit
+1186,975,우락고래,Cetitan,base,6.54%,data/pixelmon/species/975_cetitan.json,explicit
+1187,976,가비루사,Veluza,base,13.07%,data/pixelmon/species/976_veluza.json,explicit
+1188,977,어써러셔,Dondozo,base,3.27%,data/pixelmon/species/977_dondozo.json,explicit
+1189,978,싸리용,Tatsugiri,curly,13.07%,data/pixelmon/species/978_tatsugiri.json,explicit
+1190,978,싸리용,Tatsugiri,droopy,13.07%,data/pixelmon/species/978_tatsugiri.json,inherited from species/base Stats
+1191,978,싸리용,Tatsugiri,stretchy,13.07%,data/pixelmon/species/978_tatsugiri.json,inherited from species/base Stats
+1192,979,저승갓숭,Annihilape,base,5.88%,data/pixelmon/species/979_annihilape.json,explicit
+1193,980,토오,Clodsire,base,11.76%,data/pixelmon/species/980_clodsire.json,explicit
+1194,981,키키링,Farigiraf,base,5.88%,data/pixelmon/species/981_farigiraf.json,explicit
+1195,982,노고고치,Dudunsparce,two_segment,5.88%,data/pixelmon/species/982_dudunsparce.json,explicit
+1196,982,노고고치,Dudunsparce,three_segment,5.88%,data/pixelmon/species/982_dudunsparce.json,inherited from species/base Stats
+1197,983,대도각참,Kingambit,base,3.27%,data/pixelmon/species/983_kingambit.json,explicit
+1198,984,위대한엄니,GreatTusk,base,3.92%,data/pixelmon/species/984_greattusk.json,explicit
+1199,985,우렁찬꼬리,ScreamTail,base,6.54%,data/pixelmon/species/985_screamtail.json,explicit
+1200,986,사나운버섯,BruteBonnet,base,6.54%,data/pixelmon/species/986_brutebonnet.json,explicit
+1201,987,날개치는머리,FlutterMane,base,3.92%,data/pixelmon/species/987_fluttermane.json,explicit
+1202,988,땅을기는날개,SlitherWing,base,3.92%,data/pixelmon/species/988_slitherwing.json,explicit
+1203,989,모래털가죽,SandyShocks,base,3.92%,data/pixelmon/species/989_sandyshocks.json,explicit
+1204,990,무쇠바퀴,IronTreads,base,3.92%,data/pixelmon/species/990_irontreads.json,explicit
+1205,991,무쇠보따리,IronBundle,base,6.54%,data/pixelmon/species/991_ironbundle.json,explicit
+1206,992,무쇠손,IronHands,base,6.54%,data/pixelmon/species/992_ironhands.json,explicit
+1207,993,무쇠머리,IronJugulis,base,3.92%,data/pixelmon/species/993_ironjugulis.json,explicit
+1208,994,무쇠독나방,IronMoth,base,3.92%,data/pixelmon/species/994_ironmoth.json,explicit
+1209,995,무쇠가시,IronThorns,base,3.92%,data/pixelmon/species/995_ironthorns.json,explicit
+1210,996,드니차,Frigibax,base,5.88%,data/pixelmon/species/996_frigibax.json,explicit
+1211,997,드니꽁,Arctibax,base,3.27%,data/pixelmon/species/997_arctibax.json,explicit
+1212,998,드닐레이브,Baxcalibur,base,1.31%,data/pixelmon/species/998_baxcalibur.json,explicit
+1213,999,모으령,Gimmighoul,chest,5.88%,data/pixelmon/species/999_gimmighoul.json,explicit
+1214,999,모으령,Gimmighoul,roaming,5.88%,data/pixelmon/species/999_gimmighoul.json,inherited from species/base Stats
+1215,1000,타부자고,Gholdengo,base,5.88%,data/pixelmon/species/1000_gholdengo.json,explicit
+1216,1001,총지엔,Wo-Chien,base,0.78%,data/pixelmon/species/1001_wo-chien.json,explicit
+1217,1002,파오젠,Chien-Pao,base,0.78%,data/pixelmon/species/1002_chien-pao.json,explicit
+1218,1003,딩루,Ting-Lu,base,0.78%,data/pixelmon/species/1003_ting-lu.json,explicit
+1219,1004,위유이,Chi-Yu,base,0.78%,data/pixelmon/species/1004_chi-yu.json,explicit
+1220,1005,고동치는달,RoaringMoon,base,1.31%,data/pixelmon/species/1005_roaringmoon.json,explicit
+1221,1006,무쇠무인,IronValiant,base,1.31%,data/pixelmon/species/1006_ironvaliant.json,explicit
+1222,1007,코라이돈,Koraidon,base,0.39%,data/pixelmon/species/1007_koraidon.json,explicit
+1223,1008,미라이돈,Miraidon,base,0.39%,data/pixelmon/species/1008_miraidon.json,explicit
+1224,1009,굽이치는물결,WalkingWake,base,0.65%,data/pixelmon/species/1009_walkingwake.json,explicit
+1225,1010,무쇠잎새,IronLeaves,base,0.65%,data/pixelmon/species/1010_ironleaves.json,explicit
+1226,1011,과미르,Dipplin,base,5.88%,data/pixelmon/species/1011_dipplin.json,explicit
+1227,1012,차데스,Poltchageist,counterfeit,15.69%,data/pixelmon/species/1012_poltchageist.json,explicit
+1228,1012,차데스,Poltchageist,artisan,15.69%,data/pixelmon/species/1012_poltchageist.json,inherited from species/base Stats
+1229,1013,그우린차,Sinistcha,unremarkable,7.84%,data/pixelmon/species/1013_sinistcha.json,explicit
+1230,1013,그우린차,Sinistcha,masterpiece,7.84%,data/pixelmon/species/1013_sinistcha.json,inherited from species/base Stats
+1231,1014,조타구,Okidogi,base,0.39%,data/pixelmon/species/1014_okidogi.json,explicit
+1232,1015,이야후,Munkidori,base,0.39%,data/pixelmon/species/1015_munkidori.json,explicit
+1233,1016,기로치,Fezandipiti,base,0.39%,data/pixelmon/species/1016_fezandipiti.json,explicit
+1234,1017,오거폰,Ogerpon,teal,0.65%,data/pixelmon/species/1017_ogerpon.json,explicit
+1235,1017,오거폰,Ogerpon,wellspring,0.65%,data/pixelmon/species/1017_ogerpon.json,inherited from species/base Stats
+1236,1017,오거폰,Ogerpon,hearthflame,0.65%,data/pixelmon/species/1017_ogerpon.json,inherited from species/base Stats
+1237,1017,오거폰,Ogerpon,cornerstone,0.65%,data/pixelmon/species/1017_ogerpon.json,inherited from species/base Stats
+1238,1018,브리두라스,Archaludon,base,1.31%,data/pixelmon/species/1018_archaludon.json,explicit
+1239,1019,과미드라,Hydrapple,base,1.31%,data/pixelmon/species/1019_hydrapple.json,explicit
+1240,1020,꿰뚫는화염,GougingFire,base,1.31%,data/pixelmon/species/1020_gougingfire.json,explicit
+1241,1021,날뛰는우레,RagingBolt,base,1.31%,data/pixelmon/species/1021_ragingbolt.json,explicit
+1242,1022,무쇠암석,IronBoulder,base,1.31%,data/pixelmon/species/1022_ironboulder.json,explicit
+1243,1023,무쇠감투,IronCrown,base,1.31%,data/pixelmon/species/1023_ironcrown.json,explicit
+1244,1024,테라파고스,Terapagos,normal,0.39%,data/pixelmon/species/1024_terapagos.json,explicit
+1245,1025,복숭악동,Pecharunt,base,0.39%,data/pixelmon/species/1025_pecharunt.json,explicit
+1246,1026,초로삐,Browt,base,5.88%,data/pixelmon/species/1026_browt.json,explicit
+1247,1029,포뭉이,Pombon,base,5.88%,data/pixelmon/species/1029_pombon.json,explicit
+1248,1032,미초리,Gecqua,base,5.88%,data/pixelmon/species/1032_gecqua.json,explicit

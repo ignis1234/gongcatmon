@@ -44,9 +44,11 @@ const BALL_SLUGS={
  "몬스터볼":"poke-ball","수퍼볼":"great-ball","슈퍼볼":"great-ball","하이퍼볼":"ultra-ball","퀵볼":"quick-ball","다크볼":"dusk-ball",
  "레벨볼":"level-ball","타이마볼":"timer-ball","드림볼":"dream-ball","리피드볼":"repeat-ball","리피트볼":"repeat-ball","다이브볼":"dive-ball",
  "헤비볼":"heavy-ball","스피드볼":"fast-ball","러브러브볼":"love-ball","프레미어볼":"premier-ball","마스터볼":"master-ball","파크볼":"park-ball",
- "GS볼":"gs-ball","울트라볼":"beast-ball","오리진볼":"origin-ball","(히스이) 몬스터볼":"poke-ball-hisui","(히스이) 슈퍼볼":"great-ball-hisui",
- "(히스이) 수퍼볼":"great-ball-hisui","(히스이) 하이퍼볼":"ultra-ball-hisui","(히스이) 헤비볼":"heavy-ball-hisui","(히스이) 메가톤볼":"leaden-ball",
- "(히스이) 기가톤볼":"gigaton-ball","(히스이) 페더볼":"feather-ball","(히스이) 윙볼":"wing-ball","(히스이) 제트볼":"jet-ball"
+ "프렌드볼":"friend-ball","루어볼":"lure-ball","럭셔리볼":"luxury-ball","문볼":"moon-ball","네스트볼":"nest-ball","넷트볼":"net-ball",
+ "사파리볼":"safari-ball","콤페볼":"sport-ball","힐볼":"heal-ball","페더볼":"feather-ball","윙볼":"wing-ball","제트볼":"jet-ball","메가톤볼":"leaden-ball","기가톤볼":"gigaton-ball",
+ "프레셔스볼":"cherish-ball","스트레인지볼":"strange-ball","GS볼":"gs-ball","울트라볼":"beast-ball","오리진볼":"origin-ball","크리스마스볼":"christmas-ball",
+ "고대의 몬스터볼":"poke-ball-hisui","고대의 수퍼볼":"great-ball-hisui","고대의 하이퍼볼":"ultra-ball-hisui","고대의 헤비볼":"heavy-ball-hisui",
+ "(히스이) 몬스터볼":"poke-ball-hisui","(히스이) 슈퍼볼":"great-ball-hisui","(히스이) 수퍼볼":"great-ball-hisui","(히스이) 하이퍼볼":"ultra-ball-hisui","(히스이) 헤비볼":"heavy-ball-hisui","(히스이) 메가톤볼":"leaden-ball","(히스이) 기가톤볼":"gigaton-ball","(히스이) 페더볼":"feather-ball","(히스이) 윙볼":"wing-ball","(히스이) 제트볼":"jet-ball"
 };
 
 const BALL_WIKI={
@@ -54,6 +56,28 @@ const BALL_WIKI={
  "(히스이) 몬스터볼":"Grid_Poke_Ball_(Hisui).png","(히스이) 슈퍼볼":"Grid_Great_Ball_(Hisui).png","(히스이) 하이퍼볼":"Grid_Ultra_Ball_(Hisui).png",
  "(히스이) 헤비볼":"Grid_Heavy_Ball_(Hisui).png","(히스이) 메가톤볼":"Grid_Leaden_Ball.png","(히스이) 기가톤볼":"Grid_Gigaton_Ball.png",
  "(히스이) 페더볼":"Grid_Feather_Ball.png","(히스이) 윙볼":"Grid_Wing_Ball.png","(히스이) 제트볼":"Grid_Jet_Ball.png"
+};
+const BALL_LOCAL_STEMS={
+ "고대의 몬스터볼":"ancient_poke_ball","고대의 수퍼볼":"ancient_great_ball","고대의 하이퍼볼":"ancient_ultra_ball","고대의 헤비볼":"ancient_heavy_ball",
+ "(히스이) 몬스터볼":"ancient_poke_ball","(히스이) 수퍼볼":"ancient_great_ball","(히스이) 슈퍼볼":"ancient_great_ball","(히스이) 하이퍼볼":"ancient_ultra_ball","(히스이) 헤비볼":"ancient_heavy_ball",
+ "메가톤볼":"leaden_ball","기가톤볼":"gigaton_ball","페더볼":"feather_ball","윙볼":"wing_ball","제트볼":"jet_ball"
+};
+
+const BALL_LOCAL_BY_NAME={
+ "몬스터볼":"images/items/poke_ball.png","수퍼볼":"images/items/great_ball.png","슈퍼볼":"images/items/great_ball.png","하이퍼볼":"images/items/ultra_ball.png",
+ "퀵볼":"images/items/quick_ball.png","다크볼":"images/items/dusk_ball.png","레벨볼":"images/items/level_ball.png","타이마볼":"images/items/timer_ball.png",
+ "드림볼":"images/items/dream_ball.png","리피드볼":"images/items/repeat_ball.png","리피트볼":"images/items/repeat_ball.png","다이브볼":"images/items/dive_ball.png",
+ "헤비볼":"images/items/heavy_ball.png","스피드볼":"images/items/fast_ball.png","러브러브볼":"images/items/love_ball.png","프레미어볼":"images/items/premier_ball.png",
+ "마스터볼":"images/items/master_ball.png","파크볼":"images/items/park_ball.png","프렌드볼":"images/items/friend_ball.png","루어볼":"images/items/lure_ball.png",
+ "럭셔리볼":"images/items/luxury_ball.png","문볼":"images/items/moon_ball.png","네스트볼":"images/items/nest_ball.png","넷트볼":"images/items/net_ball.png",
+ "사파리볼":"images/items/safari_ball.png","콤페볼":"images/items/sport_ball.png","힐볼":"images/items/heal_ball.png","페더볼":"images/items/feather_ball.png",
+ "윙볼":"images/items/wing_ball.png","제트볼":"images/items/jet_ball.png","메가톤볼":"images/items/leaden_ball.png","기가톤볼":"images/items/gigaton_ball.png",
+ "프레셔스볼":"images/items/cherish_ball.png","스트레인지볼":"images/items/strange_ball.png","GS볼":"images/items/gs_ball.png","울트라볼":"images/items/beast_ball.png",
+ "오리진볼":"images/items/origin_ball.png","크리스마스볼":"images/items/christmas_ball.png","고대의 몬스터볼":"images/items/ancient_poke_ball.png","고대의 수퍼볼":"images/items/ancient_great_ball.png",
+ "고대의 하이퍼볼":"images/items/ancient_ultra_ball.png","고대의 헤비볼":"images/items/ancient_heavy_ball.png","(히스이) 몬스터볼":"images/items/ancient_poke_ball.png",
+ "(히스이) 수퍼볼":"images/items/ancient_great_ball.png","(히스이) 슈퍼볼":"images/items/ancient_great_ball.png","(히스이) 하이퍼볼":"images/items/ancient_ultra_ball.png",
+ "(히스이) 헤비볼":"images/items/ancient_heavy_ball.png","(히스이) 메가톤볼":"images/items/leaden_ball.png","(히스이) 기가톤볼":"images/items/gigaton_ball.png",
+ "(히스이) 페더볼":"images/items/feather_ball.png","(히스이) 윙볼":"images/items/wing_ball.png","(히스이) 제트볼":"images/items/jet_ball.png"
 };
 
 const ITEM_SLUG_PATTERNS=[
@@ -306,7 +330,9 @@ const LOCAL_ITEM_HINTS=[
 function localItemCandidates(name=""){
  const clean=normalizeText(name).split("\\n")[0].replace(/\\*.*$/,"").trim();
  const out=[];
- const ballKey=Object.keys(BALL_SLUGS).find(k=>clean===k||clean.includes(k));
+ const exactStem=BALL_LOCAL_STEMS?.[clean];
+ if(exactStem){const p=localItemByStem(exactStem);if(p)out.push(p)}
+ const ballKey=Object.keys(BALL_SLUGS).find(k=>clean===k)||Object.keys(BALL_SLUGS).find(k=>clean.includes(k));
  if(ballKey){
    const slug=BALL_SLUGS[ballKey].replaceAll("-","_");
    [slug,slug.replace("_ball","ball"),slug.replace("poke_","poke")].forEach(s=>{const p=localItemByStem(s);if(p)out.push(p)});
@@ -389,13 +415,14 @@ function manualItemImage(name=""){
 }
 function itemImageCandidates(name="",exactPath=""){
  const clean=normalizeText(name).split("\n")[0].replace(/\*.*$/,"").trim();
- const list=[exactPath,manualItemImage(name),...localItemCandidates(name)].filter(Boolean);
- const ballKey=Object.keys(BALL_SLUGS).find(k=>clean===k||clean.includes(k));
+ const ballKey=Object.keys(BALL_SLUGS).find(k=>clean===k)||Object.keys(BALL_SLUGS).find(k=>clean.includes(k));
+ const directBallLocal=BALL_LOCAL_BY_NAME[clean]||BALL_LOCAL_BY_NAME[ballKey||""]||"";
+ const list=[exactPath,directBallLocal,manualItemImage(name),...localItemCandidates(name)].filter(Boolean);
  if(ballKey){
    list.push(itemPokeUrl(BALL_SLUGS[ballKey]));
    if(BALL_WIKI[ballKey])list.push(wikiFile(BALL_WIKI[ballKey]));
    list.push(wikiFile(`Grid_${clean.replaceAll(" ","_")}.png`));
-   return list;
+   return [...new Set(list)];
  }
  for(const [k,slug] of ITEM_SLUG_PATTERNS)if(clean.includes(k)){list.push(itemPokeUrl(slug));break}
  for(const [k,file] of PIXELMON_ITEM_FILES)if(clean.includes(k)){list.unshift(wikiFile(file));break}
@@ -454,7 +481,9 @@ function mapDexRows(rows){
    mount:rowValue(r,12),
    image:(window.GONGKETMON_STATIC_DATA?.dexImageExact?.[rowIndex]||""),
    highresImage:(window.GONGKETMON_STATIC_DATA?.dexHighresExact?.[rowIndex]||""),
-   exactForm:(window.GONGKETMON_STATIC_DATA?.dexFormExact?.[rowIndex]||"")
+   exactForm:(window.GONGKETMON_STATIC_DATA?.dexFormExact?.[rowIndex]||""),
+   catchPercent:(window.GONGKETMON_STATIC_DATA?.catchPercentExact?.[rowIndex]??null),
+   catchRateInternal:(window.GONGKETMON_STATIC_DATA?.catchRateInternalExact?.[rowIndex]??null)
   });
  }
  const nums=new Set(base.map(x=>x.dexId).filter(Boolean));
@@ -491,7 +520,8 @@ function renderDexFilters(){return`<div class="filters panel">
  <select id="timeFilter" class="select"><option value="">모든 시간</option><option>낮</option><option>밤</option><option>아침</option><option>오후</option><option>일출</option><option>일몰</option><option>자정</option><option>언제든</option></select>
  <select id="mountFilter" class="select"><option value="">모든 탈것</option><option>지상</option><option>공중</option><option>수중</option></select></div>
  <div class="quick-filters"><button class="chip-btn active" data-quick="">전체</button><button class="chip-btn" data-quick="스타팅">스타팅</button><button class="chip-btn" data-quick="전설">전설</button><button class="chip-btn" data-quick="환상">환상</button><button class="chip-btn" data-quick="9.4.0 신규">🆕 9.4.0 신규</button></div>`}
-function dexCard(p,index){const n=splitPokemonName(p.name);return`<article class="pokemon-card" data-index="${index}" tabindex="0"><div class="card-top"><span class="dex-no">#${esc(p.dexId||p.no||"—")}</span><span class="stat-pill">BST ${esc(p.stat||"—")}</span></div><div class="art-wrap">${imgTag(dexExactImageCandidates(p),n.ko,"pixel-img")}</div><div class="card-body"><h3>${esc(n.ko)}</h3><div class="en-name">${esc(n.en)}</div>${n.tags?`<div class="tagline">${esc(n.tags)}</div>`:""}<div class="type-row">${typeChips(p.type)}</div></div></article>`}
+function formatCatchPercent(v){const n=Number(v);return Number.isFinite(n)?`${n.toFixed(2)}%`:"—"}
+function dexCard(p,index){const n=splitPokemonName(p.name);return`<article class="pokemon-card" data-index="${index}" tabindex="0"><div class="card-top"><span class="dex-no">#${esc(p.dexId||p.no||"—")}</span><span class="stat-pill">BST ${esc(p.stat||"—")}</span></div><div class="art-wrap">${imgTag(dexExactImageCandidates(p),n.ko,"pixel-img")}</div><div class="card-body"><h3>${esc(n.ko)}</h3><div class="en-name">${esc(n.en)}</div>${n.tags?`<div class="tagline">${esc(n.tags)}</div>`:""}<div class="type-row">${typeChips(p.type)}</div><div class="catch-pill" title="HP 100% · 상태이상 없음 · 몬스터볼 1× 기준">🎯 기본 포획률 <b>${formatCatchPercent(p.catchPercent)}</b></div></div></article>`}
 function filterDex(){
  const q=normalizeText($("#q")?.value).toLowerCase(),type=rowValue([$("#typeFilter")?.value],0),min=Number($("#minStat")?.value||0),time=normalizeText($("#timeFilter")?.value),mount=normalizeText($("#mountFilter")?.value),quick=state.quick;
  const f=state.dexRows.filter(p=>{
@@ -611,8 +641,8 @@ function renderDetailField(k,v){
  if(k==="자연 스폰")body=renderNaturalSpawn(v);
  return `<div class="detail-item ${wide?"wide":""} ${k==="자연 스폰"?"spawn-detail-item":""}"><strong>${esc(k)}</strong><div>${body}</div></div>`;
 }
-function openPokemonDetail(p){if(!p)return;const n=splitPokemonName(p.name);const fields=[["타입",p.type],["종족값",p.stat],["자연 스폰 바이옴",p.biome],["자연 스폰 시간",p.time],["자연 스폰",p.naturalSpawn||p.condition],["특수 출현",p.specialSpawn],["특수 출현 설명",p.specialSpawnHelp],["그 외 / 희귀도",p.other],["진화 정보",p.evo],["처치 시 드랍 아이템",p.drop],["포획 시 지닌 아이템",p.held],["탈것",p.mount]];
- $("#dialogBody").innerHTML=`<div class="detail-head"><div>${imgTag(dexExactImageCandidates(p),n.ko,"pixel-img")}</div><div><div class="number">NO. ${esc(p.dexId||p.no||"—")}</div><h2>${esc(n.ko)}</h2><div class="en-name">${esc(n.en)}</div>${n.tags?`<div class="tagline">${esc(n.tags)}</div>`:""}<div class="type-row">${typeChips(p.type)}</div></div></div><div class="detail-content"><div class="detail-grid">${fields.filter(([,v])=>v).map(([k,v])=>renderDetailField(k,v)).join("")}</div></div>`;openPokemonDialog()}
+function openPokemonDetail(p){if(!p)return;const n=splitPokemonName(p.name);const fields=[["타입",p.type],["종족값",p.stat],["기본 포획률",formatCatchPercent(p.catchPercent)],["자연 스폰 바이옴",p.biome],["자연 스폰 시간",p.time],["자연 스폰",p.naturalSpawn||p.condition],["특수 출현",p.specialSpawn],["특수 출현 설명",p.specialSpawnHelp],["그 외 / 희귀도",p.other],["진화 정보",p.evo],["처치 시 드랍 아이템",p.drop],["포획 시 지닌 아이템",p.held],["탈것",p.mount]];
+ $("#dialogBody").innerHTML=`<div class="detail-head"><div>${imgTag(dexExactImageCandidates(p),n.ko,"pixel-img")}</div><div><div class="number">NO. ${esc(p.dexId||p.no||"—")}</div><h2>${esc(n.ko)}</h2><div class="en-name">${esc(n.en)}</div>${n.tags?`<div class="tagline">${esc(n.tags)}</div>`:""}<div class="type-row">${typeChips(p.type)}</div><div class="catch-detail-badge">🎯 기본 포획률 <strong>${formatCatchPercent(p.catchPercent)}</strong></div></div></div><div class="detail-content"><div class="catch-basis-note">기준: HP 100% · 상태이상 없음 · 몬스터볼 1× · 크리티컬 포획 보정 없음</div><div class="detail-grid">${fields.filter(([,v])=>v).map(([k,v])=>renderDetailField(k,v)).join("")}</div></div>`;openPokemonDialog()}
 
 function openPokemonDialog(){
  const dlg=$("#detailDialog"),back=$("#detailBackdrop");
@@ -681,24 +711,26 @@ function miningSummary(rows){
 }
 function miningMinerals(rows){
  const titleIdx=miningFindRow(rows,"광물 좌표 및 팁");
- const ballIdx=miningFindRow(rows,"포켓볼 조합법 및 설명");
+ const ballStart=miningFindRow(rows,"▼ 제작 가능한 포켓볼");
  if(titleIdx<0)return [];
+ const endIdx=ballStart>0?ballStart:rows.length;
  let head=-1;
- for(let i=titleIdx+1;i<(ballIdx>0?ballIdx:rows.length);i++)if(normalizeText(rowValue(rows[i],0))==="광물"){head=i;break}
+ for(let i=titleIdx+1;i<endIdx;i++)if(normalizeText(rowValue(rows[i],0))==="광물"){head=i;break}
  if(head<0)return [];
  const out=[];
- for(let i=head+1;i<(ballIdx>0?ballIdx:rows.length);i++){
+ for(let i=head+1;i<endIdx;i++){
   const r=rows[i],name=normalizeText(rowValue(r,0));
-  if(!name)continue;
-  const range=normalizeText(rowValue(r,1)),recommended=normalizeText(rowValue(r,2));
-  if(!range&&!recommended)continue;
-  out.push({name,range,recommended,note:normalizeText(rowValue(r,3)),category:normalizeText(rowValue(r,4)),extra:normalizeText(rowValue(r,8))});
+  if(!name||isBallName(name)||name.startsWith("▼"))continue;
+  const range=normalizeText(rowValue(r,1)),recommended=normalizeText(rowValue(r,2)),category=normalizeText(rowValue(r,4));
+  const looksLikeOre=(category.includes("광물")||/[+-]?\d+\s*~\s*[+-]?\d+/.test(range)||/^[+-]?\d+$/.test(recommended));
+  if(!looksLikeOre)continue;
+  out.push({name,range,recommended,note:normalizeText(rowValue(r,3)),category,extra:normalizeText(rowValue(r,8))});
  }
  return out;
 }
 function miningRecipeInfo(rows){
  const start=miningFindRow(rows,"포켓볼 조합법 및 설명");
- const end=miningFindRow(rows,"▼ 제작 가능한 뚜껑 조합법");
+ const end=miningFindRow(rows,"▼ 제작 가능한 포켓볼");
  if(start<0)return {formula:"",tips:[]};
  let formula="";const tips=[];
  for(let i=start+1;i<(end>start?end:rows.length);i++){
@@ -716,42 +748,43 @@ function miningBallRows(rows,startText,endText){
  for(let i=start+1;i<(end>start?end:rows.length);i++){
   const name=normalizeText(rowValue(rows[i],0));
   if(!isBallName(name))continue;
-  out.push({name,base:normalizeText(rowValue(rows[i],4)),rate:normalizeText(rowValue(rows[i],5)||rowValue(rows[i],2)),desc:normalizeText(rowValue(rows[i],7)||rowValue(rows[i],3))});
+  out.push({name,recipe:normalizeText(rowValue(rows[i],1)),base:normalizeText(rowValue(rows[i],4)),rate:normalizeText(rowValue(rows[i],5)||rowValue(rows[i],2)),desc:normalizeText(rowValue(rows[i],7)||rowValue(rows[i],3))});
  }
  return out;
 }
 function miningMineralCard(x){return `<article class="mining-mineral-card"><div class="mining-mineral-head"><span class="mining-ore-dot"></span><h3>${esc(x.name)}</h3></div><div class="mining-mineral-stats"><div><strong>생성 가능한 높이 (Y)</strong><span>${esc(x.range||"-")}</span></div><div><strong>추천 채굴 높이 (Y)</strong><span>${esc(x.recommended||"-")}</span></div></div>${x.note?`<div class="mining-mineral-note"><strong>알아둘 점</strong><span>${esc(x.note)}</span></div>`:""}${x.extra?`<div class="mining-mineral-tip">${esc(x.extra)}</div>`:""}</article>`}
-function miningBallCard(x,kind="craft"){const candidates=itemImageCandidates(x.name);return `<article class="mining-ball-card ${kind}"><div class="mining-ball-art">${imgTag(candidates,x.name,"pixel-item")}</div><div class="mining-ball-main"><div class="mining-ball-title"><h3>${esc(x.name)}</h3><span>${kind==="craft"?"제작 가능":"제작 불가"}</span></div><div class="mining-ball-meta">${x.base?`<div><strong>몬스터볼 대비</strong><span>${esc(x.base)}</span></div>`:""}${x.rate?`<div><strong>적용 조건</strong><span>${esc(x.rate)}</span></div>`:""}</div>${x.desc?`<p>${esc(x.desc)}</p>`:""}</div></article>`}
+function miningBallCard(x,kind="craft"){const candidates=[BALL_LOCAL_BY_NAME[x.name]||"",...itemImageCandidates(x.name)];return `<article class="mining-ball-card ${kind}"><div class="mining-ball-art">${imgTag(candidates,x.name,"pixel-item")}</div><div class="mining-ball-main"><div class="mining-ball-title"><h3>${esc(x.name)}</h3><span>${kind==="craft"?"제작 가능":"제작 불가"}</span></div><div class="mining-ball-meta">${x.base?`<div><strong>몬스터볼 대비</strong><span>${esc(x.base)}</span></div>`:""}${x.rate?`<div><strong>적용 조건</strong><span>${esc(x.rate)}</span></div>`:""}</div>${x.recipe?`<div class="mining-ball-recipe"><strong>제작법</strong><span>${esc(x.recipe)}</span></div>`:""}${x.desc?`<p>${esc(x.desc)}</p>`:""}</div></article>`}
 function renderMining(c,p){
- const all=miningCleanRows(p.rows),summary=miningSummary(all),minerals=miningMinerals(all),recipe=miningRecipeInfo(all),craft=miningBallRows(all,"▼ 제작 가능한 뚜껑 조합법","▼ 제작 불가능한 볼"),unavailable=miningBallRows(all,"▼ 제작 불가능한 볼","");
+ const all=miningCleanRows(p.rows),minerals=miningMinerals(all),craft=miningBallRows(all,"▼ 제작 가능한 포켓볼","▼ 제작 불가능한 볼"),unavailable=miningBallRows(all,"▼ 제작 불가능한 볼","");
  const totalBalls=craft.length+unavailable.length;
- $("#view").innerHTML=`${headHtml(c,totalBalls+"종 볼")}<div class="filters panel mining-search"><input id="miningQ" class="input" placeholder="광물·Y좌표·포켓볼 이름·포획 보정 검색…"></div><div id="miningContent" class="mining-modern"></div>`;
+ $("#view").innerHTML=`${headHtml(c,`광물 ${minerals.length}종 · 포켓볼 ${totalBalls}종`)}<div class="filters panel mining-search"><input id="miningQ" class="input" placeholder="광물·Y좌표·포켓볼 이름·포획 보정 검색…"></div><div id="miningContent" class="mining-modern"></div>`;
  const draw=()=>{
   const q=normalizeText($("#miningQ").value).toLowerCase();
   const match=x=>!q||Object.values(x).join(" ").toLowerCase().includes(q);
-  const ms=minerals.filter(match),cb=craft.filter(match),ub=unavailable.filter(match),tips=recipe.tips.filter(t=>!q||t.toLowerCase().includes(q));
+  const ms=minerals.filter(match),cb=craft.filter(match),ub=unavailable.filter(match);
   const vanilla=ms.filter(x=>x.category==="일반 광물"),pixelmonOres=ms.filter(x=>x.category!=="일반 광물");
   const beginnerSummary=[
    "광물은 카드의 ‘추천 채굴 높이(Y)’를 먼저 보면 됩니다. 그 높이에서 캐는 것이 가장 간단합니다. ‘생성 가능한 높이’는 해당 광물이 나올 수 있는 전체 범위입니다.",
    "현재 Y좌표는 마인크래프트에서 F3를 눌러 확인할 수 있습니다. XYZ 좌표 중 가운데 숫자가 Y(높이)입니다. 예: XYZ 120 / -24 / 350이면 Y는 -24입니다.",
-   "포켓볼은 기본적으로 ‘뚜껑 + 버튼 + 베이스’로 만듭니다. 포획 보정 ×2·×5는 기본 몬스터볼(×1)과 비교한 성능이며, 퀵볼·다크볼처럼 조건이 있는 볼은 조건이 맞을 때만 높은 보정이 적용됩니다."
+   "포켓볼은 광물 정보 아래에서 이어서 볼 수 있게 유지했습니다. 이제 전용 광물 카드 안에 포켓볼이 섞여 들어가지 않도록 구간을 정확히 나눴습니다."
   ];
   const summaryHtml=!q?`<section class="guide-section mining-summary-section">${miningSectionTitle("00","핵심 요약","처음 보는 사람은 아래 3가지만 기억하면 됩니다")}<div class="mining-summary-grid">${beginnerSummary.map((t,i)=>`<div class="mining-summary-card"><span>${i+1}</span><p>${esc(t)}</p></div>`).join("")}</div></section>`:"";
   const vanillaHtml=vanilla.length?`<section class="guide-section">${miningSectionTitle("01","일반 광물 좌표","Minecraft 1.21.1 · 오버월드/네더 기본 광물")}<div class="mining-mineral-grid">${vanilla.map(miningMineralCard).join("")}</div></section>`:"";
   const pixelmonOreHtml=pixelmonOres.length?`<section class="guide-section">${miningSectionTitle("02","Pixelmon 전용 광물","Pixelmon 9.4.0 JAR worldgen 기준")}<div class="mining-mineral-grid">${pixelmonOres.map(miningMineralCard).join("")}</div></section>`:"";
-  const recipeHtml=(!q||recipe.formula.toLowerCase().includes(q)||tips.length)?`<section class="guide-section">${miningSectionTitle("03","포켓볼 제작 기본","뚜껑 + 버튼 + 베이스 순서로 확인하세요")}<div class="mining-recipe-panel">${recipe.formula?`<div class="mining-formula"><span>볼 뚜껑</span><b>+</b><span>버튼</span><b>+</b><span>베이스</span><b>=</b><span class="ball-result">포켓볼</span></div>`:""}${tips.length?`<div class="mining-tip-list">${tips.map(t=>`<div class="mining-tip-row">${esc(t)}</div>`).join("")}</div>`:""}</div></section>`:"";
-  const craftHtml=cb.length?`<section class="guide-section">${miningSectionTitle("04","제작 가능한 포켓볼",cb.length+"종")}<div class="mining-ball-grid">${cb.map(x=>miningBallCard(x,"craft")).join("")}</div></section>`:"";
-  const unavailableHtml=ub.length?`<section class="guide-section">${miningSectionTitle("05","제작 불가능한 포켓볼",ub.length+"종")}<div class="mining-ball-grid">${ub.map(x=>miningBallCard(x,"unavailable")).join("")}</div></section>`:"";
-  $("#miningContent").innerHTML=summaryHtml+vanillaHtml+pixelmonOreHtml+recipeHtml+craftHtml+unavailableHtml||`<div class="empty">검색 결과가 없습니다.</div>`;
+  const craftHtml=cb.length?`<section class="guide-section">${miningSectionTitle("03","제작 가능한 포켓볼",cb.length+"종")}<div class="mining-ball-grid">${cb.map(x=>miningBallCard(x,"craft")).join("")}</div></section>`:"";
+  const unavailableHtml=ub.length?`<section class="guide-section">${miningSectionTitle("04","제작 불가능한 포켓볼",ub.length+"종")}<div class="mining-ball-grid">${ub.map(x=>miningBallCard(x,"unavailable")).join("")}</div></section>`:"";
+  $("#miningContent").innerHTML=summaryHtml+vanillaHtml+pixelmonOreHtml+craftHtml+unavailableHtml||`<div class="empty">검색 결과가 없습니다.</div>`;
  };
  $("#miningQ").addEventListener("input",draw);applyPending("#miningQ",draw);draw();
 }
+
 
 function recipeIngredientHtml(item){
  if(!item)return `<div class="recipe-slot empty" aria-hidden="true"></div>`;
  const choices=item.options?.length?item.options.join(", "):item.name;
  const badge=item.optionCount>1?`<span class="recipe-choice">+${item.optionCount-1}</span>`:"";
- return `<div class="recipe-slot filled" title="${esc(choices)}">${item.icon?imgTag([item.icon],item.name,"pixel-item"):`<span class="recipe-question">?</span>`}<span class="recipe-slot-name">${esc(item.name)}</span>${badge}</div>`;
+ const qty=(item.count||1)>1?`<b class="recipe-slot-count">×${item.count}</b>`:"";
+ return `<div class="recipe-slot filled" title="${esc(choices)}">${item.icon?imgTag([item.icon],item.name,"pixel-item"):`<span class="recipe-question">?</span>`}<span class="recipe-slot-name">${esc(item.name)}</span>${qty}${badge}</div>`;
 }
 function recipeOutputHtml(output,layout){
  const dynamic=!output.id;
@@ -770,7 +803,7 @@ function recipeBoardHtml(recipe){
 }
 function recipeMaterialRows(recipe){
  const source=[...recipe.slots,...recipe.inputs].filter(Boolean),grouped=[];
- source.forEach(item=>{const key=item.tag||item.id;const found=grouped.find(x=>x.key===key);if(found)found.count++;else grouped.push({key,item,count:1})});
+ source.forEach(item=>{const key=item.tag||item.id;const qty=item.count||1;const found=grouped.find(x=>x.key===key);if(found)found.count+=qty;else grouped.push({key,item,count:qty})});
  return grouped.map(({item,count})=>`<div class="recipe-material-row">${item.icon?imgTag([item.icon],item.name,"pixel-item"):`<span class="recipe-question">?</span>`}<div><strong>${esc(item.name)}${count>1?` ×${count}`:""}</strong>${item.optionCount>1?`<small>${esc(item.options.join(" · "))} 중 하나</small>`:item.en&&item.en!==item.name?`<small>${esc(item.en)}</small>`:""}</div></div>`).join("");
 }
 function recipeDetailHtml(recipe){
