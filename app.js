@@ -692,7 +692,7 @@ function miningMinerals(rows){
   if(!name)continue;
   const range=normalizeText(rowValue(r,1)),recommended=normalizeText(rowValue(r,2));
   if(!range&&!recommended)continue;
-  out.push({name,range,recommended,note:normalizeText(rowValue(r,3)),extra:normalizeText(rowValue(r,8))});
+  out.push({name,range,recommended,note:normalizeText(rowValue(r,3)),category:normalizeText(rowValue(r,4)),extra:normalizeText(rowValue(r,8))});
  }
  return out;
 }
@@ -730,17 +730,19 @@ function renderMining(c,p){
   const q=normalizeText($("#miningQ").value).toLowerCase();
   const match=x=>!q||Object.values(x).join(" ").toLowerCase().includes(q);
   const ms=minerals.filter(match),cb=craft.filter(match),ub=unavailable.filter(match),tips=recipe.tips.filter(t=>!q||t.toLowerCase().includes(q));
+  const vanilla=ms.filter(x=>x.category==="일반 광물"),pixelmonOres=ms.filter(x=>x.category!=="일반 광물");
   const beginnerSummary=[
    "광물은 카드의 ‘추천 채굴 높이(Y)’를 먼저 보면 됩니다. 그 높이에서 캐는 것이 가장 간단합니다. ‘생성 가능한 높이’는 해당 광물이 나올 수 있는 전체 범위입니다.",
    "현재 Y좌표는 마인크래프트에서 F3를 눌러 확인할 수 있습니다. XYZ 좌표 중 가운데 숫자가 Y(높이)입니다. 예: XYZ 120 / -24 / 350이면 Y는 -24입니다.",
    "포켓볼은 기본적으로 ‘뚜껑 + 버튼 + 베이스’로 만듭니다. 포획 보정 ×2·×5는 기본 몬스터볼(×1)과 비교한 성능이며, 퀵볼·다크볼처럼 조건이 있는 볼은 조건이 맞을 때만 높은 보정이 적용됩니다."
   ];
   const summaryHtml=!q?`<section class="guide-section mining-summary-section">${miningSectionTitle("00","핵심 요약","처음 보는 사람은 아래 3가지만 기억하면 됩니다")}<div class="mining-summary-grid">${beginnerSummary.map((t,i)=>`<div class="mining-summary-card"><span>${i+1}</span><p>${esc(t)}</p></div>`).join("")}</div></section>`:"";
-  const mineralHtml=ms.length?`<section class="guide-section">${miningSectionTitle("01","광물 좌표 및 팁","추천 높이로 이동해서 채굴하면 됩니다")}<div class="mining-mineral-grid">${ms.map(miningMineralCard).join("")}</div></section>`:"";
-  const recipeHtml=(!q||recipe.formula.toLowerCase().includes(q)||tips.length)?`<section class="guide-section">${miningSectionTitle("02","포켓볼 제작 기본","뚜껑 + 버튼 + 베이스 순서로 확인하세요")}<div class="mining-recipe-panel">${recipe.formula?`<div class="mining-formula"><span>볼 뚜껑</span><b>+</b><span>버튼</span><b>+</b><span>베이스</span><b>=</b><span class="ball-result">포켓볼</span></div>`:""}${tips.length?`<div class="mining-tip-list">${tips.map(t=>`<div class="mining-tip-row">${esc(t)}</div>`).join("")}</div>`:""}</div></section>`:"";
-  const craftHtml=cb.length?`<section class="guide-section">${miningSectionTitle("03","제작 가능한 포켓볼",cb.length+"종")}<div class="mining-ball-grid">${cb.map(x=>miningBallCard(x,"craft")).join("")}</div></section>`:"";
-  const unavailableHtml=ub.length?`<section class="guide-section">${miningSectionTitle("04","제작 불가능한 포켓볼",ub.length+"종")}<div class="mining-ball-grid">${ub.map(x=>miningBallCard(x,"unavailable")).join("")}</div></section>`:"";
-  $("#miningContent").innerHTML=summaryHtml+mineralHtml+recipeHtml+craftHtml+unavailableHtml||`<div class="empty">검색 결과가 없습니다.</div>`;
+  const vanillaHtml=vanilla.length?`<section class="guide-section">${miningSectionTitle("01","일반 광물 좌표","Minecraft 1.21.1 · 오버월드/네더 기본 광물")}<div class="mining-mineral-grid">${vanilla.map(miningMineralCard).join("")}</div></section>`:"";
+  const pixelmonOreHtml=pixelmonOres.length?`<section class="guide-section">${miningSectionTitle("02","Pixelmon 전용 광물","Pixelmon 9.4.0 JAR worldgen 기준")}<div class="mining-mineral-grid">${pixelmonOres.map(miningMineralCard).join("")}</div></section>`:"";
+  const recipeHtml=(!q||recipe.formula.toLowerCase().includes(q)||tips.length)?`<section class="guide-section">${miningSectionTitle("03","포켓볼 제작 기본","뚜껑 + 버튼 + 베이스 순서로 확인하세요")}<div class="mining-recipe-panel">${recipe.formula?`<div class="mining-formula"><span>볼 뚜껑</span><b>+</b><span>버튼</span><b>+</b><span>베이스</span><b>=</b><span class="ball-result">포켓볼</span></div>`:""}${tips.length?`<div class="mining-tip-list">${tips.map(t=>`<div class="mining-tip-row">${esc(t)}</div>`).join("")}</div>`:""}</div></section>`:"";
+  const craftHtml=cb.length?`<section class="guide-section">${miningSectionTitle("04","제작 가능한 포켓볼",cb.length+"종")}<div class="mining-ball-grid">${cb.map(x=>miningBallCard(x,"craft")).join("")}</div></section>`:"";
+  const unavailableHtml=ub.length?`<section class="guide-section">${miningSectionTitle("05","제작 불가능한 포켓볼",ub.length+"종")}<div class="mining-ball-grid">${ub.map(x=>miningBallCard(x,"unavailable")).join("")}</div></section>`:"";
+  $("#miningContent").innerHTML=summaryHtml+vanillaHtml+pixelmonOreHtml+recipeHtml+craftHtml+unavailableHtml||`<div class="empty">검색 결과가 없습니다.</div>`;
  };
  $("#miningQ").addEventListener("input",draw);applyPending("#miningQ",draw);draw();
 }
