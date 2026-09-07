@@ -62,22 +62,9 @@ const BALL_LOCAL_STEMS={
  "(히스이) 몬스터볼":"ancient_poke_ball","(히스이) 수퍼볼":"ancient_great_ball","(히스이) 슈퍼볼":"ancient_great_ball","(히스이) 하이퍼볼":"ancient_ultra_ball","(히스이) 헤비볼":"ancient_heavy_ball",
  "메가톤볼":"leaden_ball","기가톤볼":"gigaton_ball","페더볼":"feather_ball","윙볼":"wing_ball","제트볼":"jet_ball"
 };
-
-const BALL_LOCAL_BY_NAME={
- "몬스터볼":"images/items/poke_ball.png","수퍼볼":"images/items/great_ball.png","슈퍼볼":"images/items/great_ball.png","하이퍼볼":"images/items/ultra_ball.png",
- "퀵볼":"images/items/quick_ball.png","다크볼":"images/items/dusk_ball.png","레벨볼":"images/items/level_ball.png","타이마볼":"images/items/timer_ball.png",
- "드림볼":"images/items/dream_ball.png","리피드볼":"images/items/repeat_ball.png","리피트볼":"images/items/repeat_ball.png","다이브볼":"images/items/dive_ball.png",
- "헤비볼":"images/items/heavy_ball.png","스피드볼":"images/items/fast_ball.png","러브러브볼":"images/items/love_ball.png","프레미어볼":"images/items/premier_ball.png",
- "마스터볼":"images/items/master_ball.png","파크볼":"images/items/park_ball.png","프렌드볼":"images/items/friend_ball.png","루어볼":"images/items/lure_ball.png",
- "럭셔리볼":"images/items/luxury_ball.png","문볼":"images/items/moon_ball.png","네스트볼":"images/items/nest_ball.png","넷트볼":"images/items/net_ball.png",
- "사파리볼":"images/items/safari_ball.png","콤페볼":"images/items/sport_ball.png","힐볼":"images/items/heal_ball.png","페더볼":"images/items/feather_ball.png",
- "윙볼":"images/items/wing_ball.png","제트볼":"images/items/jet_ball.png","메가톤볼":"images/items/leaden_ball.png","기가톤볼":"images/items/gigaton_ball.png",
- "프레셔스볼":"images/items/cherish_ball.png","스트레인지볼":"images/items/strange_ball.png","GS볼":"images/items/gs_ball.png","울트라볼":"images/items/beast_ball.png",
- "오리진볼":"images/items/origin_ball.png","크리스마스볼":"images/items/christmas_ball.png","고대의 몬스터볼":"images/items/ancient_poke_ball.png","고대의 수퍼볼":"images/items/ancient_great_ball.png",
- "고대의 하이퍼볼":"images/items/ancient_ultra_ball.png","고대의 헤비볼":"images/items/ancient_heavy_ball.png","(히스이) 몬스터볼":"images/items/ancient_poke_ball.png",
- "(히스이) 수퍼볼":"images/items/ancient_great_ball.png","(히스이) 슈퍼볼":"images/items/ancient_great_ball.png","(히스이) 하이퍼볼":"images/items/ancient_ultra_ball.png",
- "(히스이) 헤비볼":"images/items/ancient_heavy_ball.png","(히스이) 메가톤볼":"images/items/leaden_ball.png","(히스이) 기가톤볼":"images/items/gigaton_ball.png",
- "(히스이) 페더볼":"images/items/feather_ball.png","(히스이) 윙볼":"images/items/wing_ball.png","(히스이) 제트볼":"images/items/jet_ball.png"
+const BALL_EXACT_PATHS={
+ "고대의 수퍼볼":"images/items/exact/0498_ancient_great_ball.png","고대의 슈퍼볼":"images/items/exact/0498_ancient_great_ball.png","고대의 헤비볼":"images/items/exact/0081_ancient_heavy_ball.png","고대의 몬스터볼":"images/items/exact/0333_ancient_poke_ball.png","고대의 하이퍼볼":"images/items/exact/0924_ancient_ultra_ball.png",
+ "다이브볼":"images/items/exact/0185_dive_ball.png","드림볼":"images/items/exact/0227_dream_ball.png","다크볼":"images/items/exact/0189_dusk_ball.png","스피드볼":"images/items/exact/0515_fast_ball.png","페더볼":"images/items/exact/0880_feather_ball.png","패더볼":"images/items/exact/0880_feather_ball.png","프렌드볼":"images/items/exact/0902_friend_ball.png","기가톤볼":"images/items/exact/0135_gigaton_ball.png","수퍼볼":"images/items/exact/0499_great_ball.png","슈퍼볼":"images/items/exact/0499_great_ball.png","힐볼":"images/items/exact/0960_heal_ball.png","헤비볼":"images/items/exact/0941_heavy_ball.png","제트볼":"images/items/exact/0733_jet_ball.png","메가톤볼":"images/items/exact/0324_leaden_ball.png","레벨볼":"images/items/exact/0250_level_ball.png","러브러브볼":"images/items/exact/0242_love_ball.png","러브볼":"images/items/exact/0242_love_ball.png","루어볼":"images/items/exact/0273_lure_ball.png","럭셔리볼":"images/items/exact/0244_luxury_ball.png","문볼":"images/items/exact/0339_moon_ball.png","네스트볼":"images/items/exact/0157_nest_ball.png","넷트볼":"images/items/exact/0164_net_ball.png","넷볼":"images/items/exact/0164_net_ball.png","몬스터볼":"images/items/exact/0334_poke_ball.png","포켓볼":"images/items/exact/0334_poke_ball.png","프레미어볼":"images/items/exact/0899_premier_ball.png","프리미어볼":"images/items/exact/0899_premier_ball.png","퀵볼":"images/items/exact/0795_quick_ball.png","리피드볼":"images/items/exact/0295_repeat_ball.png","리피트볼":"images/items/exact/0295_repeat_ball.png","사파리볼":"images/items/exact/0475_safari_ball.png","콤페볼":"images/items/exact/0792_sport_ball.png","타이마볼":"images/items/exact/0816_timer_ball.png","타이머볼":"images/items/exact/0816_timer_ball.png","하이퍼볼":"images/items/exact/0925_ultra_ball.png","윙볼":"images/items/exact/0667_wing_ball.png","울트라볼":"images/items/exact/0656_beast_ball.png","프레셔스볼":"images/items/exact/0901_cherish_ball.png","크리스마스볼":"images/items/exact/0797_christmas_ball.png","GS볼":"images/items/exact/0000_gs_ball.png","마스터볼":"images/items/exact/0309_master_ball.png","오리진볼":"images/items/exact/0634_origin_ball.png","파크볼":"images/items/exact/0875_park_ball.png","스트레인지볼":"images/items/exact/0511_strange_ball.png","미스터볼":"images/items/exact/0309_master_ball.png"
 };
 
 const ITEM_SLUG_PATTERNS=[
@@ -415,14 +402,13 @@ function manualItemImage(name=""){
 }
 function itemImageCandidates(name="",exactPath=""){
  const clean=normalizeText(name).split("\n")[0].replace(/\*.*$/,"").trim();
+ const list=[exactPath,BALL_EXACT_PATHS[clean]||"",manualItemImage(name),...localItemCandidates(name)].filter(Boolean);
  const ballKey=Object.keys(BALL_SLUGS).find(k=>clean===k)||Object.keys(BALL_SLUGS).find(k=>clean.includes(k));
- const directBallLocal=BALL_LOCAL_BY_NAME[clean]||BALL_LOCAL_BY_NAME[ballKey||""]||"";
- const list=[exactPath,directBallLocal,manualItemImage(name),...localItemCandidates(name)].filter(Boolean);
  if(ballKey){
    list.push(itemPokeUrl(BALL_SLUGS[ballKey]));
    if(BALL_WIKI[ballKey])list.push(wikiFile(BALL_WIKI[ballKey]));
    list.push(wikiFile(`Grid_${clean.replaceAll(" ","_")}.png`));
-   return [...new Set(list)];
+   return list;
  }
  for(const [k,slug] of ITEM_SLUG_PATTERNS)if(clean.includes(k)){list.push(itemPokeUrl(slug));break}
  for(const [k,file] of PIXELMON_ITEM_FILES)if(clean.includes(k)){list.unshift(wikiFile(file));break}
@@ -443,6 +429,70 @@ async function loadStaticData(config){
 }
 function setSync(t,type=""){const e=$("#syncStatus");if(!e)return;e.textContent=t;e.className=`sync-status ${type}`.trim()}
 function typeChips(t=""){return normalizeText(t).split("/").filter(Boolean).map(x=>`<span class="type-chip type-${esc(x)}">${esc(x)}</span>`).join("")}
+
+// 포켓몬 6세대 이후(페어리 포함) 기본 타입 상성표.
+// 약점 표시는 특성/도구/테라스탈 등 전투 중 추가 보정은 제외하고 방어 타입만 계산한다.
+const TYPE_ORDER=["노말","불꽃","물","전기","풀","얼음","격투","독","땅","비행","에스퍼","벌레","바위","고스트","드래곤","악","강철","페어리"];
+const TYPE_ATTACK_CHART={
+ "노말":{"바위":.5,"고스트":0,"강철":.5},
+ "불꽃":{"불꽃":.5,"물":.5,"풀":2,"얼음":2,"벌레":2,"바위":.5,"드래곤":.5,"강철":2},
+ "물":{"불꽃":2,"물":.5,"풀":.5,"땅":2,"바위":2,"드래곤":.5},
+ "전기":{"물":2,"전기":.5,"풀":.5,"땅":0,"비행":2,"드래곤":.5},
+ "풀":{"불꽃":.5,"물":2,"풀":.5,"독":.5,"땅":2,"비행":.5,"벌레":.5,"바위":2,"드래곤":.5,"강철":.5},
+ "얼음":{"불꽃":.5,"물":.5,"풀":2,"얼음":.5,"땅":2,"비행":2,"드래곤":2,"강철":.5},
+ "격투":{"노말":2,"얼음":2,"독":.5,"비행":.5,"에스퍼":.5,"벌레":.5,"바위":2,"고스트":0,"악":2,"강철":2,"페어리":.5},
+ "독":{"풀":2,"독":.5,"땅":.5,"바위":.5,"고스트":.5,"강철":0,"페어리":2},
+ "땅":{"불꽃":2,"전기":2,"풀":.5,"독":2,"비행":0,"벌레":.5,"바위":2,"강철":2},
+ "비행":{"전기":.5,"풀":2,"격투":2,"벌레":2,"바위":.5,"강철":.5},
+ "에스퍼":{"격투":2,"독":2,"에스퍼":.5,"악":0,"강철":.5},
+ "벌레":{"불꽃":.5,"풀":2,"격투":.5,"독":.5,"비행":.5,"에스퍼":2,"고스트":.5,"악":2,"강철":.5,"페어리":.5},
+ "바위":{"불꽃":2,"얼음":2,"격투":.5,"땅":.5,"비행":2,"벌레":2,"강철":.5},
+ "고스트":{"노말":0,"에스퍼":2,"고스트":2,"악":.5},
+ "드래곤":{"드래곤":2,"강철":.5,"페어리":0},
+ "악":{"격투":.5,"에스퍼":2,"고스트":2,"악":.5,"페어리":.5},
+ "강철":{"불꽃":.5,"물":.5,"전기":.5,"얼음":2,"바위":2,"강철":.5,"페어리":2},
+ "페어리":{"불꽃":.5,"격투":2,"독":.5,"드래곤":2,"악":2,"강철":.5}
+};
+function pokemonTypes(t=""){
+ return normalizeText(t).replace(/\s+/g,"").split(/[\/,+·]/).map(x=>x.trim()).filter(x=>TYPE_ORDER.includes(x)).slice(0,2);
+}
+function typeEffectivenessData(t=""){
+ const defs=pokemonTypes(t);if(!defs.length)return[];
+ return TYPE_ORDER.map((attack,order)=>{
+   let mult=1;for(const defend of defs)mult*=TYPE_ATTACK_CHART[attack]?.[defend]??1;
+   return{type:attack,mult,order};
+ });
+}
+function weaknessData(t=""){
+ return typeEffectivenessData(t).filter(x=>x.mult>1).sort((a,b)=>b.mult-a.mult||a.order-b.order);
+}
+function multiplierText(mult){
+ if(mult===0.25)return"0.25";
+ if(mult===0.5)return"0.5";
+ return String(mult);
+}
+function effectivenessChip(x){
+ return `<span class="pkm-tm-chip pkm-tm-mult-${String(x.mult).replace(".","-")} type-${esc(x.type)}"><b>${esc(x.type)}</b><em>×${multiplierText(x.mult)}</em></span>`;
+}
+function weaknessHtml(t="",compact=false){
+ const rows=weaknessData(t);
+ if(!rows.length)return`<span class="pkm-tm-none">표시 가능한 약점 없음</span>`;
+ return `<div class="pkm-tm-list ${compact?"compact":""}">${rows.map(effectivenessChip).join("")}</div>${compact?"":`<small class="pkm-tm-note">타입 상성 기준 · 특성/도구/테라스탈 효과 제외</small>`}`;
+}
+function typeMatchupHtml(t=""){
+ const rows=typeEffectivenessData(t);
+ if(!rows.length)return`<span class="pkm-tm-none">표시 가능한 타입 상성 없음</span>`;
+ const groups=[
+   {label:"약점",sub:"×4 / ×2",cls:"pkm-tm-weak",rows:rows.filter(x=>x.mult>1).sort((a,b)=>b.mult-a.mult||a.order-b.order)},
+   {label:"보통",sub:"×1",cls:"pkm-tm-neutral",rows:rows.filter(x=>x.mult===1)},
+   {label:"반감",sub:"×0.5 / ×0.25",cls:"pkm-tm-resist",rows:rows.filter(x=>x.mult>0&&x.mult<1).sort((a,b)=>a.mult-b.mult||a.order-b.order)},
+   {label:"무효",sub:"×0",cls:"pkm-tm-immune",rows:rows.filter(x=>x.mult===0)}
+ ];
+ return `<div class="pkm-tm-groups">${groups.map(g=>`<section class="pkm-tm-group ${g.cls}"><div class="pkm-tm-heading"><strong>${g.label}</strong><span>${g.sub}</span><em>${g.rows.length}개 타입</em></div>${g.rows.length?`<div class="pkm-tm-list">${g.rows.map(effectivenessChip).join("")}</div>`:`<span class="pkm-tm-empty">해당 없음</span>`}</section>`).join("")}</div><small class="pkm-tm-note">공격받는 기준의 타입 상성 · 전체 18타입 표시 · 특성/도구/테라스탈 효과 제외</small>`;
+}
+function cardTypeMatchupDetails(t=""){
+ return `<details class="pkm-tm-card-details"><summary>전체 상성 보기 <span>×1 포함</span></summary><div class="pkm-tm-card-body">${typeMatchupHtml(t)}</div></details>`;
+}
 function headHtml(c,count="",countId=""){return`<div class="section-head"><div><h2>${esc(c.title)}</h2></div>${count?`<div class="result-count"${countId?` id="${esc(countId)}"`:""}>${esc(count)}</div>`:""}</div>`}
 function renderError(c,e){
  const msg=String(e?.message||"알 수 없는 오류");
@@ -635,13 +685,14 @@ function renderNaturalSpawn(raw=""){
  </div>`;
 }
 function renderDetailField(k,v){
- const wide=["자연 스폰 바이옴","자연 스폰","특수 출현","특수 출현 설명","그 외 / 희귀도","진화 정보"].includes(k);
+ const wide=["타입 상성 (방어)","자연 스폰 바이옴","자연 스폰","특수 출현","특수 출현 설명","그 외 / 희귀도","진화 정보"].includes(k);
  let body=esc(v);
+ if(k==="타입 상성 (방어)")body=typeMatchupHtml(v);
  if(k==="자연 스폰 바이옴")body=renderBiomeSummary(v);
  if(k==="자연 스폰")body=renderNaturalSpawn(v);
- return `<div class="detail-item ${wide?"wide":""} ${k==="자연 스폰"?"spawn-detail-item":""}"><strong>${esc(k)}</strong><div>${body}</div></div>`;
+ return `<div class="detail-item ${wide?"wide":""} ${k==="자연 스폰"?"spawn-detail-item":""} ${k==="타입 상성 (방어)"?"pkm-tm-detail-item":""}"><strong>${esc(k)}</strong><div>${body}</div></div>`;
 }
-function openPokemonDetail(p){if(!p)return;const n=splitPokemonName(p.name);const fields=[["타입",p.type],["종족값",p.stat],["기본 포획률",formatCatchPercent(p.catchPercent)],["자연 스폰 바이옴",p.biome],["자연 스폰 시간",p.time],["자연 스폰",p.naturalSpawn||p.condition],["특수 출현",p.specialSpawn],["특수 출현 설명",p.specialSpawnHelp],["그 외 / 희귀도",p.other],["진화 정보",p.evo],["처치 시 드랍 아이템",p.drop],["포획 시 지닌 아이템",p.held],["탈것",p.mount]];
+function openPokemonDetail(p){if(!p)return;const n=splitPokemonName(p.name);const fields=[["타입",p.type],["타입 상성 (방어)",p.type],["종족값",p.stat],["기본 포획률",formatCatchPercent(p.catchPercent)],["자연 스폰 바이옴",p.biome],["자연 스폰 시간",p.time],["자연 스폰",p.naturalSpawn||p.condition],["특수 출현",p.specialSpawn],["특수 출현 설명",p.specialSpawnHelp],["그 외 / 희귀도",p.other],["진화 정보",p.evo],["처치 시 드랍 아이템",p.drop],["포획 시 지닌 아이템",p.held],["탈것",p.mount]];
  $("#dialogBody").innerHTML=`<div class="detail-head"><div>${imgTag(dexExactImageCandidates(p),n.ko,"pixel-img")}</div><div><div class="number">NO. ${esc(p.dexId||p.no||"—")}</div><h2>${esc(n.ko)}</h2><div class="en-name">${esc(n.en)}</div>${n.tags?`<div class="tagline">${esc(n.tags)}</div>`:""}<div class="type-row">${typeChips(p.type)}</div><div class="catch-detail-badge">🎯 기본 포획률 <strong>${formatCatchPercent(p.catchPercent)}</strong></div></div></div><div class="detail-content"><div class="catch-basis-note">기준: HP 100% · 상태이상 없음 · 몬스터볼 1× · 크리티컬 포획 보정 없음</div><div class="detail-grid">${fields.filter(([,v])=>v).map(([k,v])=>renderDetailField(k,v)).join("")}</div></div>`;openPokemonDialog()}
 
 function openPokemonDialog(){
@@ -677,7 +728,7 @@ function renderLatest(c){
      <span class="mini-no">#${esc(x.no)}</span><span class="visual-badge">9.4.0 NEW</span>
      <div class="visual-art">${imgTag(latestImageCandidates(x),x.ko,"pixel-img")}</div>
      <h3>${esc(x.ko)}</h3><div class="en-name">${esc(x.en)}</div>
-     <div class="type-row">${typeChips(x.type)}</div><p><b style="color:var(--accent)">BST ${esc(x.stat)}</b></p>
+     <div class="type-row">${typeChips(x.type)}</div><div class="pkm-tm-card-weakness"><span>약점</span>${weaknessHtml(x.type,true)}</div>${cardTypeMatchupDetails(x.type)}<p><b style="color:var(--accent)">BST ${esc(x.stat)}</b></p>
    </article>`).join("")||`<div class="empty" style="grid-column:1/-1">검색 결과가 없습니다.</div>`;
  };
  $("#latestQ").addEventListener("input",draw);applyPending("#latestQ",draw);draw();
@@ -686,7 +737,7 @@ function renderLatest(c){
 function renderForms(c,p){const rows=p.rows.filter(r=>rowValue(r,2));setHeroCounts();const unit=state.route==="mega"?"폼":"개 형태";const totalLabel=state.route==="mega"?`${ARCHIVE_FORM_COUNTS.mega}폼`:`${ARCHIVE_FORM_COUNTS.gmax} 거다이맥스 + ${ARCHIVE_FORM_COUNTS.eternamax} 무한다이맥스`;$("#view").innerHTML=`${headHtml(c,totalLabel,"resultCount")}<div class="filters panel" style="grid-template-columns:1fr"><input id="formQ" class="input" placeholder="포켓몬·타입·기술 검색…"></div><div id="formGrid" class="simple-grid"></div>`;
  const draw=()=>{const q=normalizeText($("#formQ").value).toLowerCase();let lastNo="";const a=rows.map(r=>{const no=rowValue(r,0)||lastNo;if(rowValue(r,0))lastNo=rowValue(r,0);return{no,name:rowValue(r,2),type:rowValue(r,3),stat:rowValue(r,4),extra:rowValue(r,5)}}).filter(x=>!q||Object.values(x).join(" ").toLowerCase().includes(q));
  const rc=$("#resultCount");if(rc)rc.textContent=state.route==="mega"?`${a.length.toLocaleString("ko-KR")}폼`:`${a.length.toLocaleString("ko-KR")}개 형태`;
- $("#formGrid").innerHTML=a.map(x=>{const n=splitPokemonName(x.name),special=state.route==="gmax"&&dexNum(x.no)===890;return`<article class="visual-card"><span class="mini-no">#${esc(x.no||"—")}</span>${x.stat?`<span class="visual-badge">BST ${esc(x.stat)}</span>`:""}<span class="form-kind-badge">${special?"무한다이맥스":state.route==="mega"?"MEGA":"G-MAX"}</span><div class="visual-art">${imgTag(formImageCandidates(x.name,x.no,state.route,x.type),n.ko,"pixel-form")}</div><h3>${esc(n.ko)}</h3><div class="en-name">${esc(n.en)}</div><div class="type-row">${typeChips(x.type)}</div>${x.extra?`<p>${esc(x.extra)}</p>`:""}</article>`}).join("")};
+ $("#formGrid").innerHTML=a.map(x=>{const n=splitPokemonName(x.name),special=state.route==="gmax"&&dexNum(x.no)===890;return`<article class="visual-card"><span class="mini-no">#${esc(x.no||"—")}</span>${x.stat?`<span class="visual-badge">BST ${esc(x.stat)}</span>`:""}<span class="form-kind-badge">${special?"무한다이맥스":state.route==="mega"?"MEGA":"G-MAX"}</span><div class="visual-art">${imgTag(formImageCandidates(x.name,x.no,state.route,x.type),n.ko,"pixel-form")}</div><h3>${esc(n.ko)}</h3><div class="en-name">${esc(n.en)}</div><div class="type-row">${typeChips(x.type)}</div><div class="pkm-tm-card-weakness"><span>약점</span>${weaknessHtml(x.type,true)}</div>${cardTypeMatchupDetails(x.type)}${x.extra?`<p>${esc(x.extra)}</p>`:""}</article>`}).join("")};
  $("#formQ").addEventListener("input",draw);applyPending("#formQ",draw);draw()}
 
 function isBallName(n){const s=normalizeText(n);return !!Object.keys(BALL_SLUGS).find(k=>s===k)||["오리진볼","크리스마스볼"].includes(s)}
@@ -711,20 +762,20 @@ function miningSummary(rows){
 }
 function miningMinerals(rows){
  const titleIdx=miningFindRow(rows,"광물 좌표 및 팁");
- const ballStart=miningFindRow(rows,"▼ 제작 가능한 포켓볼");
+ const recipeIdx=miningFindRow(rows,"포켓볼 조합법 및 설명");
+ const craftIdx=miningFindRow(rows,"▼ 제작 가능한 포켓볼");
+ const ballIdx=[recipeIdx,craftIdx].filter(i=>i>titleIdx).sort((a,b)=>a-b)[0]??rows.length;
  if(titleIdx<0)return [];
- const endIdx=ballStart>0?ballStart:rows.length;
  let head=-1;
- for(let i=titleIdx+1;i<endIdx;i++)if(normalizeText(rowValue(rows[i],0))==="광물"){head=i;break}
+ for(let i=titleIdx+1;i<ballIdx;i++)if(normalizeText(rowValue(rows[i],0))==="광물"){head=i;break}
  if(head<0)return [];
  const out=[];
- for(let i=head+1;i<endIdx;i++){
+ for(let i=head+1;i<ballIdx;i++){
   const r=rows[i],name=normalizeText(rowValue(r,0));
-  if(!name||isBallName(name)||name.startsWith("▼"))continue;
-  const range=normalizeText(rowValue(r,1)),recommended=normalizeText(rowValue(r,2)),category=normalizeText(rowValue(r,4));
-  const looksLikeOre=(category.includes("광물")||/[+-]?\d+\s*~\s*[+-]?\d+/.test(range)||/^[+-]?\d+$/.test(recommended));
-  if(!looksLikeOre)continue;
-  out.push({name,range,recommended,note:normalizeText(rowValue(r,3)),category,extra:normalizeText(rowValue(r,8))});
+  if(!name)continue;
+  const range=normalizeText(rowValue(r,1)),recommended=normalizeText(rowValue(r,2));
+  if(!range&&!recommended)continue;
+  out.push({name,range,recommended,note:normalizeText(rowValue(r,3)),category:normalizeText(rowValue(r,4)),extra:normalizeText(rowValue(r,8))});
  }
  return out;
 }
@@ -753,11 +804,11 @@ function miningBallRows(rows,startText,endText){
  return out;
 }
 function miningMineralCard(x){return `<article class="mining-mineral-card"><div class="mining-mineral-head"><span class="mining-ore-dot"></span><h3>${esc(x.name)}</h3></div><div class="mining-mineral-stats"><div><strong>생성 가능한 높이 (Y)</strong><span>${esc(x.range||"-")}</span></div><div><strong>추천 채굴 높이 (Y)</strong><span>${esc(x.recommended||"-")}</span></div></div>${x.note?`<div class="mining-mineral-note"><strong>알아둘 점</strong><span>${esc(x.note)}</span></div>`:""}${x.extra?`<div class="mining-mineral-tip">${esc(x.extra)}</div>`:""}</article>`}
-function miningBallCard(x,kind="craft"){const candidates=[BALL_LOCAL_BY_NAME[x.name]||"",...itemImageCandidates(x.name)];return `<article class="mining-ball-card ${kind}"><div class="mining-ball-art">${imgTag(candidates,x.name,"pixel-item")}</div><div class="mining-ball-main"><div class="mining-ball-title"><h3>${esc(x.name)}</h3><span>${kind==="craft"?"제작 가능":"제작 불가"}</span></div><div class="mining-ball-meta">${x.base?`<div><strong>몬스터볼 대비</strong><span>${esc(x.base)}</span></div>`:""}${x.rate?`<div><strong>적용 조건</strong><span>${esc(x.rate)}</span></div>`:""}</div>${x.recipe?`<div class="mining-ball-recipe"><strong>제작법</strong><span>${esc(x.recipe)}</span></div>`:""}${x.desc?`<p>${esc(x.desc)}</p>`:""}</div></article>`}
+function miningBallCard(x,kind="craft"){const candidates=itemImageCandidates(x.name);return `<article class="mining-ball-card ${kind}"><div class="mining-ball-art">${imgTag(candidates,x.name,"pixel-item")}</div><div class="mining-ball-main"><div class="mining-ball-title"><h3>${esc(x.name)}</h3><span>${kind==="craft"?"제작 가능":"제작 불가"}</span></div><div class="mining-ball-meta">${x.base?`<div><strong>몬스터볼 대비</strong><span>${esc(x.base)}</span></div>`:""}${x.rate?`<div><strong>적용 조건</strong><span>${esc(x.rate)}</span></div>`:""}</div>${x.recipe?`<div class="mining-ball-recipe"><strong>제작법</strong><span>${esc(x.recipe)}</span></div>`:""}${x.desc?`<p>${esc(x.desc)}</p>`:""}</div></article>`}
 function renderMining(c,p){
- const all=miningCleanRows(p.rows),minerals=miningMinerals(all),craft=miningBallRows(all,"▼ 제작 가능한 포켓볼","▼ 제작 불가능한 볼"),unavailable=miningBallRows(all,"▼ 제작 불가능한 볼","");
+ const all=miningCleanRows(p.rows),summary=miningSummary(all),minerals=miningMinerals(all),craft=miningBallRows(all,"▼ 제작 가능한 포켓볼","▼ 제작 불가능한 볼"),unavailable=miningBallRows(all,"▼ 제작 불가능한 볼","");
  const totalBalls=craft.length+unavailable.length;
- $("#view").innerHTML=`${headHtml(c,`광물 ${minerals.length}종 · 포켓볼 ${totalBalls}종`)}<div class="filters panel mining-search"><input id="miningQ" class="input" placeholder="광물·Y좌표·포켓볼 이름·포획 보정 검색…"></div><div id="miningContent" class="mining-modern"></div>`;
+ $("#view").innerHTML=`${headHtml(c,totalBalls+"종 볼")}<div class="filters panel mining-search"><input id="miningQ" class="input" placeholder="광물·Y좌표·포켓볼 이름·포획 보정 검색…"></div><div id="miningContent" class="mining-modern"></div>`;
  const draw=()=>{
   const q=normalizeText($("#miningQ").value).toLowerCase();
   const match=x=>!q||Object.values(x).join(" ").toLowerCase().includes(q);
@@ -766,7 +817,7 @@ function renderMining(c,p){
   const beginnerSummary=[
    "광물은 카드의 ‘추천 채굴 높이(Y)’를 먼저 보면 됩니다. 그 높이에서 캐는 것이 가장 간단합니다. ‘생성 가능한 높이’는 해당 광물이 나올 수 있는 전체 범위입니다.",
    "현재 Y좌표는 마인크래프트에서 F3를 눌러 확인할 수 있습니다. XYZ 좌표 중 가운데 숫자가 Y(높이)입니다. 예: XYZ 120 / -24 / 350이면 Y는 -24입니다.",
-   "포켓볼은 광물 정보 아래에서 이어서 볼 수 있게 유지했습니다. 이제 전용 광물 카드 안에 포켓볼이 섞여 들어가지 않도록 구간을 정확히 나눴습니다."
+   "포켓볼은 카드에 적힌 몬스터볼 대비 수치와 적용 조건만 보면 됩니다. 퀵볼·다크볼처럼 조건형 볼은 조건이 맞을 때만 높은 보정이 적용됩니다."
   ];
   const summaryHtml=!q?`<section class="guide-section mining-summary-section">${miningSectionTitle("00","핵심 요약","처음 보는 사람은 아래 3가지만 기억하면 됩니다")}<div class="mining-summary-grid">${beginnerSummary.map((t,i)=>`<div class="mining-summary-card"><span>${i+1}</span><p>${esc(t)}</p></div>`).join("")}</div></section>`:"";
   const vanillaHtml=vanilla.length?`<section class="guide-section">${miningSectionTitle("01","일반 광물 좌표","Minecraft 1.21.1 · 오버월드/네더 기본 광물")}<div class="mining-mineral-grid">${vanilla.map(miningMineralCard).join("")}</div></section>`:"";
@@ -777,7 +828,6 @@ function renderMining(c,p){
  };
  $("#miningQ").addEventListener("input",draw);applyPending("#miningQ",draw);draw();
 }
-
 
 function recipeIngredientHtml(item){
  if(!item)return `<div class="recipe-slot empty" aria-hidden="true"></div>`;

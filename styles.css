@@ -411,3 +411,46 @@ html.auth-locked body {
 
 .mining-ball-recipe{margin-top:10px;padding:10px 12px;border:1px solid rgba(255,255,255,.09);border-radius:10px;background:rgba(255,255,255,.035);display:grid;gap:4px}.mining-ball-recipe strong{font-size:12px;color:var(--accent)}.mining-ball-recipe span{font-size:12px;line-height:1.55;color:var(--muted)}.recipe-slot-count{position:absolute;right:4px;bottom:3px;font-size:11px;padding:1px 4px;border-radius:6px;background:rgba(0,0,0,.72);color:#fff}
 
+/* ===== 포켓몬 타입 약점 ===== */
+.pkm-tm-detail-item{background:linear-gradient(135deg,rgba(255,92,92,.055),rgba(255,255,255,.025))!important;border-color:rgba(255,115,115,.18)!important}
+.pkm-tm-list{display:flex!important;flex-wrap:wrap;gap:7px;align-items:center;white-space:normal!important}
+.pkm-tm-chip{display:inline-flex;align-items:center;gap:6px;padding:6px 8px;border-radius:9px;color:#fff;font-size:11px;line-height:1;font-weight:900;box-shadow:inset 0 0 0 1px rgba(255,255,255,.11)}
+.pkm-tm-chip b{font-size:11px}.pkm-tm-chip em{font-style:normal;padding:3px 5px;border-radius:6px;background:rgba(0,0,0,.28);font-size:10px;letter-spacing:.01em}
+.pkm-tm-note{display:block;margin-top:8px;color:#7f8ba1;font-size:10px;line-height:1.5}
+.pkm-tm-none{color:#9aa6b9;font-size:12px}
+.pkm-tm-card-weakness{margin-top:10px;padding-top:9px;border-top:1px solid rgba(255,255,255,.07)}
+.pkm-tm-card-weakness>span{display:block;margin-bottom:6px;color:#8e99aa;font-size:10px;font-weight:900;letter-spacing:.06em}
+.pkm-tm-card-weakness .pkm-tm-list.compact{gap:5px}
+.pkm-tm-card-weakness .pkm-tm-chip{padding:5px 6px;font-size:10px}.pkm-tm-card-weakness .pkm-tm-chip b{font-size:10px}.pkm-tm-card-weakness .pkm-tm-chip em{font-size:9px;padding:2px 4px}
+@media(max-width:760px){.pkm-tm-chip{padding:5px 7px;gap:5px}.pkm-tm-card-weakness{margin-top:8px;padding-top:8px}.pkm-tm-card-weakness .pkm-tm-list.compact{gap:4px}}
+
+/* 전체 타입 상성: 약점/보통/반감/무효 18타입 */
+.pkm-tm-groups{display:grid;grid-template-columns:1fr;gap:10px;margin-top:2px}
+.pkm-tm-group{padding:10px;border-radius:12px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.07)}
+.pkm-tm-heading{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.pkm-tm-heading>strong{font-size:12px;color:#eef3ff}
+.pkm-tm-heading>span{padding:3px 6px;border-radius:999px;background:rgba(255,255,255,.08);font-size:10px;font-weight:900;color:#c8d0df}
+.pkm-tm-heading>em{margin-left:auto;font-style:normal;font-size:9px;color:#768298}
+.pkm-tm-empty{font-size:11px;color:#667186}
+.pkm-tm-weak{border-color:rgba(255,100,100,.15)}
+.pkm-tm-neutral{border-color:rgba(200,210,225,.09)}
+.pkm-tm-resist{border-color:rgba(90,190,255,.13)}
+.pkm-tm-immune{border-color:rgba(170,130,255,.13)}
+.pkm-tm-neutral .pkm-tm-chip{opacity:.82}
+.pkm-tm-neutral .pkm-tm-chip em{background:rgba(0,0,0,.20)}
+.pkm-tm-resist .pkm-tm-chip em{box-shadow:inset 0 0 0 1px rgba(90,190,255,.16)}
+.pkm-tm-immune .pkm-tm-chip em{box-shadow:inset 0 0 0 1px rgba(190,150,255,.18)}
+@media(min-width:900px){.pkm-tm-groups{grid-template-columns:1fr 1fr}.pkm-tm-neutral{grid-row:span 2}}
+@media(max-width:760px){.pkm-tm-group{padding:9px}.pkm-tm-heading{margin-bottom:7px}.pkm-tm-heading>em{display:none}}
+.pkm-tm-card-details{margin-top:9px;border-top:1px solid rgba(255,255,255,.07);padding-top:8px;text-align:left}
+.pkm-tm-card-details>summary{cursor:pointer;list-style:none;color:#aab5c8;font-size:10px;font-weight:900;user-select:none}
+.pkm-tm-card-details>summary::-webkit-details-marker{display:none}
+.pkm-tm-card-details>summary:before{content:'＋';display:inline-block;margin-right:5px;color:var(--accent);font-weight:900}
+.pkm-tm-card-details[open]>summary:before{content:'－'}
+.pkm-tm-card-details>summary span{margin-left:4px;color:#7f8ba1;font-size:9px}
+.pkm-tm-card-body{margin-top:9px}
+.pkm-tm-card-body .pkm-tm-groups{grid-template-columns:1fr;gap:7px}
+.pkm-tm-card-body .pkm-tm-group{padding:8px}
+.pkm-tm-card-body .pkm-tm-heading>em{display:none}
+.pkm-tm-card-body .pkm-tm-chip{padding:5px 6px}
+.pkm-tm-card-body .pkm-tm-note{font-size:9px}
