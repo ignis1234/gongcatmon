@@ -37,7 +37,7 @@ with tempfile.TemporaryDirectory() as temp:
             manifest=json.loads(pack.read("modrinth.index.json"))
             # Only Pokemon-related mods and data/resource packs; never execute mods.
             pattern=re.compile(r"cobblemon(?!-fabric)|mega.?showdown|allthemons|legendary.?monuments|lumymon|pokeloot|morecobblemon|cobbleverse|tmcraft|cobbreeding|raid.?dens",re.I)
-            files=[f for f in manifest["files"] if f["path"].lower().endswith((".jar",".zip")) and pattern.search(f["path"]) and not re.search(r"cobblemon[-_]fabric[-_]1\\.7\\.3",f["path"],re.I)]
+            files=[f for f in manifest["files"] if f["path"].lower().endswith((".jar",".zip")) and pattern.search(f["path"]) and "do not enable" not in f["path"].lower() and not re.search(r"cobblemon[-_]fabric[-_]1\\.7\\.3",f["path"],re.I)]
             def get_entry(entry):
                 dest=Path(temp)/Path(entry["path"]).name
                 err=None
@@ -55,7 +55,7 @@ with tempfile.TemporaryDirectory() as temp:
             loose=Path(temp)/"modpack-overrides.zip"
             with zipfile.ZipFile(loose,"w",zipfile.ZIP_DEFLATED) as out:
                 for i,n in enumerate(pack.namelist()):
-                    if not n.startswith(("overrides/","server-overrides/","client-overrides/")):continue
+                    if not n.startswith(("overrides/","server-overrides/","client-overrides/")) or "do not enable" in n.lower():continue
                     if n.lower().endswith(".zip") and re.search(r"data.?pack|resource.?pack|global.?pack|cobbleverse|allthemons",n,re.I):
                         b=pack.read(n)
                         if zipfile.is_zipfile(io.BytesIO(b)):
@@ -81,7 +81,10 @@ with tempfile.TemporaryDirectory() as temp:
                 else:group=None
                 if not group:continue
                 key=q[1]+":"+("/".join(q[2:] if group in ("worldgen","items","tags","cooking") else q[3:]))
-                try:data[group][key]=json.loads(z.read(n))
+                try:
+                    value=json.loads(z.read(n))
+                    if group=="lang" and isinstance(value,dict):data[group].setdefault(key,{}).update(value)
+                    else:data[group][key]=value
                 except (ValueError,UnicodeError):continue
     if not data["species"]:raise SystemExit("No species data found; check Cobblemon archive")
     if a.download and (not data["spawns"] or not data["recipes"]):raise SystemExit("Official archive missing expected spawn/recipe data; inspect before publishing")
