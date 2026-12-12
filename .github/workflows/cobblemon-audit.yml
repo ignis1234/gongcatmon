@@ -26,6 +26,7 @@ jobs:
               d=json.load(open(file))
               ids={p['nationalPokedexNumber'] for p in d['species'].values()}
               assert ids==set(range(1,1026)),file
+              assert d['lang']['cobblemon:ko_kr.json']['cobblemon.species.bulbasaur.name']=='이상해씨'
               assert ids<=set(art['regular']) and ids<=set(art['shiny'])
               assert len(d['spawns'])>800 and len(d['recipes'])>800
               assert sum('cooking_pot' in r.get('type','') for r in d['recipes'].values())>100
