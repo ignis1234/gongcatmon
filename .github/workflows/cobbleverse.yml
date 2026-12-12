@@ -22,7 +22,7 @@ jobs:
         run: |
           python -m py_compile build-cobblemon.py
           python build-cobblemon.py --download 1.7.3 --pack 4SKGla61 --out cobbleverse-data.json
-          python -c 'import json; d=json.load(open("cobbleverse-data.json")); assert d["pack_version_id"]=="4SKGla61" and len(d["species"])>=1025 and len(d["sources"])>2; print("COBBLEVERSE AUDIT", {k:len(v) for k,v in d.items()})'
+          python -c 'import json; d=json.load(open("cobbleverse-data.json")); assert d["pack_version_id"]=="4SKGla61" and len(d["species"])>=1025 and len(d["sources"])>2 and d["lang"]["cobblemon:ko_kr.json"]["cobblemon.species.bulbasaur.name"]=="이상해씨"; print("COBBLEVERSE AUDIT", {k:len(v) for k,v in d.items()})'
       - name: Commit verified pack dataset
         run: |
           git config user.name "github-actions[bot]"
