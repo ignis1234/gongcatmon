@@ -49,7 +49,7 @@ jobs:
               await page.addInitScript(()=>sessionStorage.setItem('gongketmon_auth','ok'));
               await page.goto('http://localhost:8000/');
               await page.waitForFunction(()=>document.getElementById('heroCount').textContent.includes('/ 1025'));
-              const nav=async r=>{await page.locator('#mainNav a[href="#'+r+'"]').click();await page.waitForFunction(x=>location.hash==='#'+x&&document.querySelector('#view .cm-title'),r)};
+              const nav=async r=>{await page.locator('#mainNav a[href="#'+r+'"]').click();await page.waitForFunction(x=>location.hash==='#'+x&&document.querySelector('#mainNav a.active')?.getAttribute('href')==='#'+x&&document.querySelector('#view .cm-title'),r)};
               const must=async(sel,txt)=>{if(!(await page.locator(sel).innerText()).includes(txt))throw Error(sel+' missing '+txt)};
               for(const source of ['base','pack']){
                 await page.selectOption('#cm-source',source);
@@ -61,7 +61,7 @@ jobs:
                 await nav('mega');await page.fill('#cm-q','리자몽');await must('#cm-results','Mega-X');await must('#cm-results','Mega-Y');
                 await nav('gmax');await page.fill('#cm-q','리자몽');await must('#cm-results','Gmax');
                 await nav('items');await page.fill('#cm-q','몬스터볼');await must('#cm-results','몬스터볼');
-                await nav('recipes');await page.fill('#cm-q','poke_ball');await must('#cm-results','조합');
+                await nav('recipes');await page.fill('#cm-q','poke_ball');await must('#cm-results','poke_ball');
                 await nav('cooking');await page.fill('#cm-q','antidote');await must('#cm-results','antidote');
                 await nav('types');await page.selectOption('#def1','ground');await page.selectOption('#def2','dragon');await must('#type-results','4배');
                 await nav('raid');await page.selectOption('#boss1','water');await page.selectOption('#boss2','ground');await must('#raid-results','종이신도');
