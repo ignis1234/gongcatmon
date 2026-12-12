@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#080b14" />
   <title>공켓몬</title>
-  <meta name="description" content="픽셀몬 포켓몬·포켓볼·아이템 이미지, 스폰 정보, 메가진화, 거다이맥스, 광질 팁 통합 검색 사이트" />
+  <meta name="description" content="코블몬 도감·스폰·아이템·조합법·레이드 정보 사이트" />
   <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
   <script>
     try {
@@ -18,7 +18,6 @@
   </script>
   <link rel="preconnect" href="https://raw.githubusercontent.com">
   <link rel="preconnect" href="https://play.pokemonshowdown.com">
-  <link rel="preconnect" href="https://pixelmonmod.com">
   <link rel="icon" type="image/webp" href="images/gongketmon-mark.webp" />
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -52,7 +51,7 @@
       <img class="brand-logo" src="images/gongketmon-mark.webp" alt="" aria-hidden="true" />
       <span>
         <strong>공켓몬</strong>
-        <small>Pixelmon 9.4.0 · Minecraft 1.21.1</small>
+        <small>Cobblemon · 코블몬 도감</small>
       </span>
     </a>
 
@@ -68,45 +67,45 @@
   <nav class="nav-wrap" aria-label="도감 메뉴">
     <div class="nav-scroll" id="mainNav">
       <a href="#dex" data-route="dex">🐴 도감</a>
-      <a href="#latest" data-route="latest">🆕 9.4.0 신규</a>
+      <a href="#raid" data-route="raid">⚔️ 레이드</a>
       <a href="#mega" data-route="mega">🧬 메가진화</a>
       <a href="#gmax" data-route="gmax">⏫ 거다이맥스</a>
       <a href="#mining" data-route="mining">🔴 포켓볼·광질</a>
       <a href="#items" data-route="items">✨ 아이템</a>
       <a href="#recipes" data-route="recipes">🛠 조합법</a>
-      <a href="#guide" data-route="guide">📌 도감 안내</a>
+      <a href="#types" data-route="types">🔮 상성</a><a href="#catch" data-route="catch">🎯 포획</a><a href="#cooking" data-route="cooking">🍳 요리</a><a href="#xp" data-route="xp">📈 경험치</a><a href="#guide" data-route="guide">📌 도감 안내</a>
     </div>
   </nav>
 
   <main class="page-shell">
     <section class="hero">
       <div>
-        <img class="hero-logo" src="images/gongketmon-logo.webp" alt="공켓몬 - Battleground Factory Pixelmon Server" />
+        <h1>공켓몬 · 코블몬</h1>
         <p class="hero-copy">
-          공켓몬 서버의 포켓몬 도감, 메가진화, 거다이맥스,
+          코블몬 포켓몬 도감, 스폰, 레이드,
           포켓볼·아이템 정보를 한 사이트에서 검색할 수 있습니다.
         </p>
       </div>
       <div class="hero-stat">
         <div class="hero-primary-count">
-          <strong id="heroCount">1,028</strong>
+          <strong id="heroCount">—</strong>
           <span>포켓몬 도감</span>
         </div>
         <div class="hero-form-counts" aria-label="폼 도감 수">
           <div class="hero-mini-stat">
-            <b id="heroMegaCount">54</b>
+            <b id="heroMegaCount">—</b>
             <span>메가진화</span>
           </div>
           <div class="hero-mini-stat">
-            <b id="heroGmaxCount">33</b>
+            <b id="heroGmaxCount">—</b>
             <span>거다이맥스</span>
           </div>
           <div class="hero-mini-stat">
-            <b id="heroEternamaxCount">1</b>
+            <b id="heroEternamaxCount">—</b>
             <span>무한다이맥스</span>
           </div>
         </div>
-        <small>Pixelmon 업로드 파일 기준 · 중복 리소스 제외</small>
+        <small>코블몬 실제 모드 파일 기준</small>
       </div>
     </section>
 
@@ -128,7 +127,7 @@
         Pokémon 및 관련 명칭·캐릭터의 권리는 각 권리자에게 있습니다.
       </p>
     </div>
-    <p class="site-source-note">도감·스폰 데이터: Pixelmon 9.4.0 게임 파일 내장 · 조합법: Minecraft 1.21.1 + Pixelmon 9.4.0 · 사진: 인터넷 공식 이미지 우선</p>
+    <p class="site-source-note">데이터: Cobblemon 모드 JAR 및 서버 데이터팩 · 레이드: 사용자 제공 공략</p>
   </footer>
 
   <script>
@@ -184,7 +183,6 @@
       });
     })();
   </script>
-  <script src="local-images.js"></script>
-  <script src="app.js"></script>
+  <script src="cobblemon-app.js"></script>
 </body>
 </html>
