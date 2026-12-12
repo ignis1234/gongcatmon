@@ -1,0 +1,35 @@
+name: Build Cobbleverse 1.7.42 addon data
+on:
+  push:
+    branches: [cobblemon]
+    paths: [.github/workflows/cobbleverse.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: cobbleverse-build
+  cancel-in-progress: true
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Extract pinned public modpack
+        run: |
+          python -m py_compile build-cobblemon.py
+          python build-cobblemon.py --download 1.7.3 --pack 4SKGla61 --out cobbleverse-data.json
+          python -c 'import json; d=json.load(open("cobbleverse-data.json")); assert d["pack_version_id"]=="4SKGla61" and len(d["species"])>=1025 and len(d["sources"])>2; print("COBBLEVERSE AUDIT", {k:len(v) for k,v in d.items()})'
+      - name: Commit verified pack dataset
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cobbleverse-data.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Generate public Cobbleverse 1.7.42 reference data"
+            git pull --rebase origin cobblemon
+            git push origin HEAD:cobblemon
+          fi
