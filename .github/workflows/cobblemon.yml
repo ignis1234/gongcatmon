@@ -1,0 +1,78 @@
+name: Build and verify Cobblemon data
+on:
+  push:
+    branches: [cobblemon]
+    paths: [build-cobblemon.py, cobblemon-app.js, index.html, .github/workflows/cobblemon.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: cobblemon-data-build
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify source and generate official release data
+        run: |
+          python -m py_compile build-cobblemon.py
+          node --check cobblemon-app.js
+          python build-cobblemon.py --download 1.7.3 --loader fabric
+          python -c 'import json; d=json.load(open("cobblemon-data.json")); assert len(d["species"])>800 and len(d["spawns"])>100 and len(d["recipes"])>100; print({k:len(v) for k,v in d.items()})'
+      - name: Install browser test tooling
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Test live pages
+        run: |
+          python -m http.server 8000 > /tmp/cobblemon-http.log 2>&1 &
+          node <<'JS'
+          const {chromium}=require('playwright');
+          (async()=>{
+            const browser=await chromium.launch({headless:true});
+            try{
+              const page=await browser.newPage();
+              const errors=[];
+              page.on('pageerror',e=>errors.push(e.message));
+              await page.addInitScript(()=>sessionStorage.setItem('gongketmon_auth','ok'));
+              await page.goto('http://localhost:8000/');
+              await page.waitForFunction(()=>document.getElementById('heroCount').textContent.includes('/'));
+              for(const route of ['dex','spawn','raid','types','catch','mining','items','recipes','mega','gmax','cooking','xp','guide']){
+                await page.locator('#mainNav a[href="#'+route+'"]').click();
+                await page.waitForSelector('#view .cm-title');
+              }
+              await page.locator('#mainNav a[href="#types"]').click();
+              await page.selectOption('#def1','ground');
+              await page.selectOption('#def2','dragon');
+              if(!(await page.locator('#type-results').innerText()).includes('4배'))throw Error('type result missing');
+              await page.locator('#mainNav a[href="#raid"]').click();
+              await page.selectOption('#boss1','water');
+              await page.selectOption('#boss2','ground');
+              if(!(await page.locator('#raid-results').innerText()).includes('종이신도'))throw Error('raid result missing');
+              await page.locator('#mainNav a[href="#catch"]').click();
+              if(!(await page.locator('#catch-result').innerText()).includes('%'))throw Error('catch result missing');
+              await page.locator('#mainNav a[href="#dex"]').click();
+              await page.locator('.cm-poke').first().click();
+              await page.waitForSelector('#detailDialog[open]');
+              if(errors.length)throw Error(errors.join('; '));
+              console.log('All 13 routes, data loading, detail and calculators passed');
+            }finally{await browser.close()}
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - name: Commit generated data after tests pass
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cobblemon-data.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Generate verified Cobblemon 1.7.3 data"
+            git push origin HEAD:cobblemon
+          fi
