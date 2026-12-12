@@ -1,0 +1,77 @@
+name: Cobblemon full data and UI audit
+on:
+  push:
+    branches: [cobblemon]
+    paths: [.github/workflows/cobblemon-audit.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify real data files and source
+        run: |
+          node --check cobblemon-app.js
+          python - <<'PY'
+          import json
+          from collections import Counter
+          art=json.load(open('cobblemon-art-index.json'))
+          for file in ['cobblemon-data.json','cobbleverse-data.json']:
+              d=json.load(open(file))
+              ids={p['nationalPokedexNumber'] for p in d['species'].values()}
+              assert ids==set(range(1,1026)),file
+              assert ids<=set(art['regular']) and ids<=set(art['shiny'])
+              assert len(d['spawns'])>800 and len(d['recipes'])>800
+              assert sum('cooking_pot' in r.get('type','') for r in d['recipes'].values())>100
+              print(file, '1025 distinct dex IDs, 1025 normal and shiny artworks each,',len(d['spawns']),'spawn files,',len(d['recipes']),'recipes')
+          PY
+      - name: Install browser
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Verify both data sources, searches and calculators
+        run: |
+          python -m http.server 8000 >/tmp/http.log 2>&1 &
+          node <<'JS'
+          const {chromium}=require('playwright');
+          (async()=>{
+            const browser=await chromium.launch({headless:true});
+            try{
+              const page=await browser.newPage();
+              const errors=[];
+              page.on('pageerror',e=>errors.push(e.message));
+              await page.addInitScript(()=>sessionStorage.setItem('gongketmon_auth','ok'));
+              await page.goto('http://localhost:8000/');
+              await page.waitForFunction(()=>document.getElementById('heroCount').textContent.includes('/ 1025'));
+              const nav=async r=>{await page.locator('#mainNav a[href="#'+r+'"]').click();await page.waitForFunction(x=>location.hash==='#'+x&&document.querySelector('#view .cm-title'),r)};
+              const must=async(sel,txt)=>{if(!(await page.locator(sel).innerText()).includes(txt))throw Error(sel+' missing '+txt)};
+              for(const source of ['base','pack']){
+                await page.selectOption('#cm-source',source);
+                await page.waitForFunction(x=>document.getElementById('cm-source-status').textContent.includes(x==='pack'?'공개 팩':'공식 기본'),source);
+                for(const r of ['dex','spawn','raid','types','catch','mining','items','recipes','mega','gmax','cooking','xp','guide'])await nav(r);
+                await nav('dex');await page.fill('#cm-q','이상해씨');await must('#cm-results','이상해씨');
+                await page.locator('.cm-poke').first().click();await page.waitForSelector('#detailDialog[open]');await must('#dialogBody','방어 상성');await must('#dialogBody','특성');await must('#dialogBody','기술');await page.evaluate(()=>window.closePokemonDetail());
+                await nav('spawn');await page.fill('#cm-q','이상해씨');await must('#cm-results','이상해씨');
+                await nav('mega');await page.fill('#cm-q','리자몽');await must('#cm-results','Mega-X');await must('#cm-results','Mega-Y');
+                await nav('gmax');await page.fill('#cm-q','리자몽');await must('#cm-results','Gmax');
+                await nav('items');await page.fill('#cm-q','몬스터볼');await must('#cm-results','몬스터볼');
+                await nav('recipes');await page.fill('#cm-q','poke_ball');await must('#cm-results','조합');
+                await nav('cooking');await page.fill('#cm-q','antidote');await must('#cm-results','antidote');
+                await nav('types');await page.selectOption('#def1','ground');await page.selectOption('#def2','dragon');await must('#type-results','4배');
+                await nav('raid');await page.selectOption('#boss1','water');await page.selectOption('#boss2','ground');await must('#raid-results','종이신도');
+                await nav('catch');await page.selectOption('#ball','master_ball');await must('#catch-result','100.000%');await page.fill('#hp','101');await must('#catch-result','입력 범위');
+                await nav('xp');await page.selectOption('#growth','medium_fast');await must('#xp-result','1,000,000');
+                console.log(source+' all routes and functional checks passed');
+              }
+              await page.fill('#globalSearchInput','이상해씨');await must('#globalSearchResults','이상해씨');
+              if(errors.length)throw Error(errors.join('; '));
+              console.log('FINAL BROWSER AUDIT PASSED');
+            }finally{await browser.close()}
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
