@@ -35,7 +35,7 @@ case "safari_ball":return c.battle?1:1.5;
 case "fast_ball":return c.speed>=100?4:1;
 case "level_ball":return !c.battle?1:c.active>c.level*4?4:c.active>c.level*2?3:c.active>c.level?2:1;
 case "lure_ball":return c.fished?4:1;
-case "heavy_ball":return c.weight>=300?4:c.weight>=200&&c.weight<=299.9?2.5:c.weight>=100&&c.weight<=199.9?1.5:1;
+case "heavy_ball":return c.weight>=300?4:c.weight>=200&&c.weight<300?2.5:c.weight>=100&&c.weight<200?1.5:1;
 case "love_ball":return !c.battle?1:c.love==="same"?8:c.love==="other"?2.5:1;
 case "moon_ball":return c.moonDisabled?1:[4,2.5,1.5,1,1,1,1.5,2.5][c.moon]||1;
 case "net_ball":return c.net?3:1;
@@ -96,7 +96,7 @@ let special={849:{"gmax":"amped-gmax"},892:{"gmax":"single-strike-gmax"},898:{"i
 n=special[p.id]?.[n]||n;
 let matches=pool.filter(a=>a[1].endsWith("-"+n));return matches.length===1?matches[0][0]:null
 }
-function formRecords(kind){return records.flatMap(p=>(p.p.forms||[]).filter(f=>kind==="mega"?/^mega(?:-|$)/i.test(f.name):/gmax|eternamax|gigantamax/i.test(f.name)).map(f=>({p,f,id:formArtId(p,f),name:p.name+" "+f.name,search:p.name+" "+p.slug+" "+f.name+" "+JSON.stringify(f)})))}
+function formRecords(kind){return records.flatMap(p=>(p.p.forms||[]).filter(f=>kind==="mega"?/^mega(?:-[xy])?$/i.test(f.name):/gmax|eternamax|gigantamax/i.test(f.name)).map(f=>({p,f,id:formArtId(p,f),name:p.name+" "+f.name,search:p.name+" "+p.slug+" "+f.name+" "+JSON.stringify(f)})))}
 function updateCount(){let e=$("#heroCount");if(e)e.textContent=db?String(records.filter(r=>r.p.implemented===true).length)+" / "+records.length:"—";
 let mega=formRecords("mega"),gmax=formRecords("gmax");
 for(let [id,n] of [["heroMegaCount",mega.length],["heroGmaxCount",gmax.filter(x=>!/eternamax/i.test(x.f.name)).length],["heroEternamaxCount",gmax.filter(x=>/eternamax/i.test(x.f.name)).length]]){let el=$("#"+id);if(el)el.textContent=db?String(n):"—"}}
